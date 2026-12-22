@@ -2,6 +2,20 @@
 
 **Nick Ernst (metavore)** · [Development and AI collaboration](DEVELOPMENT.md) · [Citation](CITATION.cff) · [Licenses](LICENSE.md)
 
+Effective Trust Calculus (ETC) is a mathematical framework for reasoning about computation across trust boundaries.
+
+## What can we establish about a model?
+
+**Who can act?** ETC assumes that an operation requiring authority must have [matching capabilities](theory/core/generic-capability-grounded-admission.md) where it needs them. Can a participant who lacks that authority still influence the operation through inputs another participant accepts?
+
+**What information reached its destination?** A dependency can require one operation to finish before another begins. By itself, it tells us nothing about which result the second operation received. Along an information path between ordinary nodes in different domains, the [path theorem](theory/core/gate-mediated-path-factorization.md) ties the incoming and outgoing edges at each domain crossing to the same admitted boundary transaction. To establish that a particular view reached its destination, [trace its delivery](docs/CLAIMS_AND_LIMITS.md#who-can-use-a-view).
+
+**Could a different schedule change the outcome?** For a fixed, prepared, execution-closed problem, terminating runs of valid executors yield [equivalent causal traces](theory/core/execution-confluence.md). The runs agree even on which failures blocked each later group.
+
+[ETC in one page](docs/ETC_IN_ONE_PAGE.md) · [A worked example](docs/WALKTHROUGH.md) · [Core reading paths](theory/core/README.md)
+
+## Which revision did the publisher ship?
+
 A team wants a coding agent to get bug fixes to users while keeping review independent. Their release service publishes any change that passes the project’s tests. If a coding agent can replace those tests with ones that always pass, it can effectively approve its own work.
 
 The team puts the tests under independent control. A different problem remains.
@@ -14,19 +28,9 @@ The publisher had permission to release the code. The test result was genuine. *
 
 A familiar fix is to test an immutable revision and have the publisher check that the result names exactly what it will ship. Even then, a pass says only that the revision met those tests.
 
-Effective Trust Calculus (ETC) is a mathematical framework for reasoning about computation across trust boundaries. In this example, we can use it to ask where the identity of a revision has to be preserved, who can change the choice of revision, and what evidence the publisher can actually use.
+The agent can influence what ships even if only the publisher can release code. To check whether the evidence covers the release, we need to follow the revision identifier from the testing service to the publisher. If the publisher can fetch a changing “latest revision” from outside the model, we need to account for that input before applying the confluence theorem.
 
-[ETC in one page](docs/ETC_IN_ONE_PAGE.md) · [A worked example](docs/WALKTHROUGH.md) · [Core reading paths](theory/core/README.md)
-
-## What can we establish about a model?
-
-**Who can act?** ETC assumes that an operation requiring authority must have [matching capabilities](theory/core/generic-capability-grounded-admission.md) where it needs them. The agent may still influence what the publisher does through inputs the publisher accepts.
-
-**What reached the publisher?** A dependency can require testing to finish first. It says nothing by itself about which result the publisher saw. Follow an information path between ordinary nodes in different domains. The [path theorem](theory/core/gate-mediated-path-factorization.md) ties the incoming and outgoing edges at each domain crossing to the same admitted boundary transaction. To establish that a particular view reached the publisher, [trace its delivery](docs/CLAIMS_AND_LIMITS.md#who-can-use-a-view).
-
-**Could a different schedule change the outcome?** For a fixed, prepared, execution-closed problem, terminating runs of valid executors yield [equivalent causal traces](theory/core/execution-confluence.md). The runs agree even on which failures blocked each later group. If a publisher can fetch a changing “latest revision” from outside the model, we need to account for that input before applying the theorem.
-
-The release example illustrates the questions. A proof about a particular service would need a model of its actual behavior. [Claims and limits](docs/CLAIMS_AND_LIMITS.md) gives the hypotheses behind the Core results.
+A proof about a particular service would need a model of its actual behavior. [Claims and limits](docs/CLAIMS_AND_LIMITS.md) gives the hypotheses behind the Core results.
 
 ## Explore the theory
 
