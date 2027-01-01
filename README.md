@@ -44,6 +44,8 @@ The [primary effects example](examples/README.md#2-a-crossing-with-nothing-to-tr
 
 ## Reading and review
 
+Using 0.1.0? Check the [corrections](ERRATA.md#corrections-to-010) and [changelog](CHANGELOG.md#011) before relying on earlier results.
+
 - [Results at a glance](docs/RESULTS_AT_A_GLANCE.md) · [Reading conventions](docs/CONVENTIONS.md) · [Core concepts](docs/CORE_CONCEPTS.md)
 - [Term index](reference/TERMS.md) · [Source index](reference/README.md) · [Core, Extended and Research](STATUS.md)
 - [Research program](research/README.md) · [Mathematical investigations](research/INVESTIGATIONS.md)

@@ -20,6 +20,8 @@ Core and Extended describe the role of the mathematics. A theorem in either can 
 
 ## Which text should I rely on?
 
+For a historical citation, identify the edition, note and section. Check the [latest errata](https://github.com/effective-trust-calculus/theory/blob/main/ERRATA.md) for corrections affecting that edition. For example, [Fold Canonicity](theory/core/fold-canonicity.md) §1 distinguishes agreement between procedures from agreement with the canonical fold. Check the applicable tier and the history of queries already issued.
+
 Use the formal statements and their hypotheses in the [source index](reference/README.md). Reading guides summarize them. References marked outside Core give context beyond the included material. Please [report discrepancies](CONTRIBUTING.md) if a summary goes further than its source.
 
 [Home](README.md) · [Licensing](LICENSE.md) · [Claims and limits](docs/CLAIMS_AND_LIMITS.md) · [How ETC is developed](DEVELOPMENT.md)

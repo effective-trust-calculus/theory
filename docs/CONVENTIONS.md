@@ -9,7 +9,7 @@
 | When you ask… | Start with… | Hold fixed… |
 |---|---|---|
 | Can this action be admitted? | [Admission Determinism](../theory/core/admission-determinism.md) | The complete local or finitely coordinated proposal |
-| Do admission procedures agree? | [Fold Canonicity](../theory/core/fold-canonicity.md) | Pattern class, procedure hypotheses and the selected tier |
+| Do admission procedures agree? | [Fold Canonicity](../theory/core/fold-canonicity.md) | Pattern class, procedure hypotheses, actual allocation comparisons, prior query issues and the selected tier |
 | What represents one occurrence? | [Realization Footprint](../theory/core/realization-footprint.md) | The admitted occurrence and all required roles |
 | What can a ready group commit? | [Local Commit Determinacy](../theory/core/local-commit-determinacy.md) | An execution-closed problem, reachable state and ready group |
 | Can two schedules give different results? | [Execution Confluence](../theory/core/execution-confluence.md) | One prepared, closed problem and two terminating valid runs, compared under the theorem’s trace equivalence |
@@ -34,22 +34,42 @@ Check the setting and hypotheses in the source even when a glossary entry sounds
 
 A named result outside this edition is a pointer for context. Any guarantee used here must be justified by the included statements and their explicit premises. Treat physical evidence, implementation correspondence and operational performance as separate questions.
 
-
-[Home](../README.md) · [Reading paths](../theory/core/README.md) · [Terms](../reference/TERMS.md) · [Sources](../reference/README.md)
-
-
 ## Reading local labels
 
-Some statements preserve short labels so that a condition can be tracked across several proofs. The surrounding definitions and hypotheses determine their scope. A label alone establishes no premise.
+In [Parallel Query Evaluation Schedule](../theory/core/parallel-query-evaluation-schedule.md) §3, `SQ` denotes a schedule. Read each symbol in the scope of its own definition.
+
+### Labels used in 0.1.0
+
+Use these topics to locate older citations. A label can occur in several arguments. Check the original note and section for the precise claim and its hypotheses.
 
 | Label | What to look for |
 |---|---|
 | RCA3-F1, RCA5 | Gate delivery from plan to committed support, and transport of scoped identities, respectively. |
-| S20, SQ and P4 | Incidence, support roles and the specific representation of an admitted occurrence. |
+| S20, P4 | Incidence, support roles and the specific representation of an admitted occurrence. |
 | SQ6 | Which visibility interpretation fixes typing at realization and commit. |
 | S22, S26 | Limits on auxiliary records and refusal diagnostics. |
 | S27, S28 | Record identity, Gate delivery, evidence retention and their scope conditions. |
 | S29 | Admission frames, allocation comparisons and the applicable canonicity tier. |
 | S30 | The additional proof needed to move from selected representations to arbitrary frames. |
 
+### Rule labels from 0.1.0
+
+The last column points to the current passage. A frame must select the reference-node discipline before its representation requirements apply.
+
+| Earlier label | Current wording | Where to look |
+|---|---|---|
+| `D-P2-1` | path exclusivity | [Realization Footprint](../theory/core/realization-footprint.md) §2.2 |
+| `D-P2-2` | path-interior exclusivity | [Realization Footprint](../theory/core/realization-footprint.md) §2.2 |
+| `D-P2-3` | capability-node exclusivity | [Realization Footprint](../theory/core/realization-footprint.md) §2.2 |
+| `D-P3-1` | support-node exclusivity | [Realization Footprint](../theory/core/realization-footprint.md) §2.3 |
+| `D-P4-1` | reference-profile plan-role classification | [FlowGraph Node Families](../theory/core/flowgraph-node-families.md) §5 |
+| `D-P4-2` | reference-profile declaration-node exclusivity | [Action Occurrence Realization](../theory/core/action-occurrence-realization.md) §7 |
+| `D-P4-4` | private source reference | [Action Occurrence Realization](../theory/core/action-occurrence-realization.md) §7 |
+| `D-P4-5` | The reference realization profile selects the reference-node discipline. This sentence has no separate rule name. | [Layer R Realization Contract](../theory/core/layer-r-realization-contract.md) §7 |
+| `D-P5A-11` | delivery isolation law | [Local Delivery Declaration Fiber](../theory/core/local-delivery-declaration-fiber.md) §2 |
+
+For the four renamed index entries, see [Finding terms from 0.1.0](../CHANGELOG.md#finding-terms-from-010).
+
 A statement marked **held** is outside the asserted result. A reference to an argument outside Core supplies context only. Open obligations remain open wherever the cited statement requires them.
+
+[Home](../README.md) · [Reading paths](../theory/core/README.md) · [Terms](../reference/TERMS.md) · [Sources](../reference/README.md)

@@ -4,7 +4,7 @@ Each link leads to the statement and its hypotheses. The last column picks out a
 
 | Question | Result | Important restriction |
 |---|---|---|
-| Will admission procedures agree? | [Fold Canonicity](../theory/core/fold-canonicity.md) | The applicable Pattern tier and actual allocation comparisons matter. |
+| Will admission procedures agree? | [Fold Canonicity](../theory/core/fold-canonicity.md) | The applicable Pattern tier, actual allocation comparisons, prior query issues and the reached probe inputs matter. |
 | Can two canonical realizers build different graphs? | [Canonical Realization Uniqueness](../theory/core/canonical-realization-uniqueness.md) | Fix the structure, ledger and realization frame. Compare successful graphs up to typed isomorphism. |
 | Which paths require a Gate? | [Gate-Mediated Path Factorization](../theory/core/gate-mediated-path-factorization.md) | Information paths and causal paths differ. |
 | Can a positive check leave no crossing record? | [Gate Non-Success and Non-Commitment](../theory/core/gate-non-success-and-non-commitment.md) | A pre-commit abort can follow YES. Query history can remain. |

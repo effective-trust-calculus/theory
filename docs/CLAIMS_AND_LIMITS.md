@@ -52,7 +52,7 @@ Admission decides what may proceed. Realization constructs the graph. Execution 
 | Stage | Fix these inputs | What follows |
 |---|---|---|
 | [Local admission](../theory/core/admission-determinism.md) §1 | One complete local or finitely coordinated proposal | The axiom gives uniqueness up to typed fresh-name isomorphism. |
-| [Pattern admission](../theory/core/fold-canonicity.md) §1 | The stated finite Pattern class, frame, actual allocation comparisons and applicable tier premises | Procedure agreement and agreement with a canonical fold have separate conditions. Unrestricted fold agreement remains open. |
+| [Pattern admission](../theory/core/fold-canonicity.md) §1 | The stated finite Pattern class, frame, actual allocation comparisons, prior query issues and applicable tier premises | Procedure agreement and agreement with a canonical fold have separate conditions. Unrestricted fold agreement remains open. |
 | [Canonical realization](../theory/core/canonical-realization-uniqueness.md) §1 | The admitted structure, ledger and profile-continuous realization frame | Valid canonical realizers agree on first rejection or produce typed-isomorphic graphs preserving carried items and views. |
 | [Commit](../theory/core/local-commit-determinacy.md) | One execution-closed problem, reachable executor state and ready group | The semantic outcome is unique up to typed fresh-name isomorphism. Declared failure is possible. |
 | [Execution](../theory/core/execution-confluence.md) §1 | One execution-prepared, execution-closed problem and two terminating valid runs | The semantic traces are equivalent under the specified causal trace relation. |
