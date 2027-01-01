@@ -132,7 +132,7 @@ Normalization then fixes the shared family `U` and yields an injection from
 
 ## 7. Movement between loci
 
-Destination authority at a distinct locus requires an explicit represented movement contract. The source and destination may not both retain independent use unless separately justified tokens exist. In current Core, ordinary Action contracts provide no cross-locus movement mode; the installed boundary-transaction capability plan is the represented mechanism that instantiates this requirement. Any future non-boundary movement mechanism would be an explicit theory extension and would remain subject to this axiom.
+Destination authority at a distinct locus requires an explicit represented movement contract. The source and destination may not both retain independent use unless separately justified tokens exist. In current Core, ordinary Action contracts provide no cross-locus movement mode; the boundary-transaction capability plan is the represented mechanism that instantiates this requirement. Any future non-boundary movement mechanism would be an explicit theory extension and would remain subject to this axiom.
 
 ## 8. Admission cost is not mutation
 

@@ -6,7 +6,7 @@
 
 This lemma concerns the lawful Gate-preparation identities `e : GateEvaluationId[η]` and `b : BoundaryTxnPlanId`, and separately a *conditional* Gate-free fresh-name compatibility result. It does not prescribe canonical spelling or add issued history as a fold result field.
 
-For sort `σ` write `Avail_F(σ) := Supply_F(σ) ∖ Unavailable_F(σ)`, from the declared typed supply. Write `Claims_σ(K)` for the exact sort-`σ` staged fresh claims. `H` is the proof-only finite set of **actually issued** evaluation names from the current root call. The exact `GateEvaluationId` claim has exclusive origin in an issued and retained Gate contract (the RED-Seq/E-ORIGIN successor). Episode ENTRY excludes earlier-call issues from `Avail_F`; root-input ENTRY-PROV states that incoming retained Gate contracts truly came from earlier issues. Both are formation obligations owed by the caller; neither is reconstructed from ledger coherence.
+For sort `σ` write `Avail_F(σ) := Supply_F(σ) ∖ Unavailable_F(σ)`, from the declared typed supply. Write `Claims_σ(K)` for the exact sort-`σ` staged fresh claims. `H` is the proof-only finite set of **actually issued** evaluation names from the current root call. The exact `GateEvaluationId` claim has exclusive origin in an issued and retained Gate contract (RED-Seq/E-ORIGIN). Episode ENTRY excludes earlier-call issues from `Avail_F`; root-input ENTRY-PROV states that incoming retained Gate contracts truly came from earlier issues. Both are formation obligations owed by the caller; neither is reconstructed from ledger coherence.
 
 ## 2. Reachable configurations and HLC
 
@@ -32,7 +32,7 @@ c = (K, H, p [, SQ])
 | **C5 (Gate)** | `(K, H, p)` | Pre-query failure: `(K, H, next)`. Issue of `e`: `H′ := H ∪ {e}`. Then: NO, UNKNOWN, or any post-YES failure gives `(K, H′, next)`; successful retention gives `(K ⊕ merge, H′, next)`. The accepted body is probed from `(K_child, H′, body root)`, where `K_child` is seeded under BODY-SEED from `K` and the **issued, provisional Accepted** contract. |
 | **C6 (Repeat)** | | apply the rules to the desugared finite Sequence |
 
-**Excluded.** The **unissued preparation snapshot** — the current Gate's own prepared contract before issue — is never the incoming `K` of any configuration. The Gate's fresh `e` and `b` belong to its preparation step. A raw partial allocation view inside a solver is not a recursive fold input either. No current CLF §5 rule passes one as `K`, and any future rule that does so would need its own source clause.
+**Excluded.** The **unissued preparation snapshot** — the current Gate's own prepared contract before issue — is never the incoming `K` of any configuration. The Gate's fresh `e` and `b` belong to its preparation step. A raw partial allocation view inside a solver is not a recursive fold input either. No current [Canonical Lifting Fold](canonical-lifting-fold.md) §5 rule passes one as `K`, and any future rule that does so would need its own source clause.
 
 **Lemma HLC (history–ledger coherence).**
 
@@ -58,7 +58,7 @@ Let `F` satisfy ENTRY, and let `(K, H, p [,SQ]) ∈ Reach_F`. Then:
 
   This proves both clauses, including origin coverage for retained and body-seeded evaluation claims. □
 
-**F1's example.** `OrderedChoice(Gate(g,…)[NO], Empty)` reaches both `(K₀, ∅, before g)` and `(K₀, {e_g}, after g)`. HLC holds at each, since `Claims_e(K₀) ∩ Avail_F = ∅`, and the two configurations are distinct derivations. This is exactly why the induction is over configurations rather than ledgers.
+**Example.** `OrderedChoice(Gate(g,…)[NO], Empty)` reaches both `(K₀, ∅, before g)` and `(K₀, {e_g}, after g)`. HLC holds at each, since `Claims_e(K₀) ∩ Avail_F = ∅`, and the two configurations are distinct derivations. This is exactly why the induction is over configurations rather than ledgers.
 
 **Scope.** HLC describes configurations a lawful traversal can reach, and the proof-only history of that traversal. It does not assert that an arbitrary `LedgerCoherent_F(K)` has this provenance, and it does not assert that `fold_lift` records `H`. For Parallel it is relative to the chosen valid `SQ`. It does not claim that different losing-candidate schedules yield equal histories.
 
@@ -92,7 +92,7 @@ The invariant is:
 | Gate issued and retained | `π` gains `(e_L, e_fold)`. By RED-Seq both ledgers gain the claim. AV's ledger correspondence pairs the two retained contract roots by structural origin, so `κ` gains the same pair. `D` grows by `e_L`, (π1) holds by construction, and (π2) holds because `e_fold` is now in both `H_fold` and `Claims_e(K_fold)`. |
 | Ordered Choice | The two procedures visit the same branches (invariant (i)), from corresponding incoming ledgers. **Map update:** `κ_out = κ_in ⊔ Δκ_selected`. The incoming map is kept, and only the selected branch's compatible new claims are added; each losing branch's *candidate* map is discarded, never `κ_in`. **History update:** `π_out` extends `π_in` by the pairs of **every** actual issue in **every** visited probe, discarded ones included. **Recompute** `D_out := H_L,out ∩ Claims_e(K_L,out)`. (π1) holds on `D_out`: on `D_in` by hypothesis; on selected-branch retained issues because `Δκ_selected` and the extension of `π` pair the same retained contract roots by structural origin. Discarded issues are in `H` but not in `K_out`, so they lie outside `D_out`. (π2) follows symmetrically. |
 
-AV is Parallel-free, so its HLC-π proof has **no Parallel case**. A two-sided Parallel version would also need comparison of valid query-evaluation schedules, issue maps and selected-family merges. That remains held under the Gate-bearing Parallel and query-schedule obligations of S29. Unary HLC applies to Parallel under one chosen valid `SQ`.
+AV is Parallel-free, so its HLC-π proof has **no Parallel case**. A two-sided Parallel version would also need comparison of valid query-evaluation schedules, issue maps and selected-family merges. That remains held under the Gate-bearing Parallel and query-schedule obligations, which remain open. Unary HLC applies to Parallel under one chosen valid `SQ`.
 
 HLC-π is therefore a maintained part of AV's induction invariant, not a consequence of ACC alone.
 
@@ -106,23 +106,23 @@ Fix `F` satisfying ENTRY, its episode `η`, and a reachable configuration `(K, H
 2. The plan names it may designate are exactly `Avail_F(BoundaryTxnPlanId) ∖ Claims_b(K)`.
 3. Neither set depends on the Gate's structural position, `GateKey`, `Xfer(g)`, authority profiles, verdict, body, record blueprint, or on which particular names earlier preparations designated, except through `K` and `H`.
 4. The preparation is name-feasible exactly when both sets are nonempty. The two sorts do not interact.
-5. **Release.** A plan name claimed by a probe that is terminally discarded is absent from `Claims_b` of every later incoming ledger, so it is again designatable (SAL §4, CLAIM). An issued `e` is never released (EXCL). A plan name held by a retained or still-live Gate contract stays claimed in the ledgers that contain it.
+5. **Release.** Terminal discard releases the discarded probe’s staged claim on `b` ([Staged Admission Ledger](staged-admission-ledger.md) §4). That claim no longer excludes `b`. At each later preparation apply (2) to its own incoming ledger. A new claim on the same name excludes it in every ledger containing that claim. Release does not rename the original prepared contract. An issued `e` remains excluded throughout the episode ([ETC-Valid Admission Procedure](etc-valid-admission-procedure.md) §9).
 
-The sets are relative to **this Gate's own incoming probe ledger**. They assert nothing about the joint compatibility of concurrently live sibling issues, which are open complete-family questions of S29. Under B5, the set does not license rewriting an already issued contract.
+The sets are relative to **this Gate's own incoming probe ledger**. They assert nothing about the joint compatibility of concurrently live sibling issues, which are open complete-family questions. Eligibility does not license rewriting an already issued contract (Parallel Query Evaluation Schedule §4.2).
 
 *Proof.*
 - **(1) and (2).**
-  - By ε-SORT and b-SORT, `e` and `b` are drawn from their sorts. Within one call, `η` is the same for every Gate (CAF §13), including the distinct copies made by Repeat desugaring.
+  - By ε-SORT and b-SORT, `e` and `b` are drawn from their sorts. Within one call, `η` is the same for every Gate (Complete Admission Frame §13), including the distinct copies made by Repeat desugaring.
   - By SORT, the frame's unavailable set and supply are given per sort, with no structural-position index.
   - By CLAIM, staged exclusion is per name; by EXCL, issued exclusion is per name.
   - SPELL makes every member of the resulting set designatable by some valid procedure, and none outside it is.
-  - The synchronized CAF §8 distinguishes the canonical fold's chosen representative from the name-eligibility set open to any otherwise ETC-valid procedure; the eligibility proof relies on that source clarification.
+  - Complete Admission Frame §8 distinguishes the canonical fold's chosen representative from the name-eligibility set open to any otherwise ETC-valid procedure; the eligibility proof relies on that distinction.
 - **(3).**
-  - *Derived values.* `b` and `e` are not supplied values of any other family. Every identity that appears to depend on `b` is a structural key under KV: `RecordPlanRef(b,j)`, `(b,TransferSlotId(s),DeliveryId)`, `(b,TransferSlotId(s),k,i,CapId)`, and the crossing-name key `b`. Each such key's supplied value is its own claim, formed after YES and judged by BTE §10.4 PID-DISJ in *its own* sort. By DISJ-SORT it cannot restrict the choice of `b`.
+  - *Derived values.* `b` and `e` are not supplied values of any other family. Every identity that appears to depend on `b` is a structural key under KV: `RecordPlanRef(b,j)`, `(b,TransferSlotId(s),DeliveryId)`, `(b,TransferSlotId(s),k,i,CapId)`, and the crossing-name key `b`. Each such key's supplied value is its own claim, formed after YES and judged by [Boundary Transaction Envelope](boundary-transaction-envelope.md) §10.4 PID-DISJ in *its own* sort. By DISJ-SORT it cannot restrict the choice of `b`.
   - *Pre-query reads.* No pre-query decision reads the spelling (NS-P), and the query value does not contain it (NS-Q).
   - *Body.* The body is Gate-flat, so no contained Atom prepares an `e` or `b`.
-- **(4).** CLF §7.1's final preparation item requires both names. A8 makes `{b}` the complete prepared planned-name family. The sorts are disjoint (DISJ-SORT).
-- **(5)** follows from CLAIM, EXCL and SAL §§6–7. □
+- **(4).** Canonical Lifting Fold §7.1's final preparation item requires both names. Gate Evaluation Occurrence §5 makes `{b}` the complete prepared planned-name family. The sorts are disjoint (DISJ-SORT).
+- **(5).** Discard removes the tentative claim under Staged Admission Ledger §4. Rule C3 restores the saved ledger after a failed Choice arm. Rules C2 and C5 carry a later retained Gate’s claim forward in Sequence. Thus release concerns the discarded claim, while (2) tests the current ledger. Rule C5 adds each issued evaluation name to `H`, and rollback does not remove it. □
 
 ## 5. Transport is a separate proposition
 
@@ -131,11 +131,11 @@ The sets are relative to **this Gate's own incoming probe ledger**. They assert 
 If two traversals differ only in which eligible names they designated at corresponding preparations, then their corresponding later results differ only by an allowed typed renaming. Every `b`-indexed key and reference, and every provenance and incidence relation, is preserved.
 
 This is **not** established by Typed Admission Equivalence §4, which defines which results may count as equivalent but does not prove that downstream decisions respect it. Its owners are:
-- the CLF §3 Atom reader-transport lemma ;
+- the Canonical Lifting Fold §3 Atom reader-transport lemma ;
 - the transaction-domain case of domain-indexed Fold Fresh-Name Equivariance;
-- the source-closure, G1/G2 and record-plan transport of GTD §4.
+- the source-closure, G1/G2 and record-plan transport of Gate Transaction Determinacy §4.
 
-It asserts nothing about equality of raw query history or policy observations. SNE-G-ELIG does not depend on it. Using TRANSPORT inside the ELIG proof would make that proof circular, since FFNE consumes ELIG through GTD §2.
+It asserts nothing about equality of raw query history or policy observations. SNE-G-ELIG does not depend on it. Using TRANSPORT inside the ELIG proof would make that proof circular, since Fold Fresh-Name Equivariance consumes ELIG through Gate Transaction Determinacy §2.
 
 ## 6. Parallel-free AV corollaries
 
@@ -149,7 +149,7 @@ It asserts nothing about equality of raw query history or policy observations. S
 | `b` | `B_i = Avail_F(BoundaryTxnPlanId) ∖ Claims_b(K_{Lᵢ})`. AV's invariant (ii) is ACC, which states exactly that the per-sort **eligible remainders** of corresponding ledgers are equinumerous: `\|Avail_F(BoundaryTxnPlanId) ∖ Claims_b(K_{L₁})\| = \|Avail_F(BoundaryTxnPlanId) ∖ Claims_b(K_{L₂})\|`. This is cited directly. It needs no premise that every carried `b` claim lies inside `Avail_F`: entry-established claims on unavailable names keep their input-map relation and do not enter the count. |
 | Lifetimes | A Parallel-free traversal contains only three `b` states: retained (claimed), terminally released (removed by discard), and live-pending for the Gate's own body probe, which contains no other preparation. The cited, live but unretained sibling state does not arise. |
 
-AV therefore needs **neither UNIF-e nor B-ELIG as hypotheses**. It needs ELIG and HLC on `Reach_F`, ENTRY-PROV among its root-input premises, the ACC eligible-remainder form of invariant (ii), and the Parallel-free HLC-π as part of invariant (iii), together with its existing reader-transport, AAD and FFNE steps for every non-name decision. Those steps are where SNE-G-TRANSPORT's subject matter is actually discharged, inside AV's own induction, so AV does not cite TRANSPORT as a lemma.
+AV therefore needs **neither UNIF-e nor B-ELIG as hypotheses**. It needs ELIG and HLC on `Reach_F`, ENTRY-PROV among its root-input premises, the ACC eligible-remainder form of invariant (ii), and the Parallel-free HLC-π as part of invariant (iii), together with its existing reader-transport, Atomic Admission Determinacy and Fold Fresh-Name Equivariance steps for every non-name decision. Those steps are where SNE-G-TRANSPORT's subject matter is actually discharged, inside AV's own induction, so AV does not cite TRANSPORT as a lemma.
 
 **Effective decision for these two sorts.** Preparation needs only nonemptiness of two sets formed from a declared supply minus finite sets. The effective name-feasibility decider of [Lifting Termination and Decidability](lifting-termination-and-decidability.md) §1 settles it:
 - for an explicitly finite supply, by a finite test;
@@ -158,7 +158,7 @@ AV therefore needs **neither UNIF-e nor B-ELIG as hypotheses**. It needs ELIG an
 No extra general joint-matching decision procedure is inferred for other identifier sorts.
 
 **Boundary examples.**
-- **J1:** `Choice(g₁[NO], g₂[YES])` with `b ∈ {b₀}`. `g₁` issues with `b₀`; the discard releases `b₀` (ELIG 5); `g₂` prepares `b₀` again with a distinct `e`. The same holds on both sides.
+- **J1:** `Choice(g₁[NO], g₂[YES])` with `b ∈ {b₀}`. `g₁` issues with `b₀`; the discard releases `b₀` (ELIG 5); `g₂` prepares `b₀` again with a distinct `e`. The same holds on both sides. Now take this Choice as the first child of a Sequence followed by a third Gate. If `g₂` fully admits and the Choice result is retained, the third Gate receives a ledger claiming `b₀` through `g₂`. Even with a third eligible evaluation name, no plan name remains for that preparation.
 - **H1:** with a single `e`, `H = {e₀}` after `g₁`, so `E = ∅` and `g₂` is `NotPrepared` on both sides.
 - **Incoherent history example:** with `Avail={e₀,e₁}`, `Claims_e(K)={e₀}`, `H_L={e₀}` and `H_fold={e₁}`, the second side violates HLC; equal history size alone would not establish preparation agreement.
 

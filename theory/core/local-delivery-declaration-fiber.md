@@ -71,8 +71,8 @@ Then:
    In the current ordinary local-delivery realization, where the reference of
    `support_anchor(d)` is exactly `PathSupportRef_F((e_delta, gamma_delta))`,
    it is also determined by that reference alone, and the two readouts agree.
-   The same holds in any frame that adopts the optional isolation law
-   (D-P5A-11): no anchor reference of `LCSRoleKey(r)` contains the
+   The same holds in any frame that adopts the optional
+   **delivery isolation law**: no anchor reference of `LCSRoleKey(r)` contains the
    `LocalDeliverySupportPlan` incidence of another subdeclaration. Without that
    law, in other frames the anchor contains its own edge but may not identify it
    alone.
@@ -176,9 +176,6 @@ these keys with the rest. No consumer statement changes.
   obligation is introduced, and no node-family, co-location or origin-index law is
   used.
 - **No implementation or Rust correspondence** is asserted.
-
-## Other Notes:
-Metavore manually changed version and replaces_version
 
 ---
 

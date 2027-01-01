@@ -125,7 +125,7 @@ Thus `~=_exec` is an equivalence relation.
 
 Two traces are not equivalent when one omits an ultimate failure source or chooses one of several incomparable sources as the unique cause.
 
-## 10. Identity transport
+## 10. Scoped-identity transport
 
 For one fixed realized problem, execution correspondence fixes the admitted episode/evaluation incidence and every prospective crossing or Gate-attestation artifact identity supplied by that problem. Typed fresh renaming may vary raw spellings only through the many-sorted isomorphism witnessing `T1 ~=_exec T2`; it may not change which `GateEvaluationRef`, `GateAttestationPlanRef`, `GateAttestationObsIdPlan`, other `GateProspectiveIds(b)` member (Boundary Transaction Envelope §10.4), source record, or produced Gate Attestation an event realizes.
 

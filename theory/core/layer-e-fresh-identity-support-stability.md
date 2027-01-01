@@ -154,7 +154,7 @@ have the same readiness or private semantic outcome. Such a stronger transition
 equivariance theorem would require an explicit extensionality premise and is not
 asserted here.
 
-For QS-B1 this is the needed identity-side fact: adjacent independent
+This is the identity-side fact used when commuting independent steps: adjacent independent
 serialization cannot acquire a new semantic distinction merely because raw
 fresh names were allocated in a different implementation order.
 

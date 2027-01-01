@@ -59,14 +59,13 @@ boundary-spanning and is not in `N_ord`.
 
 Every execution-relevant node has one valid CommitGroupId.
 
-When a fixed current-Core `RFrame` selects the P4 **reference-node
+When a fixed current-Core `RFrame` selects the **reference-node
 discipline**, classify each required admitted role host by [Realization Commit Groups](realization-commit-groups.md) §2.1. Its `commit_N` assignment is its
 owner's `Independent` or enclosing `Atomic` group, independent of the provenance
 of any cited carrier. Representation-only interiors under that fixed frame may remain
 `NonCommitting`. No node assignment is inferred from a foreign source artifact
 identity; no new group is formed by sharing a citation. This canonical check
-is narrower than a still-open all-profile execution-duty classifier (S30,
-formerly S20 SQ12).
+is narrower than a still-open all-profile execution-duty classifier.
 
 Every Boundary Transaction footprint is one complete atomic group. Every Gate
 delivery support role and factor edge belongs to that same group.
@@ -121,7 +120,7 @@ edge has the Action source `τ` under `origin_E`, belongs to `RFoot(τ)` and to
 the correct `Internal`, same-locus and same-group dependency structure. No
 zero-length path or directed self-edge can discharge an incidence (F-WF11).
 The capability-interface node of `q` is the tail of no key whose slot is not
-`q` and the head of no key (D-P2-3). Finally,
+`q` and the head of no key (capability-node exclusivity). Finally,
 no node of a keyed path is shared with another occurrence's footprint.
 
 One edge never represents two keys ([FlowGraph Edge Semantics](flowgraph-edge-semantics.md) §1);
@@ -129,8 +128,8 @@ unlabelled reachability proves no incidence. Neither the `Assign` listed item
 by itself nor optional `Carries_F` constitutes incidence exposure. These checks
 preserve existing F-WF4, F-WF10–11a, F-WF13–16 and F-WF21 obligations. They
 neither impose universal one-node-per-role representation nor prescribe
-Gate-side authority emission, `OriginIndex_τ`, or the three other S20 SQ1
-kinds.
+Gate-side authority emission, `OriginIndex_τ`, or the evidence,
+failure-support and auxiliary-plan kinds of F-WF8c.
 
 ## F-WF8c — Exact ordinary evidence, failure-support and auxiliary incidence closure
 
@@ -152,32 +151,34 @@ edge has the Action source `τ` under `origin_E`, belongs to `RFoot(τ)`, is an
 `Internal`, same-locus dependency and respects the occurrence's commit group.
 Each node hosting an evidence-use, failure-support or auxiliary-plan role hosts
 only roles of that family from `τ`, meets no dependency edge other than keyed
-edges of that family, and is no frontier node (D-P3-1). In particular no evidence-use role node is shared with another
+edges of that family, and is no frontier node (support-node exclusivity). In particular no evidence-use role node is shared with another
 occurrence, and neither a failure-support nor an auxiliary-plan role shares the
 node of `act_R(τ)`.
 
 Optional carriage on these edges is no incidence exposure. These checks
 preserve F-WF4, F-WF10–11a, F-WF13–16 and F-WF21, and prescribe nothing for
-Gate-side evidence or for the committed auxiliary event (S22).
+Gate-side evidence or for the committed auxiliary event.
 
 ## F-WF8d — Canonical ordinary plan-role node integrity
 
-For ordinary realizations under a fixed `RFrame` selecting the P4
+For ordinary realizations under a fixed `RFrame` selecting the
 **reference-node discipline**, every admitted
 `AuthMutPlanRef(τ,m)`, `ProjPlanRef(τ,π)`, and `(τ,π,δ)` has one exact
 declaration-indexed `SemanticSupport` role on its own distinct plan node,
 private from all other declaration-indexed plan roles, carrier interfaces,
-Action/P3 nodes and other occurrences (D-P4-1/D-P4-2). This constrains the
+Action-plan, evidence, failure-support and auxiliary-plan nodes, and other occurrences (reference-profile plan-role classification,
+FlowGraph Node Families §5; declaration-node exclusivity, Action Occurrence
+Realization §7). This constrains the
 **selected reference representation**, not arbitrary canonical realizations
 relative to other lawful fixed frames. F-WF8d is not an unconditional
 all-profile test.
 
-The `ProjectionSourcePlan` under P4 is the same direct PSP-SINGLE edge
+The `ProjectionSourcePlan` under this discipline is the same direct PSP-SINGLE edge
 required by F-WF8f: an input source uses the occurrence's input interface;
-for a non-input admitted source reference P4 represents `ref_R(τ,π)` as an
+for a non-input admitted source reference it represents `ref_R(τ,π)` as an
 occurrence-owned private `CarrierInterface` source-reference role which retains
 the exact cited identity, not the referenced artifact's representation node
-(D-P4-4). The canonical
+(private source reference). The canonical
 source-reference host is private to the projection declaration even when the
 admitted referenced artifact identity is shared. Both endpoints
 remain within `RFoot(τ)` and in the occurrence's one executable group.
@@ -204,7 +205,7 @@ Separately, for every `m ∈ AuthMut_a` the ordinary `CapabilityMutationPlan` in
 
 These are explicit **all-frame** conformance restrictions. F-WF8b/c continue
 to own their five prior ordinary kinds, F-WF8a continues to own local delivery,
-and F-WF8d is still a separate P4-only node-host discipline. F-WF10/11/15,
+and F-WF8d is still a node-host rule for the reference-node discipline only. F-WF10/11/15,
 carriage restrictions, resource-edge questions and Gate-side semantics remain
 applicable independently.
 
@@ -225,16 +226,18 @@ group on absorption). The edge is `Dep`, `Internal` and source-grounded in
 For a bound input the source role is that occurrence's typed input interface;
 for an admitted non-input source it is the exact declaration-owned `ref_R`
 reference role. This role must have a graph host in every frame, but **only**
-the P4 reference-node discipline requires the separate private
+the reference-node discipline requires the separate private
 `srcproj_R(τ,π)` `CarrierInterface` host. Other frames may co-locate lawful
 roles while retaining their separate typed identities and EdgeIds; this
 all-frame obligation does not impose a general role-to-node bijection.
 The cited external source's node is not recruited into `RFoot(τ)` or the
 executable group by this law. No global source taxonomy, source availability,
 carriage license, execution read, or non-input source-item exposure is inferred.
-F-WF8d remains the P4-specific host discipline; F-WF8a/b/c/e are otherwise
-unchanged. This is a deliberate all-frame restriction replacing the former
-unspecified PSP carrier-detail refinement permission.
+F-WF8d remains the host rule of the reference-node discipline, and F-WF8a/b/c/e
+are unaffected. This is a deliberate all-frame restriction: in every
+frame, each projection-source key requires one direct edge between the specified
+distinct hosts. Carrier-detail refinement may not replace that edge with a path
+or change its specified source.
 
 ## F-WF9 — Boundary closure
 
@@ -381,7 +384,7 @@ E_info ⊆ E_dep
 Every `Carries` label is typed, finite, and supported by the edge kind and
 admitted origin.
 
-**SQ6-A+ frame-relative formation.** For one completed realized
+**Frame-relative formation.** For one completed realized
 `F : FlowGraph[P_R]`, every actually used `Carries_F(e,γ)` is typed by the
 same fixed `P_R` and retains exact `view_(P_R)(γ)`. Its exact edge-kind upper
 bound and its own admitted declaration/transfer/Gate license are each checked.
@@ -392,7 +395,7 @@ Empty permitted carriage remains empty. The `P_R` typing index is fixed by
 its realization frame and cannot be deduced from `E_info` when that set is
 empty.
 
-**SQ6-T2 F-WF13 formation discipline.** For a pipeline-derived realized graph, F-WF13 is judged under the immutable `P_R` of the validated admission-frame selection and checks every emitted `(e,γ)` against its *actual* view and source-owned license. The validation is over a completed candidate graph, never a presupposed pre-realization property. It does not certify full downstream Base, presentation, delivery or Gate crossing. A failed item/kind/contract check rejects the output. Empty carriage requires no item proof but does not infer or erase the retained `RTypingCert` instance. The kind-to-source ownership matrix is [FlowGraph Edge Semantics](flowgraph-edge-semantics.md) §3.5.
+**F-WF13 formation discipline.** For a pipeline-derived realized graph, F-WF13 is judged under the immutable `P_R` of the validated admission-frame selection and checks every emitted `(e,γ)` against its *actual* view and source-owned license. The validation is over a completed candidate graph, never a presupposed pre-realization property. It does not certify full downstream Base, presentation, delivery or Gate crossing. A failed item/kind/contract check rejects the output. Empty carriage requires no item proof but does not infer or erase the retained `RTypingCert` instance. The kind-to-source ownership matrix is [FlowGraph Edge Semantics](flowgraph-edge-semantics.md) §3.5.
 
 ## F-WF14 — Carrier exactness
 
@@ -407,7 +410,7 @@ edge carries exactly that same item.
 A Gate delivery support role carries exactly one `GateDeliverySupport` item. Its
 factor edge carries exactly the same item, including transaction, evaluation,
 declaration, slot, closed source, ordered loci, support role, and all four
-O3-A Gate typing reference fields.
+Gate typing reference fields.
 
 When both receiving and body-entry `BoundaryOutput` edges arise from the same
 Relocate resource slot, they preserve the same exact source-slot item and
@@ -508,10 +511,10 @@ exact retained non-ownable carrier reference of the corresponding Deliver slot.
 A projection-sourced Gate delivery support item names the exact producing
 `ActionOccurrenceId` and schema-local `ProjectionDeclarationId`; that pair
 resolves to one projection-plan role in the contained body (a `SemanticSupport`
-node under the P4 reference-node discipline), and the role's locus matches the
+node under the reference-node discipline), and the role's locus matches the
 closed source locus.
 
-A record- or attestation-sourced item names exactly one retained member reference `RecordPlanRef(b,j)` (or the exact attestation subfamily reference), never only a record kind. Every Gate delivery support item also satisfies the BTR §7.1 four-field fidelity check; same-kind record substitution or any corrupted field is rejected.
+A record- or attestation-sourced item names exactly one retained member reference `RecordPlanRef(b,j)` (or the exact attestation subfamily reference), never only a record kind. Every Gate delivery support item also satisfies the [Boundary Transaction Realization](boundary-transaction-realization.md) §7.1 four-field fidelity check; same-kind record substitution or any corrupted field is rejected.
 
 ## F-WF20 — Structural and journal non-escalation
 
@@ -541,11 +544,11 @@ input reference to a current-problem producer is not itself a license for an
 additional in-problem dependency edge. Layer E may not treat a free-text source
 class as permission to consume an unrepresented current-episode output.
 Whether the declared execution-only value is actually fixed, supplyable and
-locus-lawful in a valid R→E assembly remains an explicit S20 `ExecSourceOK`
+locus-lawful in a valid R→E assembly remains an open
 Research question; this sentence does not relax any existing completeness
 obligation or assert that all declared source classes are supplyable.
 
-**O3-A Gate completeness.** The complete semantic dependency and carriage declaration includes the exact source typing identity, admitted views and steps in the Gate support carrier as F-resident reference fields; downstream use of that support core assumes no unrepresented external source-view resolver.
+**Gate completeness.** The complete semantic dependency and carriage declaration includes the exact source typing identity, admitted views and steps in the Gate support carrier as F-resident reference fields; downstream use of that support core assumes no unrepresented external source-view resolver.
 
 ## F-WF22 — No implementation leakage
 

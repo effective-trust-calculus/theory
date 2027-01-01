@@ -139,7 +139,7 @@ ledger and therefore must satisfy `LedgerCoherent_F(K0)`.
 
 
 
-**S29 Gate evaluation claim projection (RED-Seq; E-ORIGIN).** A retained `GateEvalContract(ε̂)` induces exactly one `GateEvaluationId` fresh claim on its own `e`, in addition to its single planned-identity claim on `b`. No other contract or plan induces a `GateEvaluationId` claim. The staged claim is an identity of the retained contract; it does not erase the fact that issued `e` remains unavailable after an aborted or discarded probe. The `GateEvalContract` is the provisional origin root of an isolated Accepted body child ledger. `RootSeed_g` is a derived exclusion view, never an independent retained ResourceClaims row.
+**Gate evaluation claim projection (RED-Seq; E-ORIGIN).** A retained `GateEvalContract(ε̂)` induces exactly one `GateEvaluationId` fresh claim on its own `e`, in addition to its single planned-identity claim on `b`. No other contract or plan induces a `GateEvaluationId` claim. The staged claim is an identity of the retained contract; it does not erase the fact that issued `e` remains unavailable after an aborted or discarded probe. The `GateEvalContract` is the provisional origin root of an isolated Accepted body child ledger. `RootSeed_g` is a derived exclusion view, never an independent retained ResourceClaims row.
 ## 2. Capability reservations
 
 `CapReservations` maps each live capability token selected for authority use to exactly one outstanding authority-reservation role. A token already reserved in the ledger is unavailable to an independent later candidate.
@@ -163,7 +163,7 @@ exclusive-claim rule for Borrow.
 Sequential reuse after successful completion is handled by execution followed by
 re-lifting.
 
-**Gate-root/Action resource-claim identification (S20 RS-(E) source successor).** A
+**Gate-root/Action resource-claim identification.** A
 Gate's prepared Relocate resource slot `(b,s,ρ_s)` fixes one provisional
 exclusive `RootSeed_g` exclusion during its guarded-body probe; it does not by
 itself insert an orphan `ResourceClaims` entry before the transaction plan is
@@ -217,7 +217,7 @@ collision. A fresh claim does not make a planned resource or capability live.
 If the containing transaction is discarded, its claims are released without
 semantic history unless a later diagnostic doctrine says otherwise.
 
-**Qe-F1 name-only claim.** `GateCapOutClaim_b(s,k,i) : FreshClaim[CapId]`
+**Name-only claim.** `GateCapOutClaim_b(s,k,i) : FreshClaim[CapId]`
 reserves only the typed identity `CapOut^plan_b(s,k,i)` of the specific
 `CapabilityPlan_b` output position. It is owned by `BoundaryTxnPlan(b)` and
 carried with that plan through child merge and realization without duplication.
@@ -328,7 +328,7 @@ even if that committed source is otherwise locally visible.
 
 
 
-**S29 exact accepted root.** A Gate evaluation lawfully in provisional `Accepted` may form the exact transaction-root exclusion for a body probe. The provisional root is not a committed owner and is not an independently retained claim. Only successful closure incorporates the Gate's own prepared `b` and its attributed authorized source claims, with no duplicate root claim.
+**Exact accepted root.** A Gate evaluation lawfully in provisional `Accepted` may form the exact transaction-root exclusion for a body probe. The provisional root is not a committed owner and is not an independently retained claim. Only successful closure incorporates the Gate's own prepared `b` and its attributed authorized source claims, with no duplicate root claim.
 ## 11. Child ledgers
 
 Sequence may extend the current ledger directly. Parallel, Choice, and Gate use
@@ -374,8 +374,8 @@ Every distinguished Gate-attestation structural-record plan retained by a bounda
 Every retained local-delivery declaration induces exactly one FreshClaims entry
 as specified by [Action Occurrence](action-occurrence.md), including contained occurrences. Supplied
 DeliveryId values are disjoint from committed identities and other retained
-fresh claims of that sort. Probe rollback restores the incoming ledger and
-fresh-name state. Success, direct failure and blocked noncommit finalize the
+fresh claims of that sort. Probe rollback restores the incoming ledger. Gate
+evaluation names already issued remain excluded for the episode. Success, direct failure and blocked noncommit finalize the
 claim through the exact executable-group footprint under
 [Realized Execution Problem](realized-execution-problem.md) §2.4.
 

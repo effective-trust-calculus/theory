@@ -154,7 +154,7 @@ query-input availability
 
 It may not inspect undeclared ambient state or hidden witness internals.
 
-**O2 term staging.** Every `Cond(g)` term must be defined before the query: static Gate/slot/record-member declarations (including declared class names and artifact-view declarations), selected static profile tables, local admission and preparation-bound references, or expressly declared query inputs. It may not name a closure-defined term such as `ClosedSource_b(s)`, `v_s`, `w_s`, `DeliveryTyping_b(s)`, `GateDeliveryPlan_b(s)` or an identity keyed by `BoundaryTxnPlanId`. An ill-staged condition is a **static schema failure**, not a runtime source-match failure. A well-staged author condition may examine static declaration values, but never discharges a post-YES G2 conjunct.
+**Term staging.** Every `Cond(g)` term must be defined before the query: static Gate/slot/record-member declarations (including declared class names and artifact-view declarations), selected static profile tables, local admission and preparation-bound references, or expressly declared query inputs. It may not name a closure-defined term such as `ClosedSource_b(s)`, `v_s`, `w_s`, `DeliveryTyping_b(s)`, `GateDeliveryPlan_b(s)` or an identity keyed by `BoundaryTxnPlanId`. An ill-staged condition is a **static schema failure**, not a runtime source-match failure. A well-staged author condition may examine static declaration values, but never discharges a post-YES G2 conjunct.
 
 ## 8. Obligation and query specification
 
@@ -238,7 +238,7 @@ Artifact on atomic success; no additional independent record-delivery channel
 arises from this declaration. Side-availability is still conditional on lawful
 Base introduction or delivery.
 
-**O1 declared class sort.** The classification declaration has a disclosure component named by a static `DName` (or `⊥`), interpreted under the admission-selected profile only when the applicable source judgment requires it ([Observation Artifact](observation-artifact.md) §6).
+**Declared class sort.** The classification declaration has a disclosure component named by a static `DName` (or `⊥`), interpreted under the admission-selected profile only when the applicable source judgment requires it ([Observation Artifact](observation-artifact.md) §6).
 
 ### 11.2 Producer-declared episode-use scope mode (first scope)
 

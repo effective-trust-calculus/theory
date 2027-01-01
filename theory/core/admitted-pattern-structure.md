@@ -21,11 +21,13 @@ K ::= KEmpty
     | KSequence(K1, ..., Km)
     | KParallel(K1, ..., Kn)
     | KChoice(p, selected=i, Ki)
-    | KGate(p, GateEvalContract(ε), BTxnPlan, Kbody)
+    | KGate(p, GateEvalContract(ε̂), BTxnPlan, Kbody)
 ```
 
 where every retained child is backed by the same resulting
-[Staged Admission Ledger](staged-admission-ledger.md).
+[Staged Admission Ledger](staged-admission-ledger.md). In each KGate, ε̂ is the exact scoped
+reference carried by the retained Gate contract and its boundary plan
+([Staged Admission Ledger](staged-admission-ledger.md) §13).
 
 ## 3. KEmpty
 
@@ -90,7 +92,7 @@ Unchosen branch probes do not appear in the ledger or admitted structure.
 ## 8. KGate
 
 ```text
-KGate(p, GateEvalContract(ε), BTxnPlan, Kbody)
+KGate(p, GateEvalContract(ε̂), BTxnPlan, Kbody)
 ```
 
 records one accepted Gate evaluation, one complete boundary transaction plan,
@@ -114,7 +116,7 @@ Covered(KAtom(p, OccContract(τ)))            = {p}
 Covered(KSequence(K1,...,Km))                = Covered(K1) ∪ ... ∪ Covered(Km)
 Covered(KParallel(K1,...,Kn))                = Covered(K1) ∪ ... ∪ Covered(Kn)
 Covered(KChoice(p, selected=i, Ki))          = Covered(Ki)
-Covered(KGate(p, GateEvalContract(ε), BTxnPlan, Kbody))
+Covered(KGate(p, GateEvalContract(ε̂), BTxnPlan, Kbody))
                                              = {p} ∪ Covered(Kbody)
 ```
 

@@ -248,7 +248,7 @@ under the fixed `GDRoleKey(b,s)` event template; no Layer E-only allocation
 entitlement is available. This clarification does not reserve a committed
 identity at K or turn an uncommitted name claim into an E success.
 
-**Represented identity sources (S28 Q-e).** The last validity
+**Represented identity sources.** The last validity
 condition is read strictly for every semantic identity that an Atomic group
 publishes on Success, not only for a Gate delivery. Each such identity is
 either the supplied value of one retained typed fresh claim or plan-reserved
@@ -274,8 +274,8 @@ and consumed only by its LDRoleKey on Success. Direct failure and blocked
 noncommit release it. For each direct `CapabilityPlan_b` derivation or attenuation output position
 `(s,k,i)`, its fresh `CapId` is the supplied value of the retained typed
 `GateCapOutClaim_b(s,k,i)` ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §§7, 10.4),
-consumed solely by `BoundaryDARoleKey(b,s,k,i)` ([Commit Contract Event Schema](commit-contract-event-schema.md) §§2.1, 3.0). A fresh-name claim supplies identity, not the §11
-capacity-source witness or the envelope's global source-injectivity proof;
+consumed solely by `BoundaryDARoleKey(b,s,k,i)` ([Commit Contract Event Schema](commit-contract-event-schema.md) §§2.1, 3.0). A fresh-name claim supplies identity, not the
+capacity-source witness of Boundary Transfer Contract §11 or the envelope's global source-injectivity proof;
 both remain independently required for a valid Atomic closure. No Layer E
 allocation policy substitutes for this exact retained source.
 
@@ -453,19 +453,19 @@ ActionContract(τ), group q(τ) (Independent or contained Atomic):
   LocalDeliveryIdClaim_τ(π,δ)                  -> LDRoleKey(τ,π,δ)
 ```
 
-These lines identify source-owned publishing templates, including the new
-Qe-F1 boundary output role ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §§7, 10.4;
-[Commit Contract Event Schema](commit-contract-event-schema.md) §3.0), alongside the pre-existing families
+These lines identify source-owned publishing templates, including the
+boundary output role ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §§7, 10.4;
+[Commit Contract Event Schema](commit-contract-event-schema.md) §3.0), alongside the other families
 ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §§3, 8.2, 10.3–10.4;
 [Action Occurrence](action-occurrence.md) §5 and its local-delivery claim; [Commit Contract Event Schema](commit-contract-event-schema.md) §§3, 3.1, 3.2, 5.1).
 They do **not** exhaust all resource, authority or ordinary publication forms.
 A planned fresh `ResourceId` or other identity with an independently owned
 source must likewise have its exact existing publishing contract and one
-finalizing group; this paragraph does not fabricate an additional CCES role.
+finalizing group; this paragraph does not fabricate an additional Commit Contract Event Schema role.
 
-Qe-F1 closes the represented-source assignment for a *statically formed*
+The boundary output rule closes the represented-source assignment for a *statically formed*
 direct `CapabilityPlan_b` derivation or attenuation output `CapId`, conditional
-on valid admission, complete §11 source evidence, BGSI, a matching value-bearing
+on valid admission, complete Boundary Transfer Contract §11 source evidence, BGSI, a matching value-bearing
 success template, and unique staged-claim finalization. It does not alone
 establish a valid `EAIn` or a nonempty successful construction. The ordinary
 local-delivery `DeliveryId` is already represented: §2.3 sources it from its
@@ -491,7 +491,7 @@ their already-owned use and failure/disposition rules.
 success content may cite them. In particular, a Gate evaluation's issued name
 is not consumed, published or released by any later `Theta(q_b)` finalization.
 Its issue-history and nonreuse rule belong to the K query/evaluation owner
-(the adopted K6 synchronization), including when the Gate later Refuses,
+(Parallel Query Evaluation Schedule §4.2), including when the Gate later Refuses,
 Aborts or the Atomic group fails. K-level claim cleanup may remove provisional
 unpublished names without erasing an issued query identity. This exclusion
 does not assert that structural roots never required their own *K-level*
@@ -512,19 +512,18 @@ K evaluation occurrence while publishing no crossing, record or delivery.
 The designated publisher is a plan-fixed template role even before the group
 succeeds; **designation does not consume a claim**. No role of another group
 may consume this supply, even if it cites its future identity as an admissible
-dependency. This clause is coordinated with CCES §2.2's success-guarded
-`RM-PUB` correction A1; it does not purport to install that still-open text.
+dependency. See Commit Contract Event Schema §2.2 for the publishing rule `RM-PUB`.
 
 In current Core every E-publication supply has a Success-role consumer. A
 declared failure may contribute bounded failure observations or deliveries
 explicitly included by its failure contract (Visibility Snapshot §4), but no
 failure-outcome identity supply is represented in the current corpus. A future
-family of that kind would need an outcome-indexed consumer here and in CCES
+family of that kind would need an outcome-indexed consumer here and in Commit Contract Event Schema
 `RM-PUB`.
 
-### 2.4.3 Publication footprint (W1-FOOT; relative instance)
+### 2.4.3 First-scope publication footprint (W1-FOOT; relative instance)
 
-Suppose `W1Scope(b)` of CCES §3.3 holds, and the
+Suppose `W1Scope(b)` of Commit Contract Event Schema §3.3 holds, and the
 retained first-scope plan has exactly one non-attestation structural-record
 member `j` and one `Deliver` slot `s`, with its source
 `BoundaryRecord(RecordPlanRef(b,j))`. Under a valid `EAIn` and the source-owner
@@ -558,7 +557,7 @@ arbitrary `W1Scope` with `m` non-attestation record members and `n` Deliver
 slots, the same source rules give `1+m+n` E-publication supplies, provided no
 other source-owned publication family is demanded. Neither this counting
 lemma nor claim belonging proves the existence of a valid `EAIn`, constant
-BoundarySuccess, Source/Visibility correctness, or the O4 content clauses.
+BoundarySuccess, Source/Visibility correctness, or the record-content clauses.
 
 ### 2.5 Assembly
 

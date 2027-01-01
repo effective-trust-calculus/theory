@@ -12,7 +12,7 @@ BTxnPlan(b)
 ```
 
 be one admitted Boundary Transaction Envelope plan associated with accepted Gate
-evaluation `ε`.
+evaluation `ε` with scoped reference `ε̂`.
 
 The plan contains finite transfer, record, contained-occurrence, and the exact
 `GateDeliveryPlanSet_b` family defined by [Boundary Transaction Envelope](boundary-transaction-envelope.md) §8.
@@ -62,8 +62,8 @@ This is a planned atomic commit node. It is not a Successful Gate Crossing.
 
 ## 2.1 Gate-evaluation support realization
 
-Resolve the plan's exact accepted `GateEvaluationRef` to its retained
-`GateEvalContract(epsilon)`. Its authority-before-query contract already fixes
+Resolve the plan's exact accepted `GateEvaluationRef` `ε̂` to its retained
+`GateEvalContract(ε̂)`. Its authority-before-query contract already fixes
 separate presenting- and receiving-side matches and footprints:
 
 ```text
@@ -194,7 +194,7 @@ vertex of `Q_exec`.
 Consequently no dependency edge sourced at one Boundary Transaction induces an
 immediate quotient dependency between distinct executable groups.
 
-**Exact body-entry obligation (FC2-α; all frames, selected direct reference
+**Exact body-entry obligation (all frames, selected direct reference
 witness).** For each Relocate live-resource slot `s` in the retained plan of
 Gate `g`, retain the Gate-owned receiving interface keyed
 `(b,BoundaryOutput,receive,s)`. If and only if a retained receiving-side
@@ -234,8 +234,7 @@ not a carrier relation and is not reclassified as Boundary merely because its
 ordinary endpoints lie on opposite Gate sides or in distinct realized domains.
 It remains subject to the transaction's one Atomic group and its ordinary
 control-order semantics. Such a cross-side Sequence inside the Gate body is
-therefore admitted by the repaired realization rule; the older universal
-cross-domain-dependency wording incorrectly excluded it.
+therefore admitted by the realization rule.
 
 No direct ordinary carrier or boundary bypass edge is valid.
 
@@ -297,7 +296,7 @@ boundary realization introduces no outgoing dependency edge from `sup_R(d)`.
 The node is therefore a compact support endpoint, not an untyped bridge from one
 ordinary domain to another.
 
-**O3-A reference-field semantics.** The four added values are copied literally from the already retained `GateDeliveryPlan_b(s)`: `DeliveryTyping_b(s)` supplies the first three, and the immutable attached ViewSpec supplies the steps. `DeliveryTyping_R(γ)` is a **derived projection** of those three stored values, never a fifth stored field. R does not rerun `Den`, inspect source Observation metadata, or derive a view from the boundary item's `ItemView`. The support item's one view remains `ItemView_{P_R}(GateDeliverySupport,destschema_s,class(s))`; the four references are **never presented semantic views**, add no Base, local availability, edge, delivery, success or authority, and cannot be interpreted as a presentation grant. The exact source identity is carried but never dereferenced by the downstream support-core readout.
+**Reference-field semantics.** The four added values are copied literally from the already retained `GateDeliveryPlan_b(s)`: `DeliveryTyping_b(s)` supplies the first three, and the immutable attached ViewSpec supplies the steps. `DeliveryTyping_R(γ)` is a **derived projection** of those three stored values, never a fifth stored field. R does not rerun `Den`, inspect source Observation metadata, or derive a view from the boundary item's `ItemView`. The support item's one view remains `ItemView_{P_R}(GateDeliverySupport,destschema_s,class(s))`; the four references are **never presented semantic views**, add no Base, local availability, edge, delivery, success or authority, and cannot be interpreted as a presentation grant. The exact source identity is carried but never dereferenced by the downstream support-core readout.
 
 **Protected support-kind payload.** For the `GateDeliverySupport` support
 kind, the protected support-kind payload of the committed support core is
@@ -324,7 +323,7 @@ BoundaryRecord(record_plan_ref)
 
 ContainedProjection(occurrence_id, declaration_id)
   matches the exact projection-plan role of that contained Action occurrence
-  (a SemanticSupport node under the P4 reference-node discipline), not a second
+  (a SemanticSupport node under the reference-node discipline), not a second
   realized artifact carrier.
 ```
 
@@ -361,7 +360,7 @@ the closed source is a preparation-bound `BoundArtifact`, its generic presenting
 `BoundaryInput` is separately required by §3, but the `GateDeliveryFactorPlan`
 remains uniquely indexed by the one closed Deliver plan.
 
-**O3-A typing fidelity.** The carrier's four-field tuple `(source_typing_ref, admitted_source_view, admitted_receiving_view, declared_steps)` must equal the retained `(SourceTypingRef_b(s),v_s,w_s,steps_s)`. `RecordPlanRef(b,j)` is transported with the isomorphism on `b`; committed Observation identities are exact; view and step values are literally equal. The typed identity denotes the same exact source as `ClosedSource_b(s)`. Require `⟦declared_steps⟧_{P_R}(admitted_source_view)=admitted_receiving_view` for retained `P_R=P_K`. A record-sourced item identifies one exact member `RecordPlanRef(b,j)`, not only a record kind. `BoundArtifact` values are copied from admitted `DeliveryTyping_b(s)`, never from freshly read metadata. No `ContainedProjection` admission is invented.
+**Source-typing fidelity.** The carrier's four-field tuple `(source_typing_ref, admitted_source_view, admitted_receiving_view, declared_steps)` must equal the retained `(SourceTypingRef_b(s),v_s,w_s,steps_s)`. `RecordPlanRef(b,j)` is transported with the isomorphism on `b`; committed Observation identities are exact; view and step values are literally equal. The typed identity denotes the same exact source as `ClosedSource_b(s)`. Require `⟦declared_steps⟧_{P_R}(admitted_source_view)=admitted_receiving_view` for retained `P_R=P_K`. A record-sourced item identifies one exact member `RecordPlanRef(b,j)`, not only a record kind. `BoundArtifact` values are copied from admitted `DeliveryTyping_b(s)`, never from freshly read metadata. No `ContainedProjection` admission is invented.
 
 ### 7.2 Prospective boundary
 
@@ -403,7 +402,7 @@ Add exactly one edge:
 bnd_R(b) --AttestationDependency[GateRecordPlan(j)]--> rec_R(b,j).
 ```
 
-The historical edge-kind name does not narrow this incidence to portable
+The edge-kind name does not narrow this incidence to portable
 attestations: under [FlowGraph Edge Semantics](flowgraph-edge-semantics.md) it is the typed Boundary
 Transaction record-plan dependency. The edge and support role preserve the same
 exact record-plan item. Canonical boundary realization introduces no outgoing

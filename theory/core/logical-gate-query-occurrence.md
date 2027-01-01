@@ -4,13 +4,15 @@
 
 ## 1. Definition
 
-Let:
+Fix one prepared [Gate Evaluation Occurrence](gate-evaluation-occurrence.md) in episode `η`. Write
+`ε` for its episode-local identifier and `ε̂` for its scoped reference:
 
 ```text
-ε : GateEvaluationId
+ε : GateEvaluationId[η]
+ε̂ = (η,ε) : GateEvaluationRef
 ```
 
-be one prepared [Gate Evaluation Occurrence](gate-evaluation-occurrence.md). A **Logical Gate Query
+A **Logical Gate Query
 Occurrence** is the query-facing projection of that evaluation after the
 bounded query is logically issued.
 
@@ -45,11 +47,8 @@ grants no authority;
 and is compared only under typed fresh-name correspondence.
 ```
 
-A deployment realization refers to the occurrence by:
-
-```text
-GateEvaluationRef(ε̂).
-```
+A deployment realization refers to the occurrence by the same scoped
+reference `ε̂`.
 
 The episode qualification prevents collisions across concurrent or successive
 lifting episodes without turning the pair into a new semantic query object.
@@ -61,7 +60,7 @@ A logical query issue occurs only after:
 ```text
 both local Gate authority matches succeed;
 every other pre-query structural condition succeeds;
-and one complete GateEvalContract(ε) is prepared.
+and one complete GateEvalContract(ε̂) is prepared.
 ```
 
 Logical issue requests the bounded verdict associated with the fixed declared

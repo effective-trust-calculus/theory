@@ -6,6 +6,8 @@ Search for a spelling or browse by initial. Follow the title to the source, then
 
 [Concepts and worked example](../docs/CORE_CONCEPTS.md) · [Reading conventions](../docs/CONVENTIONS.md)
 
+For earlier names of current terms, see [Finding terms from 0.1.0](../CHANGELOG.md#finding-terms-from-010).
+
 Historical spelling **occurrence-origin closure** → **occurrence closure**, Realization Footprint §5.
 
 [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Y](#y)
@@ -125,7 +127,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `Borrow` | [Linear Use Discipline](../theory/core/linear-use-discipline.md) | Borrow |
 | `boundary capability derivation witness` | [Boundary Transfer Contract](../theory/core/boundary-transfer-contract.md) | 11. Capability relocation or derivation |
 | `boundary capability output PubTarget` | [Realized Execution Problem](../theory/core/realized-execution-problem.md) | 2.4.1 E-finalizable staged-claim belonging (FB-BELONG-FORM) |
-| `boundary capability-output success template` | [Atomic Boundary Semantic Contract](../theory/core/atomic-boundary-semantic-contract.md) | 5.2 Direct boundary capability-output template fidelity (Qe-F1) |
+| `boundary capability-output success template` | [Atomic Boundary Semantic Contract](../theory/core/atomic-boundary-semantic-contract.md) | 5.2 Direct boundary capability-output template fidelity |
 | `boundary commit node` | [FlowGraph Node Families](../theory/core/flowgraph-node-families.md) | 3. Boundary-commit node |
 | `boundary commit set` | [Boundary Transaction Envelope](../theory/core/boundary-transaction-envelope.md) | 1. Purpose |
 | `boundary commit-check family` | [Atomic Boundary Semantic Contract](../theory/core/atomic-boundary-semantic-contract.md) | 6. Commit checks |
@@ -163,7 +165,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 
 | Term | Source | Start here |
 |---|---|---|
-| `C5″` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
+| `C5″` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
 | `canonical Action realization` | [Action Occurrence Realization](../theory/core/action-occurrence-realization.md) | 2. Distinguished origin node |
 | `canonical admission semantics` | [Fold Canonicity](../theory/core/fold-canonicity.md) | 1. Statement |
 | `canonical aggregate match` | [Admission Determinism](../theory/core/admission-determinism.md) | 4. Canonical aggregate matching |
@@ -221,7 +223,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `causal execution trace equivalence` | [Causal Execution Trace Equivalence](../theory/core/causal-execution-trace-equivalence.md) | 1. Definition |
 | `Cert_C` | [Deployment Certification](../theory/core/deployment-certification.md) | 3. Certified truth in a deployment |
 | `certified premise extension` | [Deployment Certification](../theory/core/deployment-certification.md) | 4. Premise extension |
-| `CITE-RES` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 3.3 First publication scope, its order, and citation resolution |
+| `CITE-RES` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 3.3 First scope, its order, and citation resolution |
 | `CITE-SRC` | [Typed Delivery](../theory/core/typed-delivery.md) | 7.1 Gate delivery item citation (CITE-SRC) |
 | `classified projection contribution` | [Primary Effect Projection](../theory/core/primary-effect-projection.md) | 9. Classified projection coordinate |
 | `classified projection observation` | [Classified Projection Observation](../theory/core/classified-projection-observation.md) | 1. Definition |
@@ -250,6 +252,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `committed carriage support` | [Committed Carriage Support](../theory/core/committed-carriage-support.md) | 4. Support-presentation-neutral semantic core |
 | `committed carriage-support presentation` | [Committed Carriage Support](../theory/core/committed-carriage-support.md) | 6. Profile-relative support presentations |
 | `committed information projection` | [Visibility Snapshot](../theory/core/visibility-snapshot.md) | 5. Committed information projection |
+| `committed item identity preservation` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 3.1 Gate-delivery publication contract |
 | `committed lifting result` | [Staged Admission Ledger](../theory/core/staged-admission-ledger.md) | 12. Publication boundary |
 | `committed occurrence effect` | [Action Occurrence](../theory/core/action-occurrence.md) | 12. Completion |
 | `committed output index` | [Pattern Carrier Reference](../theory/core/pattern-carrier-reference.md) | 4. Committed output index |
@@ -293,7 +296,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `cross-domain information-path factorization` | [Gate-Mediated Path Factorization](../theory/core/gate-mediated-path-factorization.md) | 2. Information-path statement |
 | `crossing record` | [Successful Gate Crossing](../theory/core/successful-gate-crossing.md) | 3. Committed crossing fact |
 | `crossing worldline` | [Successful Gate Crossing](../theory/core/successful-gate-crossing.md) | 1. Definition |
-| `crossing-record value-source fidelity` | [Atomic Boundary Semantic Contract](../theory/core/atomic-boundary-semantic-contract.md) | 5.1 Crossing-record value-source fidelity (O4-A′) |
+| `crossing-record value-source fidelity` | [Atomic Boundary Semantic Contract](../theory/core/atomic-boundary-semantic-contract.md) | 5.1 Crossing-record value-source fidelity |
 | `crossing-view non-expansion` | [Boundary View Boundedness](../theory/core/boundary-view-boundedness.md) | 1. Statement |
 | `CRSpec_b(j)` | [Bounded Boundary Record](../theory/core/bounded-boundary-record.md) | 3.3 CRSpec — exact first-scope crossing-record core |
 | `CSE_C` | [Evaluator Soundness Classes](../theory/core/evaluator-soundness-classes.md) | 5. Evaluator-existence conditions |
@@ -387,7 +390,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `episode-unstable verdict channel` | [Verdict Interface Necessity](../theory/core/verdict-interface-necessity.md) | 3. Statement |
 | `EpisodeId` | [Episode Scope](../theory/core/episode-scope.md) | 1. Definition |
 | `established query fact` | [Gate Query Transport Realization](../theory/core/gate-query-transport-realization.md) | 6. Externally established facts |
-| `EstablishedStructuralImport` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1a Protocol-neutral historical structural-record import interface (E2) |
+| `EstablishedStructuralImport` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1a Protocol-neutral historical structural-record import interface |
 | `ETC Core primary carrier boundary` | [Closed ETC Primary Effect Signature](../theory/core/closed-etc-primary-effect-signature.md) | 2. Primary carrier boundary |
 | `ETC-valid admission procedure` | [ETC-Valid Admission Procedure](../theory/core/etc-valid-admission-procedure.md) | 1. Definition |
 | `ETC-valid executor` | [ETC-Valid Executor](../theory/core/etc-valid-executor.md) | Opening |
@@ -444,8 +447,8 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `faithful-evaluator boundary` | [Evaluator Soundness Classes](../theory/core/evaluator-soundness-classes.md) | 6. Faithful-evaluator boundary |
 | `FB-BELONG-FORM` | [Realized Execution Problem](../theory/core/realized-execution-problem.md) | 2.4.1 E-finalizable staged-claim belonging (FB-BELONG-FORM) |
 | `FB-ROOT` | [Realized Execution Problem](../theory/core/realized-execution-problem.md) | 2.4.1 E-finalizable staged-claim belonging (FB-BELONG-FORM) |
-| `FEP-EQ` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
-| `FEP-PUB` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
+| `FEP-EQ` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
+| `FEP-PUB` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
 | `finitary static profile` | [Visibility Profile Selection Contract](../theory/core/visibility-profile-selection-contract.md) | 3. Finitary static profile class |
 | `finite implication-chain composition` | [Boxed Implication Composition](../theory/core/boxed-implication-composition.md) | Statement |
 | `finite structural position set` | [Pattern Structural Finiteness](../theory/core/pattern-structural-finiteness.md) | 1. Statement |
@@ -473,7 +476,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `G2_retained` | [Canonical Lifting Fold](../theory/core/canonical-lifting-fold.md) | 3.1 Static realizability typing |
 | `Gate attestation` | [Gate Attestation](../theory/core/gate-attestation.md) | 3. Source provenance and reliance provenance |
 | `Gate attestation event` | [Obligation Truth Layers](../theory/core/obligation-truth-layers.md) | 1. The four layers |
-| `Gate attestation plan set` | [Boundary Transaction Envelope](../theory/core/boundary-transaction-envelope.md) | 10.3.1 First non-attestation producer scope formation (D-ES-1) |
+| `Gate attestation plan set` | [Boundary Transaction Envelope](../theory/core/boundary-transaction-envelope.md) | 10.3.1 First non-attestation producer scope formation |
 | `Gate authority profile pair` | [Gate Schema](../theory/core/gate-schema.md) | 6. Located authority profiles |
 | `Gate cut` | [Gate-Cut Separation](../theory/core/gate-cut-separation.md) | 4. Gate-cut consequence for information carriage |
 | `Gate cut segment` | [Boundary Transaction Realization](../theory/core/boundary-transaction-realization.md) | 6. Boundary factorization rule |
@@ -538,7 +541,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `GR-SUCC` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 5.1 All retained structural-record publication roles |
 | `grounded atomic admission` | [ETC-Valid Admission Procedure](../theory/core/etc-valid-admission-procedure.md) | 4. Grounded ordinary Atom admission |
 | `grounded attestation` | [Staged Attestation Groundedness](../theory/core/staged-attestation-groundedness.md) | 4. Exact relied-upon artifacts |
-| `GroundedAt(H,e,o)` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
+| `GroundedAt(H,e,o)` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
 | `group descendant` | [Commit Group Quotient](../theory/core/commit-group-quotient.md) | 4. Predecessors and descendants |
 | `group execution capsule` | [Realized Execution Problem](../theory/core/realized-execution-problem.md) | 2.1 Pipeline execution assembly input |
 | `group predecessor` | [Commit Group Quotient](../theory/core/commit-group-quotient.md) | 4. Predecessors and descendants |
@@ -557,9 +560,9 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 |---|---|---|
 | `hidden implementation role` | [Pattern Substitution Interface](../theory/core/pattern-substitution-interface.md) | 5. Hidden implementation roles |
 | `hidden witness material` | [Witness Boundary Minimality](../theory/core/witness-boundary-minimality.md) | 1. Universal statement |
-| `HIST-ACCESS` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
-| `HIST-FAITH` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
-| `HIST-LAW` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
+| `HIST-ACCESS` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
+| `HIST-FAITH` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
+| `HIST-LAW` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
 
 ## I
 
@@ -570,7 +573,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `implementation log` | [Implementation Trace Boundary](../theory/core/implementation-trace-boundary.md) | 1. Implementation log |
 | `implementation state` | [Semantic Executor State](../theory/core/semantic-executor-state.md) | 4. Semantic versus implementation state |
 | `implicit capability join` | [Authority Conservation](../theory/core/authority-conservation.md) | No implicit capability join |
-| `ImportedStructuralRecord` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1a Protocol-neutral historical structural-record import interface (E2) |
+| `ImportedStructuralRecord` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1a Protocol-neutral historical structural-record import interface |
 | `incidence anchor set` | [Ordinary Footprint Domain Connectivity](../theory/core/ordinary-footprint-domain-connectivity.md) | 1. Setting |
 | `incidence support set` | [Ordinary Footprint Domain Connectivity](../theory/core/ordinary-footprint-domain-connectivity.md) | 1. Setting |
 | `independent commit group` | [Realization Commit Groups](../theory/core/realization-commit-groups.md) | 4.4 Origin exhaustion |
@@ -696,7 +699,6 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 
 | Term | Source | Start here |
 |---|---|---|
-| `O6-COMMIT` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 3.1 Gate-delivery publication contract |
 | `obligation body` | [Gate Obligation Opacity](../theory/core/gate-obligation-opacity.md) | 4. Why this remains a root privacy commitment |
 | `obligation evaluator` | [Obligation Evaluator](../theory/core/obligation-evaluator.md) | 1. Semantic evaluator |
 | `obligation proof system` | [Obligation Provability Frame](../theory/core/obligation-provability-frame.md) | 2. Candidate kernel `T_ETC¹` |
@@ -739,7 +741,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `operational predicate interpretation` | [Local Admission Comparison View](../theory/core/local-admission-comparison-view.md) | 6. Operational predicate interpretation |
 | `operational requirement slot` | [Linear Requirement Profile](../theory/core/linear-requirement-profile.md) | 1. Operational requirement slot |
 | `operational restriction` | [Linear Requirement Profile](../theory/core/linear-requirement-profile.md) | 1. Operational requirement slot |
-| `ORD-0` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 3.3 First publication scope, its order, and citation resolution |
+| `ORD-0` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 3.3 First scope, its order, and citation resolution |
 | `Ordered Choice` | [Pattern Grammar](../theory/core/pattern-grammar.md) | 6. Ordered Choice |
 | `ordered query-family sum` | [Logical Gate Query Family](../theory/core/logical-gate-query-family.md) | 5. Ordered sum |
 | `ordinary action leaf` | [Atom](../theory/core/atom.md) | 1. Definition |
@@ -767,8 +769,6 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | Term | Source | Start here |
 |---|---|---|
 | `P-Obs` | [Classified Projection Observation](../theory/core/classified-projection-observation.md) | 1. Definition |
-| `P3 role privacy` | [Realization Footprint](../theory/core/realization-footprint.md) | 2.3 Evidence, failure-support and auxiliary-plan incidence |
-| `P4 reference-node discipline` | [Layer R Realization Contract](../theory/core/layer-r-realization-contract.md) | 7. Representation freedom |
 | `Parallel` | [Pattern Grammar](../theory/core/pattern-grammar.md) | 5. Parallel |
 | `parallel implementation family` | [Execution Strategy](../theory/core/execution-strategy.md) | 2. Sequential semantic presentation |
 | `Parallel query-evaluation schedule` | [Parallel Query Evaluation Schedule](../theory/core/parallel-query-evaluation-schedule.md) | 2. Schedule events |
@@ -796,8 +796,8 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `planned output interface` | [Action Occurrence Realization](../theory/core/action-occurrence-realization.md) | 4. Capability interfaces and ordinary authority-incidence constructors |
 | `planned output occurrence` | [Action Occurrence](../theory/core/action-occurrence.md) | 6. Planned output occurrence |
 | `planned primary authority-mutation declaration` | [Action Occurrence](../theory/core/action-occurrence.md) | 5. Admitted occurrence contract |
-| `PO-F1-E2` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first import route) |
-| `PO-F1-I2` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1a Protocol-neutral historical structural-record import interface (E2) |
+| `PO-F1-E2` | [Frozen Episode Protocol](../theory/core/frozen-episode-protocol.md) | 2.5 Committed crossing-record import constructor (first route) |
+| `PO-F1-I2` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1a Protocol-neutral historical structural-record import interface |
 | `PO-F1-SRC` | [Complete Admission Frame](../theory/core/complete-admission-frame.md) | 2.1 Admission-visible structural Observation typing |
 | `point visibility profile` | [Visibility Profile Selection Contract](../theory/core/visibility-profile-selection-contract.md) | 4. Two static reference instances |
 | `portable record schema` | [Gate Schema](../theory/core/gate-schema.md) | 12. Portable record schema |
@@ -911,7 +911,9 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `RecordPublicationRole` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 5.1 All retained structural-record publication roles |
 | `records projection` | [Local Admission Comparison View](../theory/core/local-admission-comparison-view.md) | 4. Records projection |
 | `reference realization existence` | [Reference Realization Existence](../theory/core/reference-realization-existence.md) | 1. Statement and quantifiers |
+| `reference realization theorem` | [Reference Realization Existence](../theory/core/reference-realization-existence.md) | 1. Statement and quantifiers |
 | `reference resolution` | [Pattern Carrier Reference](../theory/core/pattern-carrier-reference.md) | 5. Resolution |
+| `reference-node discipline` | [Layer R Realization Contract](../theory/core/layer-r-realization-contract.md) | 7. Representation freedom |
 | `relative admission decidability` | [Lifting Termination and Decidability](../theory/core/lifting-termination-and-decidability.md) | 2. Statement |
 | `reliance provenance` | [Gate Attestation](../theory/core/gate-attestation.md) | 3. Source provenance and reliance provenance |
 | `RelianceProvenanceRule` | [Gate Schema](../theory/core/gate-schema.md) | 12.1 Gate-attestation production schema |
@@ -961,7 +963,6 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `RPR-INJ` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 5.1 All retained structural-record publication roles |
 | `RPR-NOT` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 5.1 All retained structural-record publication roles |
 | `RPR-TRANS` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 5.1 All retained structural-record publication roles |
-| `RS-(E)-REF` | [Reference Realization Existence](../theory/core/reference-realization-existence.md) | 1. Statement and quantifiers |
 | `runtime structure generation` | [Frozen Episode Structure](../theory/core/frozen-episode-structure.md) | 4. Runtime structure generation |
 | `RV-FRESH` | [Ready Commit Group](../theory/core/ready-commit-group.md) | 4.1 E-publication fresh-claim validity (RV-FRESH) |
 
@@ -1065,6 +1066,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 | `Successful Gate Crossing` | [Successful Gate Crossing](../theory/core/successful-gate-crossing.md) | 1. Definition |
 | `successful primary-declaration nonvoidness` | [Successful Primary Declaration Nonvoidness](../theory/core/successful-primary-declaration-nonvoidness.md) | 1. Statement |
 | `support node` | [FlowGraph Node Families](../theory/core/flowgraph-node-families.md) | 5. Semantic-support node |
+| `support-node exclusivity` | [Realization Footprint](../theory/core/realization-footprint.md) | 2.3 Evidence, failure-support and auxiliary-plan incidence |
 | `support-preserving evidence extension` | [Declared Admission Evidence Support](../theory/core/declared-admission-evidence-support.md) | 9. Support-preserving extension |
 | `support-preserving execution renaming` | [Causal Execution Trace Equivalence](../theory/core/causal-execution-trace-equivalence.md) | 1. Definition |
 | `support-preserving executor-state correspondence` | [Typed Semantic Executor State Equivalence](../theory/core/typed-semantic-executor-state-equivalence.md) | 3. Typed state correspondence |
@@ -1152,7 +1154,7 @@ Historical spelling **occurrence-origin closure** → **occurrence closure**, Re
 
 | Term | Source | Start here |
 |---|---|---|
-| `W1-FOOT` | [Realized Execution Problem](../theory/core/realized-execution-problem.md) | 2.4.3 Publication footprint (W1-FOOT; relative instance) |
+| `W1-FOOT` | [Realized Execution Problem](../theory/core/realized-execution-problem.md) | 2.4.3 First-scope publication footprint (W1-FOOT; relative instance) |
 | `W1-SCOPE-NOM` | [Canonical Lifting Fold](../theory/core/canonical-lifting-fold.md) | 7.5.2 Nominal Gate-record scope reading and same-transaction scope lemma |
 | `W1Scope(b)` | [Commit Contract Event Schema](../theory/core/commit-contract-event-schema.md) | 1.1 Realized role anchors (first scope) |
 | `weak internal connectivity` | [Internal Semantic Projection](../theory/core/internal-semantic-projection.md) | 4. Weak connectivity |

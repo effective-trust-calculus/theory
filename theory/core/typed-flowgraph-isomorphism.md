@@ -27,7 +27,7 @@ A **typed FlowGraph isomorphism** consists of bijections:
 plus typed fresh-name bijections for representation-only planned names where
 needed.
 
-**SQ6-T2 proof-context precision.** In claims involving pipeline-derived graphs, strict typed FlowGraph isomorphism compares graphs in one exact selected profile instance (or an independently specified typed transport, not provided by SQ6). It does not erase or identify unequal `RTypingCert` profile references merely because both carriage relations are empty. Exact admitted origins, graph keys and committed core identities remain separately required.
+**Proof-context precision.** In claims involving pipeline-derived graphs, strict typed FlowGraph isomorphism compares graphs in one exact selected profile instance (or an independently specified typed transport, not provided here). It does not erase or identify unequal `RTypingCert` profile references merely because both carriage relations are empty. Exact admitted origins, graph keys and committed core identities remain separately required.
 
 ## 2. Preserved structure
 
@@ -74,7 +74,7 @@ A consumer that claims invariance under typed FlowGraph isomorphism must factor
 through this normalized footprint projection: it may not distinguish two
 realizations solely by whether such an entry was materialized.
 
-**SQ6-A+ index boundary.** This strict isomorphism is typed
+**Index boundary.** This strict isomorphism is typed
 relative to a single fixed carriage-typing interpretation `P_R` for both
 realizations. It preserves every used `γ : CarriageItem_(P_R)` and its exact
 `view_(P_R)(γ)` meaning. It does **not** convert a graph typed under `P_R`

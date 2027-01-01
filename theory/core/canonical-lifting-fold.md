@@ -15,6 +15,10 @@ where `P` is first reduced to the desugared core grammar.
 
 The fold is defined recursively by constructor.
 
+**Recursive calls and prior issues.** Read each displayed recursive call at its reached position in the actual traversal. At each new Gate preparation, exclude every evaluation name already issued in the episode. Episode entry excludes names issued in earlier calls of that episode. Within this call, carry the exclusions from all earlier issues, including those in discarded probes, through each continuation. In particular, a Sequence child inherits the exclusions from issues in earlier children even when their probes restored the saved ledger. Restoration never makes an issued evaluation name available again in the episode.
+
+The displayed signature suppresses this proof history. It adds no ledger field or result component. These requirements do not establish that the canonical fold implements lawful multi-Gate designation or determine a Parallel search schedule.
+
 A root call `fold_lift(P; F, K0)` fixes the **call baseline** `B := K0`. Every
 recursive invocation made by §§3–8 for that call inherits the same `B`. It is
 consulted only by `FutureOutputRef` resolution ([Pattern Carrier Reference](pattern-carrier-reference.md)
@@ -29,7 +33,7 @@ The recursive fold admits two **domain-indexed input classes**: `OrdIn(F,K)` for
 The ordinary result remains exactly `(K,R,K1)`. Logical Gate query interaction
 is recorded by the separate [Query-Instrumented Layer K Judgment](query-instrumented-layer-k-judgment.md).
 
-Erasing that instrumentation yields this fold judgment definitionally. Query
+Erasing the record gives this same derivation’s ordinary judgment. Comparing ordinary results across derivations separately requires the applicable uniqueness premises. Query
 instrumentation does not alter branch selection, reservations, fresh-name
 allocation, exact residuals, or the Layer R input.
 
@@ -110,7 +114,7 @@ fold_lift(Atom(c); F, K0)
 
 No partial Atom ledger extension survives failure.
 
-**Step-6 refinement for accepted Gate probes (S20 RS-(E) source successor).**
+**Step-6 refinement for accepted Gate probes.**
 `RootSeed_g` marks each exact prepared Relocate source occurrence as excluded
 from independent resource claims during the guarded-body probe, including
 presenting-side local comparisons. Its single exception is a first **ordinary**
@@ -129,7 +133,7 @@ planned resource and capability exclusions remain unchanged.
 
 
 
-**S29 source reader/route-transport discipline.** Each Atom projects the lawful `FrameIn` at its declared locus and resolves its declared reference before source-locality checks. For a receiving transaction resource, only an authorized resolved `TransactionInputRef(g,s)` can take the scoped locality branch; a direct reference naming the same resource does not gain that permission. RootSeed attribution is checked at the resource claim step, not used to create an ambient source. `Γ` reads committed capability state, not the resource overlay; staged capability-use restrictions reside in the child ledger. Added Gate-local evidence support is empty. Every policy operation reads only the declared resolved arguments, and `VDeclOK` / typed local delivery and fresh Action identities preserve the installed §3 discipline.
+**Source reader/route-transport discipline.** Each Atom projects the lawful `FrameIn` at its declared locus and resolves its declared reference before source-locality checks. For a receiving transaction resource, only an authorized resolved `TransactionInputRef(g,s)` can take the scoped locality branch; a direct reference naming the same resource does not gain that permission. RootSeed attribution is checked at the resource claim step, not used to create an ambient source. `Γ` reads committed capability state, not the resource overlay; staged capability-use restrictions reside in the child ledger. Added Gate-local evidence support is empty. Every policy operation reads only the declared resolved arguments, and `VDeclOK` / typed local delivery and fresh Action identities preserve the §3 discipline.
 
 **Atom-reader transport lemma (source-local; comparison boundary).** For corresponding lawful `OrdIn` inputs or corresponding Gate-flat `TxnIn_g` inputs and the same Atom structural origin, the resolved declared reads, route classifications, staged claim checks, match graph and declared semantic orders transport under the established-name map whenever the corresponding source-owned reader and predicate hypotheses hold. Evidence, profile, policy, structural constraints and dependent reference checks retain their own transport conditions. Reading only declared arguments does not imply covariance of every predicate on those arguments.
 
@@ -153,7 +157,7 @@ For an admitted structure `K` with ledger `KLedger` and a profile `P`, define:
 RTypeOK(K, KLedger, P)
   :=  for every KAtom(p, OccContract(τ)) in K, including the contained
         Atoms of every Gate body, with schema a and locus λ:  VDeclOK(P, a, w)
-      and for every KGate(p, GateEvalContract(ε), BTxnPlan(b), Kbody) in K:
+      and for every KGate(p, GateEvalContract(ε̂), BTxnPlan(b), Kbody) in K:
         G1(b, P) and G2_retained(b, P).
 ```
 
@@ -177,9 +181,7 @@ profile.
 Because a failed check is an ordinary Atom or Gate failure, it takes part in
 Ordered Choice branch selection and in Parallel family feasibility exactly as an
 authority, evidence or binding failure does: a branch whose Atom fails `RTypeOK`
-is not selected, and a later branch may be. Selection remains a deterministic
-function of the frame, which includes the profile binding, so Admission
-Determinism and Fold Canonicity are unaffected. Under a different profile the
+is not selected, and a later branch may be. The profile check uses the fixed profile binding and introduces no independent choice. Under a different profile the
 same Pattern may select a different branch; that is a different admission frame
 (Complete Admission Frame §1.1).
 
@@ -313,7 +315,7 @@ For:
 OrderedChoice(P1,...,Pn)
 ```
 
-probe each branch in order against the same `(F,K0)`.
+Probe branches in declared order against the saved `(F,K0)` until the first full admission or exhaustion. Restore `K0` after each nonempty residual. Keep the inherited call baseline and exclude every evaluation name already issued in this episode. The displayed child call denotes the reached probe with those exclusions.
 
 For the least index `i` with:
 
@@ -327,8 +329,7 @@ return:
 (KChoice(position,selected=i,Ki), Empty, KiLedger)
 ```
 
-Every earlier partial or failed probe and every later unchosen branch contributes
-nothing, including planned resource claims.
+Earlier probes contribute no retained contracts or staged claims, including planned resource claims. Their issues remain actual. Later arms are unvisited.
 
 If no branch fully admits:
 
@@ -378,11 +379,11 @@ conditions before publication of GateEvalContract(ε̂)
 
 If preparation fails, do not query and return the unchanged whole Gate residual.
 
-**O2 declared decision read set.** The pre-query decisions consult only their individually declared typed inputs, including ownable `Relocate`/`Derive` provenance and authorized `Cond(g)` and `QuerySpec(g)` reads. Static metadata carried into `GateEvalContract` without being consulted by a decision is not automatically an input to that decision. Source-specific `Deliver` compatibility, closure, G1 and G2 remain post-YES.
+**Declared decision read set.** The pre-query decisions consult only their individually declared typed inputs, including ownable `Relocate`/`Derive` provenance and authorized `Cond(g)` and `QuerySpec(g)` reads. Static metadata carried into `GateEvalContract` without being consulted by a decision is not automatically an input to that decision. Source-specific `Deliver` compatibility, closure, G1 and G2 remain post-YES.
 
 
 
-**S29 pre-query timing and boundary.** The exact presenting-side source-locality and incoming-claim checks, and feasible preparation of both `e` and `b` for this individual Gate, precede query issuance. When they fail, return the unchanged whole Gate residual without query, preserving the applicable source-specific stop class (`PreQueryStructuralRefusal`/`NotPrepared` for structural and name-formation refusal, not for authority refusal). A sibling Parallel probe may still issue independently from the same incoming ledger; later joint family conflict is not retroactive `NotPrepared`. The issued name `e` must additionally respect the episode-history exclusion, whether or not its Gate probe eventually survives.
+**Pre-query timing and boundary.** The exact presenting-side source-locality and incoming-claim checks, and feasible preparation of both `e` and `b` for this individual Gate, precede query issuance. When they fail, return the unchanged whole Gate residual without query, preserving the applicable source-specific stop class (`PreQueryStructuralRefusal`/`NotPrepared` for structural and name-formation refusal, not for authority refusal). A sibling Parallel probe may still issue independently from the same incoming ledger; later joint family conflict is not retroactive `NotPrepared`. The issued name `e` must additionally respect the episode-history exclusion, whether or not its Gate probe eventually survives.
 ### 7.2 Bounded query
 
 Issue exactly the declared query for `ε`.
@@ -398,8 +399,8 @@ On `YES`, validate that `ε` may enter **provisional** `Accepted` under
 [Gate Evaluation Occurrence](gate-evaluation-occurrence.md) §§10–11 and construct the exact
 two-locus Gate transaction frame. Full Gate retention still awaits
 successful body admission, source closure, G1/G2 and envelope validation;
-a subsequent failure takes the post-acceptance `Aborted` route of GEO §12.
-Construct `F_g^txn = BuildTxnFrame(F,GateEvalContract(ε̂))` from the fixed frame and the accepted **prepared** Gate contract (§10 CAF): unchanged committed presenting projection, exact scoped receiving resource-role overlay and `Scope_g=(ε̂,b)`. The current Core adds no body-scoped evidence-support family, no committed owner or authority and no second fresh-name supply. It is independent of successful body completion and Deliver closure.
+a subsequent failure takes the post-acceptance `Aborted` route of Gate Evaluation Occurrence §12.
+Construct `F_g^txn = BuildTxnFrame(F,GateEvalContract(ε̂))` from the fixed frame and the accepted **prepared** Gate contract (Complete Admission Frame §10): unchanged committed presenting projection, exact scoped receiving resource-role overlay and `Scope_g=(ε̂,b)`. The current Core adds no body-scoped evidence-support family, no committed owner or authority and no second fresh-name supply. It is independent of successful body completion and Deliver closure.
 
 
 
@@ -482,7 +483,7 @@ separately completes the Gate record fields, source/receiving views and
 transform typing. Neither check grants Gate delivery authority beyond the
 existing `Xfer` `Deliver` slot.
 
-**O1/O2 owner partition.** Closure owns exact source existence, uniqueness, form, identity and the applicable declared slot-policy identity obligation. For `ExactHistoricalCrossingLineage`, require a closed `BoundArtifact` whose exact CarrierRef resolves to one established CAF §2.1a non-attestation historical crossing-record entry; conversely, a historical source of this first supported class must select this tag, not the same-b tag or an omitted/unsupported policy; do not require derived SourceTypingRef at closure. The full G-H chain is checked in G2. For same-b `ExactSourceLineage`, retain the exact same-b RecordPlanRef requirement; G1 owns item typing; G2 owns the full record class equality, finite compatibility, source/receiver restriction interpretation, stored-recipient check, source typing and transform validity. All failures after YES take `BoundaryEnvelopeValidationFailure`; no implicit pre-query compatibility check is retained. Typed Delivery §8 checks actual committed-field agreement rather than re-evaluating K permission. A separately declared pre-query `Cond(g)` does not waive G2.
+**Division between closure, G1 and G2.** Closure owns exact source existence, uniqueness, form, identity and the applicable declared slot-policy identity obligation. For `ExactHistoricalCrossingLineage`, require a closed `BoundArtifact` whose exact CarrierRef resolves to one established Complete Admission Frame §2.1a non-attestation historical crossing-record entry; conversely, a historical source of this first supported class must select this tag, not the same-b tag or an omitted/unsupported policy; do not require derived SourceTypingRef at closure. The full G-H chain is checked in G2. For same-b `ExactSourceLineage`, retain the exact same-b RecordPlanRef requirement; G1 owns item typing; G2 owns the full record class equality, finite compatibility, source/receiver restriction interpretation, stored-recipient check, source typing and transform validity. All failures after YES take `BoundaryEnvelopeValidationFailure`; no implicit pre-query compatibility check is retained. Typed Delivery §8 checks actual committed-field agreement rather than re-evaluating K permission. A separately declared pre-query `Cond(g)` does not waive G2.
 
 
 
@@ -529,7 +530,7 @@ G2(b,P_K;F) := G2_record(b,P_K) and
 G2_non_scope(s,b,P_K;F) :=
     (selector_s,destschema_s,steps_s) is a formed fixed ViewSpec of s;
     the one GateDeliveryIdClaim_b(s) is valid and compatible with
-      the retained transaction fresh-claim namespace (BTE §8.2);
+      the retained transaction fresh-claim namespace (Boundary Transaction Envelope §8.2);
     v_s := Den_{P_K}(selector_s, ClosedSource_b(s)) is defined uniquely;
     w_s := ⟦steps_s⟧_{P_K}(v_s) is defined and in destschema_s;
     for an imported `BoundArtifact`, PolicySnapshot.TransferSourceSupport
@@ -572,7 +573,7 @@ G2_record(b,P_K) :=
   source-formed record field independently of G1's label check; and
   its one prospective ObservationId (GateRecordObsIdClaim_b(j), or
   GateAttestationObsIdPlan(b,j) for an attestation member) is formed, unique
-  and compatible with the retained fresh-claim namespace (BTE §§10.3–10.4).
+  and compatible with the retained fresh-claim namespace (Boundary Transaction Envelope §§10.3–10.4).
 ```
 
 `G2_non_scope` and `RecordDisclosureOK` are local names for the displayed conjuncts, not new source-selection or authority judgments. Evaluate the independent slot checks and the applicable source-identity/scope rule together before retaining the plan. In the historical case §7.5.3 checks G-H1–G-H3 and G-H5 against the derived exact source, and G-H4 cites the already evaluated non-scope conjunction. Neither the latter nor its disclosure subexpression invokes the source episode-scope rule.
@@ -621,10 +622,10 @@ all required local authority / projection plans owned by the contained Actions
 all bounded structural records
 ```
 
-**Qe-F1 boundary output identity closure (before retention).** Form the
+**Boundary output identity closure (before retention).** Form the
 statically grounded `CapabilityPlan_b` output-entry positions of
 [Boundary Transaction Envelope](boundary-transaction-envelope.md) §7. Each uses a typed
-`CapOutputEntrySpec_g(s,k)` and the exact BTC §11 bound source witness.
+`CapOutputEntrySpec_g(s,k)` and the exact Boundary Transfer Contract §11 bound source witness.
 Reject a missing, duplicated, wrong-kind, unsupported, verdict-generated or
 post-evaluation-invented entry/position. `Attenuate` is an output-entry kind,
 not a transfer mode. Form exactly one
@@ -668,13 +669,15 @@ law, not a new permission or an independent axiom. Clauses (i) and (ii) are
 decided before the query by §7.1.
 
 Validate atomicity, ownership, linearity, conservation, Gate-delivery source
-closure, semantic-effect channel exhaustiveness, and the Qe-F1 output-claim
+closure, semantic-effect channel exhaustiveness, and the boundary output-claim
 and BGSI conditions above.
 
-On success, merge the Gate probe into the outer ledger and return:
+On success, merge the Gate probe into the outer ledger and return the
+following result with the same prepared contract used to build the
+transaction frame:
 
 ```text
-(KGate(p,GateEvalContract(ε),BTxnPlan,Kbody), Empty, Kmerged)
+(KGate(p,GateEvalContract(ε̂),BTxnPlan,Kbody), Empty, Kmerged)
 ```
 
 On failure, including post-acceptance body, G1/G2, manifest or envelope
@@ -713,7 +716,7 @@ scope permits the current episode" (§7.5.1). It covers one source case only.
 - the closed source is `ClosedSource_b(s) = BoundaryRecord(RecordPlanRef(b,j))`;
 - `j ∈ StructuralRecordPlan_b \ GateAttestationPlanSet_b`, for the same retained
   `b` ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §§8, 10.1, 10.3);
-- the member's `episode_scope_P` was formed under BTE §10.3 as a nominal
+- the member's `episode_scope_P` was formed under Boundary Transaction Envelope §10.3 as a nominal
   episode identity `η`.
 
 In that case the conjunct holds exactly when:
@@ -743,8 +746,8 @@ conjunct for:
 - any Gate-attestation member;
 - any non-nominal scope value.
 
-Their readings remain open under S28-ESCOPE. No general denial rule is
-installed here.
+Their readings remain open. No general denial rule is
+stated here.
 
 **Lemma W1-SCOPE-NOM.** Fix a well-formed `F`, a retained `b` and a
 `Deliver` slot `s` of it, with:
@@ -799,7 +802,7 @@ For a `BoundArtifact` naming an imported **non-attestation Gate crossing record*
 
 ```text
 G-H1  the bound CarrierRef has the lawful pre-query type/identity binding;
-G-H2  Boundary Transaction Envelope §8.1 Den resolves uniquely to one established CAF §2.1a entry h;
+G-H2  Boundary Transaction Envelope §8.1 Den resolves uniquely to one established Complete Admission Frame §2.1a entry h;
       SourceTypingRef_b(s), h.desig, h.meta and the same committed o agree;
 G-H3  h's E2 construction judgment is valid, not a mere asserted token;
 G-H4  the exact independently evaluated G2_non_scope(s,b,P_K;F) of
@@ -830,7 +833,7 @@ delivery or effective delivery. It creates no pre-query permission lookup.
 Attestation members, attestation evidence import and `ContainedProjection`
 are **not** given a new scope reading here. Nor is any protocol-index,
 carry-count, temporal or lineage-relative scope constructor introduced.
-The existing nominal W1-SCOPE-NOM lemma remains exactly its original
+Lemma W1-SCOPE-NOM is only a
 same-transaction, non-attestation single-conjunct result.
 
 ## 8. Repeat
@@ -872,8 +875,7 @@ has happened.
 
 This definition determines retained admission semantics. It does not by itself
 compare query histories of distinct valid Parallel schedules or transport
-realizations. Those are companion relations and do not weaken the canonical
-ordinary result.
+realizations. Those histories are outside the retained triple. Their issue exclusions can affect later preparation. Agreement of ordinary results across schedules requires the applicable comparison premises.
 
 ## 12. Admission evidence boundary
 
@@ -899,7 +901,7 @@ The Atom occurrence construction forms each LocalDeliveryIdClaim specified by
 [Action Occurrence](action-occurrence.md) in the canonical declaration order using the frame's
 existing typed fresh-name supply. Formation is part of the transactionally
 staged occurrence construction. Failure and discarded Choice, Parallel or Gate
-probes restore the incoming staged claims and fresh-name state. Only retained
+probes discard their tentative local-delivery claims. Issued evaluation names remain excluded even after restoration of the ledger (§§6–7). Only retained
 occurrences contribute these claims to the output ledger.
 
 ---

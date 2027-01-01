@@ -130,7 +130,7 @@ domain family is exact ([Ordinary Footprint Domain Connectivity](ordinary-footpr
 
 - every evidence-use, failure-support and auxiliary-plan role node, and every
   interior node of a keyed path, joins `Dom_F(act_R(τ))`;
-- the three P3 kinds change no other domain relation;
+- the evidence, failure-support and auxiliary-plan kinds change no other domain relation;
 - outside those nodes, the only merges join `Dom(act_R(τ))` with the domains
   of `τ`'s capability interfaces and authority-use destinations. Under
   H-WIT⁻ and H-SRC⁻ of the cited theorem, the possibly effective anchors
@@ -138,9 +138,9 @@ domain family is exact ([Ordinary Footprint Domain Connectivity](ordinary-footpr
   not sourced from a bound input.
 
 Such a merge can place the Action-plan nodes of two occurrences in one realized
-domain **if** independently lawful non-SQ1 structure already connects their
+domain **if** independently lawful structure outside those keyed incidences already connects their
 respective anchor components (subject to the theorem's hypotheses). For the
-fixed P4 reference-node discipline, two projections citing the same pre-existing
+fixed reference-node discipline, two projections citing the same pre-existing
 artifact have **distinct** occurrence-owned `srcproj_R(τ,π)` reference hosts:
 shared source identity alone is not a shared `NodeId` or an `E_int` connection.
 A non-reference profile proposing shared source hosts needs separate role,

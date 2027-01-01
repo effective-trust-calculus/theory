@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite Effective Trust Calculus and identify the edition or commit you used."
 type: software
-version: "0.1.0"
+version: "0.1.1"
 title: "Effective Trust Calculus"
 authors:
   - family-names: Ernst

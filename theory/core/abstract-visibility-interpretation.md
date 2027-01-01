@@ -228,7 +228,7 @@ reinterpretation, Gate disclosure amplification or transport by `δ_V`
 follows from the mere selection of `Q`. Any *new* same-history `Q` transport theorem would require
 independent exact compatibility of used carriage, fixed support cores and
 committed delivery fields, plus the existing `Q`-specific validation.
-No `Q≠P_R` constructor, bridge or sufficiency theorem is added here. A same-history snapshot under `Q ≠ P_R` does not read items or committed fields typed under `P_R` unless the history uses no such item or field; any future bridge must at least satisfy used-view agreement on the used views and ingress keys, which is a necessary screen and not a bridge ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §6; Visibility Snapshot §2; owner choice OC-5, adopted in the scoped Option A decision). Existing independently lawful snapshot uses remain governed by their existing rules; SQ6 does not promote them to cross-profile carriage retyping. Nor is an independent `κ` interface added.
+No `Q≠P_R` constructor, bridge or sufficiency theorem is added here. A same-history snapshot under `Q ≠ P_R` does not read items or committed fields typed under `P_R` unless the history uses no such item or field; any future bridge must at least satisfy used-view agreement on the used views and ingress keys, which is a necessary screen and not a bridge ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §6; Visibility Snapshot §2). Existing independently lawful snapshot uses remain governed by their existing rules; this section does not promote them to cross-profile carriage retyping. Nor is an independent `κ` interface added.
 
 This selection has no semantic ownership over the exact Base declaration
 family, which remains fixed by application/deployment; `Q`-ineligible
@@ -303,7 +303,7 @@ The information preorder does not itself authorize disclosure.
 Recipient eligibility, classification, portability, episode scope, and Gate
 slot eligibility remain separate declared conditions.
 
-**O1-A1 first-scope non-inference.** Finite artifact/view disclosure compatibility is a separate conjunction, not a consequence of `≼_P` and not an authority or availability mechanism. Its table interpretation is owned by [Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §2.2b.
+**First-scope non-inference.** Finite artifact/view disclosure compatibility is a separate conjunction, not a consequence of `≼_P` and not an authority or availability mechanism. Its table interpretation is owned by [Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §2.2b.
 
 ## 5. Default deny
 

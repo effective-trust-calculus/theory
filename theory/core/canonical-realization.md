@@ -41,8 +41,7 @@ reference realization frame `RFrame_ref[P_R]` ([Layer R Realization Contract](la
 §7), that claim is supplied by [Reference Realization Existence](reference-realization-existence.md) for the
 selected reference frame, under its stated finite Gate-flat current-Core
 quantifiers. This does not extend construction existence to another frame. For another well-formed frame, satisfiability of its representation
-rules for every admitted input is the open all-frame obligation of S30
-(formerly S20 SQ5, SQ12).
+rules for every admitted input is an open all-frame obligation.
 
 **Carriage emission rule.** The realizer emits a nonempty carriage item only
 where a source contract makes the item mandatory. Every emitted item has exactly
@@ -219,7 +218,7 @@ within the selected branch.
 For:
 
 ```text
-KGate(p, GateEvalContract(ε), BTxnPlan(b), Kbody)
+KGate(p, GateEvalContract(ε̂), BTxnPlan(b), Kbody)
 ```
 
 use [Boundary Transaction Realization](boundary-transaction-realization.md).
@@ -329,7 +328,7 @@ Therefore canonical realization terminates and produces a finite FlowGraph.
 The canonical realizer does not query new evidence, rematch capabilities, run
 private ActionSpec semantics, or commit any semantic effect.
 
-## 12. Structural-identity preservation
+## 12. Scoped structural-identity preservation
 
 Canonical realization preserves exactly the scoped `GateEvaluationRef` carried by each admitted Gate/Boundary contract and every `GateAttestationPlanRef` / `GateAttestationObsIdPlan` pair contained in a boundary transaction's structural-record plan, and every other member of that transaction's prospective identity family `GateProspectiveIds(b)` (Boundary Transaction Envelope §10.4).
 

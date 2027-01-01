@@ -62,7 +62,7 @@ representation this is a typed `CarrierInterface` role in `RFoot(τ)`.
 Distinct requirement slots remain separate semantic roles and selected tokens;
 they never share a capability-interface node, and no capability interface
 shares a node with `act_R(τ)` or a use-destination role ([Realization Footprint](realization-footprint.md)
-§2.2, D-P2-3).
+§2.2, capability-node exclusivity).
 
 The source-keyed `CapabilityAvailability` constructor requires one **semantic
 incidence** for each `q`, with key `(τ,CapabilityAvailability,q)`:
@@ -93,7 +93,7 @@ endpoint-port interpretation under the realization profile of the fixed `RFrame`
 The canonical reference realization uses the represented input/output interfaces,
 the one projection-plan role of §7 for `ProjPlan(τ,pi)`, and the Action-plan node;
 this does **not** fix a universal node family or co-location rule for other
-profiles (S20 SQ4).
+profiles.
 
 The `AuthorityUse` constructor requires one separate semantic incidence for
 each `v`, keyed `(τ,AuthorityUse,v)`:
@@ -157,7 +157,7 @@ class, commit, release or spend a reservation, or produce the failure payload.
 The canonical constructor emits one direct edge; a refinement is the one keyed
 path of [Realization Footprint](realization-footprint.md) §2.3. The role's node hosts only
 failure-support roles of `τ`, and no dependency edge other than failure-support
-edges meets it (D-P3-1).
+edges meets it (support-node exclusivity).
 
 Reservation representation is not `DA`.
 
@@ -178,8 +178,9 @@ indexed relation recognized by the realization profile
 ([Realization Footprint](realization-footprint.md) §2). Independently of that exposure, realization
 contains one occurrence-local **evidence-use role** `ev_R(τ,u)` per slot. It
 belongs to this occurrence's citation, not to the cited artifact: two
-occurrences citing one artifact have two evidence-use roles on distinct nodes. Several evidence-use roles of `τ` may share one node
-(D-P3-1).
+occurrences citing one artifact have two evidence-use roles on distinct nodes
+([Realization Footprint](realization-footprint.md) §2.3). Several evidence-use roles of `τ` may share one node
+(support-node exclusivity).
 
 The evidence constructor requires one semantic incidence keyed
 `(τ,EvidenceAvailability,u)`:
@@ -223,7 +224,7 @@ For each planned incidence:
 represent `ResourceDerivationPlan` carrying the exact typed derivation fact or
 input view required by the ActionSpec. In current Core the carried item is the
 input view of the source input `i`, typed as in §3; a derivation-fact item with
-its own view constructor is a future Core carriage-license design.
+its own view constructor would need a future Core carriage-license design.
 
 These edges are plans. Committed `V` and `D_res` arise only on successful
 completion.
@@ -240,7 +241,7 @@ successful source-disposition and output/provenance contract
 loc(tau).
 ```
 
-Under the fixed P4 **reference-node discipline**, the role is a distinct `SemanticSupport` plan-node host keyed by `AuthMutPlanRef(tau,m)` (D-P4-1/D-P4-2), not a carrier node for a future capability result. The choice fixes the reference encoding; it does not deny other lawful frames their separately audited representation freedom.
+Under the fixed **reference-node discipline**, the role is a distinct `SemanticSupport` plan-node host keyed by `AuthMutPlanRef(tau,m)` (reference-profile plan-role classification, FlowGraph Node Families §5; declaration-node exclusivity), not a carrier node for a future capability result. The choice fixes the reference encoding; it does not deny other lawful frames their separately audited representation freedom.
 Write `mut_R(tau,m)` for that declaration-indexed mutation-plan realization role. Its existence does not itself publish created authority.
 
 **Mutation-plan incidence (CMP).** Each admitted `m` requires exactly one direct, unrefined `CapabilityMutationPlan` edge, keyed `(tau,CapabilityMutationPlan,m)`, from `act_R(tau)` to `mut_R(tau,m)`. The two hosts must be distinct. The canonical constructor emits that edge, and **CMP-SINGLE** requires precisely that edge in every lawful `RFrame`. No representation-only interior node, path refinement, branch, substitute, duplicate, unmatched edge or shared-key encoding can replace it. The edge is `Dep`, `Internal`, same-locus, occurrence-origin, in the exact executable group, and bears one exact `key_tau` identity under [Realization Footprint](realization-footprint.md) §2.4 and F-WF8e. This expressly withdraws the old licence for several CMP representation edges. It supplies the H-WIT_7 `act_R(tau) -> mut_R(tau,m)` witness directly; it does not create a second declaration, commit group or output authority.
@@ -266,7 +267,7 @@ committed counterpart is the output-source provenance in the DA publication
 for `DARoleKey(tau,m,j)`; failure commits none of that successful DA provenance.
 
 This constructor does not affect projection or auxiliary-plan representations,
-and does not determine concrete `CarriageItem_P` before SQ6/SQ11.
+and does not by itself determine a concrete `CarriageItem_P`.
 
 For every admitted `ProjPlan(tau,pi)`, realization contains exactly one
 projection-plan role preserving:
@@ -282,10 +283,11 @@ loc(tau).
 Write `proj_R(τ,π)` for that declaration-indexed projection-plan semantic role
 in every frame; it does not mandate one `NodeId` per role.
 
-Under the fixed P4 reference-node discipline, the projection-plan role is a
+Under the fixed reference-node discipline, the projection-plan role is a
 distinct `SemanticSupport` node keyed by `ProjPlanRef(tau,pi)`
-(D-P4-1/D-P4-2), not the produced Observation Artifact.
-**All-frame projection source-role and origin law (S20-SQ3-C2).** Each admitted
+(reference-profile plan-role classification, FlowGraph Node Families §5; declaration-node exclusivity), not the produced Observation Artifact.
+
+**All-frame projection source-role and origin law.** Each admitted
 `ProjPlan(τ,π)` has exactly one **semantic source role** `srcRole_R(τ,π)`
 scoped to that declaration and occurrence. If its admitted source is the bound
 input slot `x_π`, the role is `in_R(τ,x_π)`; otherwise it is an
@@ -300,7 +302,7 @@ Every frame must represent the role on an ordinary, same-locus graph host
 within `RFoot(τ)` and its executable group so that the source-to-plan edge
 has a genuine endpoint. The role may share a graph host with other lawful
 roles when their independent co-location laws permit; it is not required to
-use a private P4-style `CarrierInterface` node. Identity and exact declaration
+use a private `CarrierInterface` node. Identity and exact declaration
 ownership survive any such co-location.
 
 **PSP-SINGLE (every frame).** For each `π ∈ Proj_a`, the canonical constructor,
@@ -312,7 +314,8 @@ F-WF8f). This `Dep`/`Internal` edge is Action-origin `τ`, at `loc(τ)`,
 in `RFoot(τ)` and its exact executable group, including atomic absorption.
 No extra, unmatched, duplicate, zero-length or multi-edge PSP path, interior
 refinement, or rematched source is permitted. Separate `π` keys remain
-separate edges even when their endpoint hosts coincide in a non-P4 frame.
+separate edges even when their endpoint hosts coincide in a frame that does not select the reference-node
+discipline.
 This *withdraws* the former general permission to refine PSP carrier detail;
 it does not restrict separately grounded carrier representation owned by
 other lawful constructors. It does not claim availability, `ExecIn_a` reads,
@@ -329,7 +332,7 @@ projection declarations cite the same artifact. The `ProjectionSourcePlan` edge
 runs from that interface into the
 projection-plan node. Two occurrences citing one pre-existing artifact therefore
 retain their distinct reference-role nodes while sharing the *semantic reference*
-only (D-P4-4). For the fixed reference-node discipline both endpoints are in the one ordinary
+only (**private source reference**). For the fixed reference-node discipline both endpoints are in the one ordinary
 occurrence footprint and executable group, including after atomic absorption;
 the external referenced artifact is not assigned either group's identity.
 The referenced source remains the **exact locally available typed source view**
@@ -342,9 +345,9 @@ subject to the admitted projection contract and the still-open `ExecIn_a`
 source-class/dataflow audit. This representation adds no independent
 `ResourceAvailability`, evidence-use or carrying dependency.
 
-The P4 reference representation instantiates the same PSP-SINGLE edge between
+The reference-node discipline instantiates the same PSP-SINGLE edge between
 its private source/plan-role hosts. Other frames retain the semantic role and
-the single keyed direct edge without inheriting P4's node privacy. Carrier
+the single keyed direct edge without inheriting that private host. Carrier
 detail remains a separate realization/carriage question, not permission to
 refine, branch or duplicate `ProjectionSourcePlan` itself.
 
@@ -377,8 +380,8 @@ loc(tau).
 
 Under the frame's selected profile the item has the one view
 `ItemView_{P_R}(LocalDeliverySupport, destschema_a(π,δ), classification of π)`,
-typed at admission by check V2 of [ActionSpec Semantic Contract](actionspec-semantic-contract.md) §13 (owner
-choice OC-9). The fields listed above are the item's reference fields, not its
+typed at admission by check V2 of [ActionSpec Semantic Contract](actionspec-semantic-contract.md) §13. The
+fields listed above are the item's reference fields, not its
 view. Several subdeclarations may share one support-item view; their items stay
 distinct by these fields, which `CarriageChecked` compares with the retained
 declaration ([Typed Semantic Carriage](typed-semantic-carriage.md) §1.2). The support-descriptor view is not
@@ -386,9 +389,9 @@ the view of any observation the subdeclaration may later deliver; carrier
 exactness of that delivery remains governed by Typed Semantic Carriage §8 and
 Typed Delivery §4.
 
-Under the fixed P4 reference-node discipline the local-delivery-support role is a separate
+Under the fixed reference-node discipline the local-delivery-support role is a separate
 `SemanticSupport` node keyed by `(tau,pi,delta)` and distinct from every other
-declaration-indexed mutation, projection or local-delivery plan role (D-P4-2).
+declaration-indexed mutation, projection or local-delivery plan role (declaration-node exclusivity).
 The projection-plan support item still names the planned artifact/payload/metadata
 view specified by the declaration; no committed payload or receiving carrier is
 created by the classification.
@@ -422,7 +425,7 @@ remain two roles, keyed by their distinct `z`.
 
 The exactly-one requirement counts **semantic role identities**, not
 FlowGraph nodes. Several separately indexed auxiliary roles of `τ` may share
-one node under D-P3-1 ([Realization Footprint](realization-footprint.md) §2.3); co-location never
+one node under support-node exclusivity ([Realization Footprint](realization-footprint.md) §2.3); co-location never
 merges their roles or weakens the listed-item exposure law.
 
 Write `aux_R(τ,z)` for the auxiliary-plan realization role of `AuxPlan(τ,z)`. The auxiliary constructor requires one
@@ -435,27 +438,26 @@ semantic incidence keyed `(τ,AuxiliaryPlan,z)`:
 The canonical constructor emits one direct edge; a refinement is the one keyed
 path of [Realization Footprint](realization-footprint.md) §2.3. The role's node hosts only
 auxiliary-plan roles of `τ`, and no dependency edge other than auxiliary-plan
-edges meets it (D-P3-1),
-which fixes the node-family rule this clause previously left to S20 SQ4.
+edges meets it (support-node exclusivity).
 If a carriage contract separately and exactly licenses an item, it is the
 declared plan and record shape, never the payload value. The committed
-auxiliary record and its success event role are owned downstream (S22).
+auxiliary record and its success event role are owned downstream.
 
 Layer R does not execute `Sem_a`, fill the auxiliary payload value, publish the
 record, or make it observer-available.
 
-**P4 reference-profile declaration-node privacy (D-P4-2).** When the fixed
-realization frame selects the P4 reference-node discipline,
+**Reference-profile declaration-node exclusivity.** When the fixed
+realization frame selects the reference-node discipline,
 each indexed `AuthMutPlan(tau,m)`, `ProjPlan(tau,pi)`, and local delivery `(tau,pi,delta)`
 has a dedicated plan-node host. It shares no node with another declaration-indexed
-plan role, Action-plan role, P3 role, carrier role, or other occurrence. This is a
+plan role, Action-plan role, evidence, failure-support or auxiliary-plan role, carrier role, or other occurrence. This is a
 reference representation discipline, **not** a role-to-node bijection across all
 lawful realization profiles. “Canonical realization” elsewhere in Current Theory
 is relative to its fixed `RFrame`; it does not by itself require every lawful
 `RFrame` to select this particular reference-node discipline. In another profile,
 any co-location must independently preserve exact source keys and must not introduce unlicensed `F_dep` strict
 precedence; a full source-role-graph reflection criterion remains a separately
-audited proof obligation (S30, formerly S20/SQ5), not a proved theorem of this clause.
+audited proof obligation, not a proved theorem of this clause.
 
 Dependencies preserve source, requirement, classification, locus, and auxiliary
 record origin as applicable. Planned authority/projection roles do not enter the
@@ -484,7 +486,7 @@ A graph containing `act_R(τ)` but omitting a required discharge, declared failu
 class, evidence-use binding, output, derivation, declaration-indexed mutation-plan
 role, declaration-indexed projection-plan role, local-delivery-support, or
 auxiliary-plan realization role, omitting an occurrence-owned `srcRole_R(τ,π)` graph-host role of §7
-(including the `srcproj_R(τ,π)` private interface required under P4),
+(including the `srcproj_R(τ,π)` private interface required by the reference-node discipline),
 omitting the exact direct PSP-SINGLE edge for any `π`, or omitting any
 mandatory keyed incidence (keyed paths of §§2.2–2.3 and single edges of
 §§2.4–2.5 of [Realization Footprint](realization-footprint.md)), is not occurrence-closed.

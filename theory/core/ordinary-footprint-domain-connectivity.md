@@ -55,7 +55,7 @@ H-SRC⁻   H-SRC with each such witness path disjoint from E_SQ1.
 ```
 
 The canonical realization satisfies all four with single edges of the kinds
-of those sections, none of which is an SQ1 kind.
+of those sections, none of which is a kind of `E_SQ1`.
 
 For part C, define for each ordinary `τ`:
 
@@ -168,16 +168,16 @@ domain in `F` implies linkage, but linkage does not imply a shared domain in
 > induction, occurrence linkage in `F` equals occurrence linkage in `F⁻`.
 >
 > **(C).** *Step 1: isolation.* In `F⁻` no node of `S` meets an `E_int` edge. An
-> interior node of a keyed path `E_k` meets no edge outside `E_k` (D-P2-2,
+> interior node of a keyed path `E_k` meets no edge outside `E_k` (path-interior exclusivity,
 > Realization Footprint §§2.2–2.3), and `E_k ⊆ E_SQ1`. A node hosting an
 > evidence-use, failure-support or auxiliary-plan role meets no dependency edge
-> other than keyed edges of `E_P3` (D-P3-1), and `E_int ⊆ E_dep`. Each node of
+> other than keyed edges of `E_P3` (support-node exclusivity), and `E_int ⊆ E_dep`. Each node of
 > `S` is an endpoint of an `E_int` edge of `F`, hence lies in `N_ord`. So it is
 > its own component of `F⁻_int`.
 >
 > *Step 2: separation.* Call `τ` keyed when `K_SQ1(τ)` is nonempty. No anchor of
 > a keyed occurrence lies in `S`, and the sets `S(τ)` are pairwise disjoint.
-> - A node hosting a P3 role hosts only P3 roles (D-P3-1). An anchor is
+> - A node hosting a P3 role hosts only P3 roles (support-node exclusivity). An anchor is
 >   `act_R(τ)`, a capability interface, or a use destination, which is an
 >   input, output or projection-plan role or `act_R(τ)` (Action Occurrence
 >   Realization §4). So no anchor hosts a P3 role.
@@ -190,10 +190,10 @@ domain in `F` implies linkage, but linkage does not imply a shared domain in
 >     `CapabilityAvailability` key.
 >
 >   An endpoint of a simple path is not its interior. It meets an edge of that
->   key, so it is not interior to another key either (D-P2-2).
+>   key, so it is not interior to another key either (path-interior exclusivity).
 > - A node of `S(τ)` meets an edge of a key of `τ`: a P3 role is a terminal of its
 >   key, and an interior node lies on its key's path. A node of `S(σ)` meets
->   edges of `σ`'s keys only, under D-P3-1 for role nodes and D-P2-2 for
+>   edges of `σ`'s keys only, under support-node exclusivity for role nodes and path-interior exclusivity for
 >   interiors. So for `τ ≠ σ`, `S(τ)` and `S(σ)` are disjoint.
 >
 > If `τ` is not keyed, `Anch(τ) = {act_R(τ)}` and Step 3 gives
@@ -227,7 +227,7 @@ domain in `F` implies linkage, but linkage does not imply a shared domain in
 >
 > (C3) is the same argument with `E_P3`, `F^{∖P3}`, `S_P3(τ)` and
 > `V_P3(τ) = {act_R(τ)} ∪ S_P3(τ)`, with "keyed" meaning `K_P3(τ)` nonempty.
-> - Isolation in `F^{∖P3}` uses D-P3-1 and the key-privacy of P3 interiors.
+> - Isolation in `F^{∖P3}` uses support-node exclusivity and path-interior exclusivity for P3 keys.
 > - Every P3 path has `act_R(τ)` as an endpoint, so the anchor set is the
 >   single node `act_R(τ)`, and the least equivalence relation is `~_{F^{∖P3}}`
 >   itself.
@@ -242,11 +242,11 @@ domain in `F` implies linkage, but linkage does not imply a shared domain in
 
 - **Action-plan domains can merge in a general permitted incidence configuration.**
   The abstract part (C) permits merges when two occurrence footprints are
-  connected already by non-SQ1 internal structure and separate SQ1 anchor
+  connected already by internal structure outside `E_SQ1` and separate `E_SQ1` anchor
   attachments join the respective components. Its earlier illustrative example
-  assumed that one shared pre-existing artifact `s` was the *same physical source
+  assumed that one shared pre-existing artifact `s` was the *same graph
   node* for two occurrences' projection plans. **That specific realization is
-  not licensed by the D-P4-4 reference-node choice:** each ordinary occurrence
+  not licensed by the private source reference rule:** each ordinary occurrence
   instead owns a distinct source-reference interface while both may cite the
   same admitted artifact identity. Mere shared citation therefore creates no
   `F_int` edge and no shared domain. Any alternative profile proposing a shared
@@ -264,15 +264,15 @@ domain in `F` implies linkage, but linkage does not imply a shared domain in
     or through an authority-used projection not sourced from a bound input
     (C4).
 - **Pendant families.** The P3 incidences only attach support structure to an
-  existing Action-plan domain. This depends on D-P3-1: a further dependency
+  existing Action-plan domain. This depends on support-node exclusivity: a further dependency
   edge at a P3 role node can merge domains. `CapabilityAvailability` merges
   `Dom_{F⁻}(cap_R(τ,q))` with the Action-plan domain. That domain is a singleton
   unless the profile gives the interface non-keyed dependency edges, which
-  D-P2-3 does not forbid. `AuthorityUse` is the only kind that reaches roles
+  capability-node exclusivity does not forbid. `AuthorityUse` is the only kind that reaches roles
   of other families.
 - **Hypotheses.** (B) needs no node-sharing rule: only that every incidence
   edge lies in `E_int` with both endpoints in one footprint. (C) uses INC-COVER,
-  INC-PATH, D-P2-2 and D-P3-1, but not D-P2-1 or D-P2-3. (B) also follows from
+  INC-PATH, path-interior exclusivity and support-node exclusivity, but not path exclusivity or capability-node exclusivity. (B) also follows from
   (C2), since `Anch(τ) ⊆ RFoot(τ)`.
 - [Gate-Mediated Path Factorization](gate-mediated-path-factorization.md) is unaffected: the incidence edges are
   `Internal`, so licensed carriage on them adds only intra-domain `F_info`

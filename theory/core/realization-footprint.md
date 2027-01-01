@@ -65,11 +65,11 @@ For each ordinary projection `π`, all lawful frames now retain the semantic
 source role `srcRole_R(τ,π)` of [Action Occurrence Realization](action-occurrence-realization.md) §7, hosted
 inside the footprint. For a bound input it is the existing input role; for an
 admitted non-input reference it is the occurrence-owned `ref_R(τ,π)` role.
-Under the P4 reference-node discipline that latter role is represented by
+Under the reference-node discipline that latter role is represented by
 `srcproj_R(τ,π)` as an occurrence-owned carrier/reference interface.
 It preserves the source **field of the existing `Proj(τ,π)` item**, not an
 independent `In` or new listed-item key. The all-frame semantic role and
-PSP-SINGLE edge do not mandate P4's private node representation or a new
+PSP-SINGLE edge do not mandate the reference-node discipline's private node representation or a new
 source-item-exposure theorem.
 
 Each entry of this list is a **listed footprint item**.
@@ -203,7 +203,7 @@ INC-PATH    E_k is the edge set of exactly one simple directed path from
             tail(k) to head(k), and tail(k), head(k) are distinct nodes; every
             interior node of the path is a representation-only node of RFoot(τ)
             licensed by the realization profile, and no edge outside E_k
-            has it as an endpoint (including another P2 key or another edge kind);
+            has it as an endpoint (including another `K_P2` key or another edge kind);
 
 INC-EXACT   every edge of E_P2(τ) is Dep and Internal, has admitted origin τ,
             lies in RFoot(τ), is same-locus and respects the occurrence's commit
@@ -220,7 +220,7 @@ edge of key `k` that ends anywhere but on the path to `head(k)`. The canonical
 unrefined `E_k` is one direct correctly typed edge. A longer path is a
 **refinement** of that one incidence. The orientation row of
 [FlowGraph Edge Semantics](flowgraph-edge-semantics.md) §3.2 applies to the whole path. The same-kind
-restriction is a sufficient P2 rule, not a claim that every imaginable
+restriction is a sufficient rule for `K_P2` keys, not a claim that every imaginable
 mixed-kind representation refinement is lawful. Such an extension requires its
 own typed edge-role and source audit. This is a local key-to-path exposure
 rule, **not** a universal graph-refinement quotient.
@@ -233,31 +233,30 @@ rule, **not** a universal graph-refinement quotient.
   `act_R(τ)`. The same holds for any `UseTarget_a(v)` role and its capability
   interface.
 - No node of a path `E_k` is a primitive shared under §6 with the footprint of
-  another occurrence. (S20-P2 owner decision D-P2-1, recommended by audit;
-  parallel to the cross-occurrence evidence-tail isolation selected for P3.)
+  another occurrence. (This is **path exclusivity**;
+  parallel to the cross-occurrence isolation of evidence tails in §2.3.)
 - A realization may otherwise share terminal nodes among the paths of `τ`
   only when every `F_dep` DAG, locality, grouping and source-integrity
   check still passes. Refinement interior nodes are private to their own key:
   paths for different keys may not merge or split through a shared interior
-  (S20-P2 owner decision D-P2-2). Reachability *alone* never recovers, merges
+  (this is **path-interior exclusivity**). Reachability *alone* never recovers, merges
   or invents an incidence key. No one-node-per-role, `OriginIndex_τ`-content
   or all-nodes-one-domain rule is implied.
-- **Capability-interface privacy (S20-P2 owner decision D-P2-3, recommended by
-  audit).** The node of `cap_R(τ,q)` is the tail only of keys whose slot is
+- **Capability-node exclusivity.** The node of `cap_R(τ,q)` is the tail only of keys whose slot is
   `q` and is the head of no key. Distinct slots never share a
   capability-interface node, and no capability interface shares a node with
   `act_R(τ)` or a use-destination role.
 
-**Lemma INC-REACH.** Under INC-PATH, D-P2-2 and D-P2-3, for every `q ∈ Req_a`
+**Lemma INC-REACH.** Under INC-PATH, path-interior exclusivity and capability-node exclusivity, for every `q ∈ Req_a`
 the nodes reachable from `cap_R(τ,q)` along edges of `E_P2(τ)` are exactly that
 node, the heads of the keys whose slot is `q`, and the interior nodes of their
 paths.
 
 *Proof.* An edge of `E_P2(τ)` leaves only a tail or an interior node of its key.
-The edges leaving `cap_R(τ,q)` belong to keys whose slot is `q` (D-P2-3). An
-interior node meets only edges of its own key (D-P2-2), so a walk that enters
-it follows that key's simple path to its head. A head is not a tail (D-P2-3)
-and not an interior node of any key (D-P2-2), so no edge of `E_P2(τ)` leaves
+The edges leaving `cap_R(τ,q)` belong to keys whose slot is `q` (capability-node exclusivity). An
+interior node meets only edges of its own key (path-interior exclusivity), so a walk that enters
+it follows that key's simple path to its head. A head is not a tail (capability-node exclusivity)
+and not an interior node of any key (path-interior exclusivity), so no edge of `E_P2(τ)` leaves
 it. □
 
 Reachability is never used to recover a key, but under these rules it cannot
@@ -304,11 +303,11 @@ INC-COVER, INC-PATH, INC-EXACT and INC-ONE of §2.2 hold for every
 `k ∈ K_P3(τ)`, with `K_P3(τ)` and `E_P3(τ)` in place of `K_P2(τ)` and
 `E_P2(τ)`. In particular each `E_k` is exactly one simple directed path from
 `tail(k)` to `head(k)` with distinct endpoint nodes, and every interior node is
-representation-only and meets no edge outside `E_k` (D-P2-2).
+representation-only and meets no edge outside `E_k` (path-interior exclusivity).
 
-**P3 role privacy (S20-P3 owner decision D-P3-1, proposed).** Call `ev_R`,
+**Support-node exclusivity.** Call `ev_R`,
 `fail_R` and `aux_R` roles the evidence, failure-support and auxiliary
-families. A node hosting a role of one family hosts only roles of that family
+families, collectively the **P3 roles**. A node hosting a role of one family hosts only roles of that family
 from the same occurrence `τ`, and every dependency edge incident to it is a
 keyed edge of that family in `E_P3(τ)`. Hence:
 
@@ -320,13 +319,13 @@ keyed edge of that family in `E_P3(τ)`. Hence:
   role, or another family's role;
 - no P3 role node is an entry or exit frontier node.
 
-D-P3-1 is a current-Core Layer R rule for the present dependency-edge
+Support-node exclusivity is a current-Core Layer R rule for the present dependency-edge
 vocabulary. It makes these role nodes pendant: their incidences attach them to
 the domain of `act_R(τ)` and change no other domain relation
 ([Ordinary Footprint Domain Connectivity](ordinary-footprint-domain-connectivity.md) (C3)). It grants no carrier or
 sharing license. An extension that needs any further dependency edge at one of
-these role nodes must revise D-P3-1 explicitly. A future committed auxiliary
-publication (S22) is a Layer E event and adds no `F_dep` edge by itself.
+these role nodes must revise this rule explicitly. A future committed auxiliary
+publication is a Layer E event and adds no `F_dep` edge by itself.
 
 The node family of all three roles is `SemanticSupport`
 ([FlowGraph Node Families](flowgraph-node-families.md) §5).
@@ -346,12 +345,12 @@ lies in `K_EV(τ)`, `K_FS(τ)` and `K_AX(τ)`.
 ```
 
 *Proof.* An edge leaves only a tail or an interior node of its key. Interior
-nodes meet only their own key's edges (D-P2-2), so a walk that enters one
+nodes meet only their own key's edges (path-interior exclusivity), so a walk that enters one
 follows that key's simple path to its head. (i) The evidence edges leaving `N`
-belong to keys whose tail role is on `N` (D-P3-1), and every evidence key ends
+belong to keys whose tail role is on `N` (support-node exclusivity), and every evidence key ends
 at `act_R(τ)`, which is the tail of no evidence key. (ii) Every failure-support
 and auxiliary key starts at `act_R(τ)`, and its head node meets no other edge
-(D-P3-1). □
+(support-node exclusivity). □
 
 **Proposition INC-ACYC-P3.** No edge of `E_P3(τ)` lies on a directed cycle of
 `F_dep`.
@@ -360,7 +359,7 @@ and auxiliary key starts at `act_R(τ)`, and its head node meets no other edge
 nodes of `E_k` meet only edges of `E_k`, which form a simple path. Following
 the cycle backwards for an evidence key, or forwards for a failure-support or
 auxiliary key, stays on that path until it reaches `tail(k)` or `head(k)`
-respectively. Under D-P3-1 an evidence-use role node has no incoming edge and a
+respectively. Under support-node exclusivity an evidence-use role node has no incoming edge and a
 failure-support or auxiliary-plan role node has no outgoing edge, so the cycle
 cannot continue. □
 
@@ -376,13 +375,12 @@ cannot continue. □
   delivery. Layer R plans support; Layer E decides and publishes.
 
 The broader node-family policy for projection-plan, mutation-plan and
-local-delivery-support roles in other realization frames (S30, formerly
-S20 SQ4) is not closed by this section.
+local-delivery-support roles in other realization frames is not closed by this section.
 
 ### 2.4 Ordinary capability-provenance and mutation-plan incidence
 
-**Scope and prerequisites.** This section records the S20-SQ3-C1
-decisions N1/PROV-SRC, PROV-EQ, CPP keys `(m,j,q)`,
+**Scope and prerequisites.** This section states the rules
+PROV-SRC, PROV-EQ, CPP keys `(m,j,q)`,
 CPP-SINGLE, empty-permitted license-required CPP carriage, and CMP-SINGLE direct edges.
 It is not a completed `OriginIndex_τ`, a general path quotient, a resource
 incidence law, or a Gate-side incidence law.
@@ -459,7 +457,7 @@ Under PROV-EQ the declared source set for `m` equals `T_m`, eliminating
 refined CPP-PATH alternative would not give this direct-edge `KInc` readout;
 a path-quotiented consumer is separate Research, not part of this section.
 
-**Node-family boundary.** [FlowGraph Node Families](flowgraph-node-families.md) §5's descriptive mention of a possible “capability provenance plan” `SemanticSupport` fact does not itself emit a node. CPP-SINGLE forbids **refinement interiors for CPP edges**, not independently grounded nodes owned by some other lawful constructor. No second provenance-plan node, edge or committing fact may be inferred solely from a CPP edge; independently justified extra support and its execution relevance remain open questions (S30, formerly SQ12).
+**Node-family boundary.** [FlowGraph Node Families](flowgraph-node-families.md) §5's descriptive mention of a possible “capability provenance plan” `SemanticSupport` fact does not itself emit a node. CPP-SINGLE forbids **refinement interiors for CPP edges**, not independently grounded nodes owned by some other lawful constructor. No second provenance-plan node, edge or committing fact may be inferred solely from a CPP edge; independently justified extra support and its execution relevance remain open questions.
 
 
 ### 2.5 Exact ordinary projection-source incidence
@@ -487,7 +485,7 @@ hosts in `RFoot(τ)` at `loc(τ)`, in the correct executable group. `ref_R`
 retains the admitted source's identity, schema/view and origin witness; it is
 not the external artifact/record node, an execution read, or an extra `In`
 item. Role identity is occurrence-and-declaration-scoped even if a lawful
-non-P4 profile co-locates graph hosts; the P4 `srcproj_R` is one encoding only.
+profile without the reference-node discipline co-locates graph hosts; `srcproj_R` is one encoding only.
 
 **PSP-SINGLE (exact all-frame fiber).** Extend the existing `key_τ` relation
 from `E_SQ1(τ) ⊎ E_CPP(τ) ⊎ E_CMP(τ)` to the disjoint union with
@@ -583,7 +581,7 @@ receiving carrier interfaces separately.
 part of `τ` entails representing all required members of `RFoot(τ)`, including
 every declaration-indexed primary mutation/projection plan role, every
 occurrence-owned projection source role required by §2.5 (with the
-  `srcproj_R` concrete interface when P4's reference-node discipline is selected), and
+  `srcproj_R` concrete interface when the reference-node discipline is selected), and
 every declaration-indexed planned auxiliary-record role fixed by the admitted
 occurrence.
 
@@ -602,12 +600,12 @@ permits that relation. They may not silently fuse occurrence identities.
 
 Two occurrences may cite the same evidence artifact. The artifact may then be a
 shared pre-existing carrier, but each citation keeps its own evidence-use role,
-and no evidence-use role node is shared between the occurrences (§2.3; S20/SQ1 decision D5).
+and no evidence-use role node is shared between the occurrences (§2.3).
 
 Likewise two projections may cite the same admitted non-input source. Under the
-P4 reference-node discipline each keeps its own occurrence-owned
+reference-node discipline each keeps its own occurrence-owned
 source-reference interface, and the source is shared by identity only
-([Action Occurrence Realization](action-occurrence-realization.md) §7, D-P4-4).
+([Action Occurrence Realization](action-occurrence-realization.md) §7, private source reference).
 
 The prospective supply edge ([Canonical Realization](canonical-realization.md) §9.1) relates a
 producer's output role to a consumer's input role. It belongs to neither

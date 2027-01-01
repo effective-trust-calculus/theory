@@ -250,7 +250,7 @@ or a profile-lawful non-input reference. Its exact edge key is
 `(τ,ProjectionSourcePlan,π)`. The edge connects the all-frame semantic
 `srcRole_R(τ,π)` to the plan role `proj_R(τ,π)`, with distinct hosts,
 as one direct unrefined edge in every frame (**PSP-SINGLE**, [Realization Footprint](realization-footprint.md) §2.5, F-WF8f). The semantic source role is an occurrence-owned
-reference role for a non-input source; only the P4 reference-node discipline
+reference role for a non-input source; only the reference-node discipline
 chooses a separate private `srcproj_R(τ,π)` `CarrierInterface` node. A
 shared referenced artifact is not the incidence key or the edge endpoint,
 and no closed five-case source-family taxonomy is imposed. PSP carrier-detail
@@ -484,8 +484,8 @@ An independently admitted authority-derived value in `ExecIn_a` requires a
 separately declared execution-input/dataflow treatment and cannot be inferred
 from a `CapabilityAvailability` or `AuthorityUse` incidence; likewise an
 evidence-derived value cannot be inferred from an `EvidenceAvailability`
-incidence. Classification of all `ExecIn_a` source classes remains the open S20
-`ExecSourceOK` Research question.
+incidence. Classification of all `ExecIn_a` source classes remains an open
+Research question.
 
 No edge kind creates observer-relative visibility. In particular:
 
@@ -521,11 +521,11 @@ This ledger is a **routing table**, not a new item constructor or blanket carria
 | Edge kind/family | Emission and carriage status | Exact existing source of item/authorization |
 |---|---|---|
 | `ResourceAvailability` | Required incidence; **required** input-view item `ResView_{P_R}(T_x)` | Action occurrence input role and its ActionSpec input view (Action Occurrence Realization §3); typed at admission by V3 |
-| `PlannedResourceOutput` | Required incidence; nonempty only when contract-licensed; no license is defined in current Core (future Core license design, formerly SQ11; separate item if proposed) | Action occurrence output role; no future value at R |
-| `ResourceVersionPlan` | Planned relation; nonempty only when exact source-licensed; no license is defined in current Core (future Core license design, formerly SQ11; separate item if proposed) | Action resource version plan with named occurrence identities |
-| `ResourceDerivationPlan` | Planned relation; **required** item: the input view `ResView_{P_R}` of the derivation's source input (OC-2); a typed derivation-fact item is a future license design (future Core license design, formerly SQ11; separate item if proposed) | Action derivation-plan incidence `(i,τ,o)` (Action Occurrence Realization §6); typed at admission by V3 |
+| `PlannedResourceOutput` | Required incidence; nonempty only when contract-licensed; no license is defined in current Core (future Core license design) | Action occurrence output role; no future value at R |
+| `ResourceVersionPlan` | Planned relation; nonempty only when exact source-licensed; no license is defined in current Core (future Core license design) | Action resource version plan with named occurrence identities |
+| `ResourceDerivationPlan` | Planned relation; **required** item: the input view `ResView_{P_R}` of the derivation's source input; a typed derivation-fact item is a future license design (future Core license design) | Action derivation-plan incidence `(i,τ,o)` (Action Occurrence Realization §6); typed at admission by V3 |
 | `CapabilityAvailability`, ordinary `AuthorityUse` | Required incidence; **empty permitted** | Separate declared authority/data carriage license, not mere matching or use site |
-| Gate-side `CapabilityAvailability`, `AuthorityUse` (Boundary Transaction Realization §2.1) | Required incidence into the side-local evaluation support role; **empty permitted**; no license constructor in current Core | Retained Gate authority footprint; a carried item needs a separate exact license (future Core license design, formerly SQ11; Gate-side S28) |
+| Gate-side `CapabilityAvailability`, `AuthorityUse` (Boundary Transaction Realization §2.1) | Required incidence into the side-local evaluation support role; **empty permitted**; no license constructor in current Core | Retained Gate authority footprint; a carried item needs a separate exact license (future Core license design) |
 | `CapabilityProvenancePlan` | CPP-SINGLE required incidence; **empty permitted** | Separately licensed provenance/authority item, not `Prov_m` alone |
 | `EvidenceAvailability`, `FailureSupportPlan`, `AuxiliaryPlan` | Required keyed incidences; **empty permitted** | Separately exact source license restricted to declared binding/class/plan metadata, never payload |
 | `CapabilityMutationPlan` | CMP-SINGLE; optional actual carriage | `AuthMutPlan` envelope and exact admitted item license; edge existence not permission |
@@ -534,10 +534,10 @@ This ledger is a **routing table**, not a new item constructor or blanket carria
 | `PlannedResourceSupply` | **Required exact planned consumer input-view label** `ResView_{P_R}(T_x)`, typed at admission by the consumer's V3 | Consumer prospective source slot, producer-output reference and declared input view; future content absent at R |
 | `BoundaryInput`, `BoundaryOutput`, `BoundaryPayload` | Source-and-orientation conditional; side-local support-only BoundaryInput carries **no authority item** | One admitted Boundary Transaction slot; exact presenting/receiving and transfer contract; item typed at admission by `G1` |
 | `AttestationDependency` | Exact Gate record item only if required by the admitted record plan | Gate record/attestation plan and bounded record schema; item typed at admission by `G1` |
-| `GateDeliveryFactorPlan` | Exact compact Gate-delivery support item under its admitted plan | One `GateDeliveryPlanSet_b` entry and realized factor; item typed at admission by `G1`; its one item view is the `ItemView` descriptor, while exact admitted source and receiving views and declared steps are F-resident **reference fields**, not carriage views or new disclosure permissions (BTR §7, O3-A) |
+| `GateDeliveryFactorPlan` | Exact compact Gate-delivery support item under its admitted plan | One `GateDeliveryPlanSet_b` entry and realized factor; item typed at admission by `G1`; its one item view is the `ItemView` descriptor, while exact admitted source and receiving views and declared steps are F-resident **reference fields**, not carriage views or new disclosure permissions (Boundary Transaction Realization §7, source-typing fidelity) |
 | `ControlDependency`, `CommitDependency`, `StructuralContainment`, `JournalOrder` | **Always non-carrying** | No carrier license exists |
 
-Every **required** item of this ledger is typed at admission by the static realizability typing `RTypeOK` (Canonical Lifting Fold §3.1), so a validly admitted result never reaches a missing-type rejection (Canonical Realization §1, Lemma CR-TYPE). Current Core defines no constructor for the separate exact carriage licenses of the empty-permitted or license-conditional kinds; the canonical realizer therefore emits no item on them, and their license constructors are a future design (future Core license design, formerly SQ11; separate item if proposed). This ledger **does not** classify currently reserved or otherwise source-dependent edge cases as always populated. `CarriageChecked(F,P_R,w_F)` applies the actual source and kind contract, including the exact no-item rule where applicable. A kind/type upper bound never manufactures a source authorization. The identity of `P_R` is inherited from admission and retained by `RTypingCert`; the ledger is not a free-floating `DeclLicense` boolean. Gate commitments, future payload availability, Base eligibility and observer access remain downstream.
+Every **required** item of this ledger is typed at admission by the static realizability typing `RTypeOK` (Canonical Lifting Fold §3.1), so a validly admitted result never reaches a missing-type rejection (Canonical Realization §1, Lemma CR-TYPE). Current Core defines no constructor for the separate exact carriage licenses of the empty-permitted or license-conditional kinds; the canonical realizer therefore emits no item on them, and their license constructors are a future design (future Core license design). This ledger **does not** classify currently reserved or otherwise source-dependent edge cases as always populated. `CarriageChecked(F,P_R,w_F)` applies the actual source and kind contract, including the exact no-item rule where applicable. A kind/type upper bound never manufactures a source authorization. The identity of `P_R` is inherited from admission and retained by `RTypingCert`; the ledger is not a free-floating `DeclLicense` boolean. Gate commitments, future payload availability, Base eligibility and observer access remain downstream.
 
 
 ## 4. Dependency projection
@@ -658,8 +658,7 @@ dependent theory notes whose statements or proofs change.
 It must then re-establish [Canonical Realization Uniqueness](canonical-realization-uniqueness.md),
 [FlowGraph Well-Formedness](flowgraph-well-formedness.md), and every affected path-factorization result.
 
-`GateDeliveryFactorPlan` is the sole Gate-delivery-specific edge kind ratified
-by this version. A separate source-slot-to-support edge is not recognized. The
+`GateDeliveryFactorPlan` is the sole Gate-delivery-specific edge kind. A separate source-slot-to-support edge is not recognized. The
 exact source is checked against the realized record or contained projection and
 retained in the typed support carrier; that correspondence does not license a
 second graph dependency.

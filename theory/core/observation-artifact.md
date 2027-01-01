@@ -37,7 +37,7 @@ at admission by check V1 of ActionSpec Semantic Contract §13 under
 `P_K = P_R`. For a Gate record or attestation artifact, the Gate item check
 `G1` (Canonical Lifting Fold §7.5) types the record item's view and forms its
 record schema in `ObservationSchema_P_K`, with a declared classification
-compatible with it. Under S28 the Gate record fields (payload and
+compatible with it. The Gate record fields (payload and
 artifact views, availability policy, assurance class, episode scope and
 producing locus) are fixed by `GateRecordObsPlan_b(j)` and checked by G2
 before a retained transaction can commit. An
@@ -45,8 +45,8 @@ initial artifact declared by an episode frame is typed under that frame's
 `P_K`. A later snapshot under a profile `Q ≠ P_R` does not read these fields
 (Visibility Snapshot §2); used-view agreement
 ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §6) is only a necessary screen for a
-future bridge. This is owner
-choice OC-4 (adopted in the scoped Option A decision): commit-time typing rather than per-snapshot retyping,
+future bridge. Typing is
+fixed at commit rather than redone per snapshot,
 consistent with the fixing of `source_view(d)` at commit by Commit Contract
 Event Schema §3.
 
@@ -63,8 +63,7 @@ view or producing side from private runtime content. One plan member denotes
 one Observation production role. Attestation prospective identities retain
 their established exact `GateAttestationObsIdPlan`; no generic second
 attestation identity is allocated. Production alone is not a Base source or
-local availability. The original §1.1 paragraph documents the historical
-SQ6-R3 gap. This §1.2 states the S28 formation requirement.
+local availability. This section states the formation requirement.
 
 ## 2. Identity
 
@@ -100,8 +99,8 @@ that constrains permitted **uses**, not a universal lookup key for the
 `ObservationId` namespace. In the familiar nominal case its value equals the
 producing episode's identity, but that equality must not be generalized into
 the claim that every future permitted-use value *is* the producing episode.
-The specialized Gate structural-record formation and interpretation, if
-adopted, must keep a non-nominal permitted-use value distinct from the
+Any specialized Gate structural-record formation and interpretation must
+keep a non-nominal permitted-use value distinct from the
 producing episode identity anchored by its exact successful origin.
 
 This clarification supplies no general scope-value grammar, import, or
@@ -182,7 +181,7 @@ never re-resolves `presenting` or `receiving` against its own loci.
 
 Classification is not authority. It constrains availability and delivery.
 
-**First-scope Gate record disclosure name (O1).** The record member declares `DName(c_j)` (or `⊥`); its formed disclosure class is `dc(c_j) := DiscOf_{P_K}(DName(c_j))` when defined. The class label `ClassLabel(c_j)` and a view's `disc_{P_K}(v)` remain different sorts. A missing interpretation fails a required Gate-source match. The complete immutable `c_j`—including the producing-side-resolved recipient set, portability, scope and other restrictions—is still checked independently. A class pair does not reclassify an artifact by delivery.
+**First-scope Gate record disclosure name.** The record member declares `DName(c_j)` (or `⊥`); its formed disclosure class is `dc(c_j) := DiscOf_{P_K}(DName(c_j))` when defined. The class label `ClassLabel(c_j)` and a view's `disc_{P_K}(v)` remain different sorts. A missing interpretation fails a required Gate-source match. The complete immutable `c_j`—including the producing-side-resolved recipient set, portability, scope and other restrictions—is still checked independently. A class pair does not reclassify an artifact by delivery.
 
 ## 7. Origin
 

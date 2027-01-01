@@ -4,7 +4,7 @@
 
 ## Statement
 
-Fix one complete admission frame and one extensional verdict function:
+Fix one lawful admission procedure, one Pattern, one lawful root input `(F,K₀)` with complete admission frame `F` and one extensional verdict function:
 
 ```text
 V : DeclaredGateInput -> VerdictResult.
@@ -27,7 +27,7 @@ hidden proof machinery, process topology, and internal scheduling.
 
 
 
-**Fold tier qualification.** The evaluator-erasure result for a fixed lawful procedure and its admitted query view remains a separate claim. Any corollary that promotes that result to **every** ETC-valid admission procedure through Fold Canonicity is restricted to the proven Fold Canonicity tier for the Pattern, and does not apply to unrestricted Gate-bearing Parallel merely because evaluator-side information is erased.
+**Tier qualification.** The evaluator-erasure result for a fixed lawful procedure and its admitted query view remains a separate claim. Any corollary that promotes that result to **every** ETC-valid admission procedure through Fold Canonicity is restricted to the proven Fold Canonicity tier for the Pattern, and does not apply to unrestricted Gate-bearing Parallel merely because evaluator-side information is erased.
 ## Adaptive queries
 
 The fold need not query every structurally possible Gate. Ordered Choice,
@@ -41,16 +41,15 @@ inputs.
 
 Distinct ETC-valid procedures may implement different valid Parallel query-
 evaluation schedules and therefore reach different discarded-probe query
-families while retaining the same ordinary Layer K result. That cross-procedure
-difference does not contradict this theorem.
+families. Cross-procedure agreement of ordinary results through Fold Canonicity requires the applicable tier and all its comparison premises. This theorem compares evaluator hosts for the fixed procedure.
 
 ## Proof
 
 At every reached Gate, authority and structural checks prepare the same
 [Gate Evaluation Occurrence](gate-evaluation-occurrence.md). Conformance supplies the same semantic verdict
 result. [Admission Determinism](admission-determinism.md) therefore fixes the same local semantic result.
-Constructor induction over the finite Pattern fixes the canonical fold output;
-[Fold Canonicity](fold-canonicity.md) promotes the result only within the applicable ratified Fold Canonicity tier. □
+For the fixed procedure, replacing the host leaves the declared function on reached inputs unchanged. Host identity supplies no decision input. Use the same semantic traversal and designations for the comparison. By induction each reached reply, staged transition and issue exclusion is preserved, so this traversal is available with either host. Functional behavior of the fixed procedure then fixes the output.
+[Fold Canonicity](fold-canonicity.md) promotes the result only within the applicable Fold Canonicity tier. □
 
 ## Limits
 

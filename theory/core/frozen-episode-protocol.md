@@ -3,8 +3,8 @@
 # Frozen Episode Protocol
 
 > **Protocol scope.** §2.2 and §4 declare the structural-namespace
-> derivation for the next episode and the residual-staging continuation. The
-> following rule applies. Historical committed Observation Artifacts
+> derivation for the next episode and the residual-staging continuation.
+> Historical committed Observation Artifacts
 > are addressable to a later episode's explicit evidence-import construction through
 > previous committed state, without becoming carried resources/capabilities, Base
 > views, presented carriers, EvidenceSupport, scope extensions, or authority.
@@ -40,7 +40,7 @@ the protocol's one fixed VisibilityProfileBinding
 
 Reservations and failed plans from an earlier episode do not silently survive.
 
-For a consecutive manifest-authorized initial-source introduction under [Declared Episode Carry](declared-episode-carry.md) §3, the explicitly represented boundary inputs supply the exact source and origin evidence, source conformance, exact declared authorization basis and introduction description required by that formation judgment. This is a declared source of the next episode's fixed visibility seed/declaration input, not a new CAF coordinate. It neither supplies `TransferSourceSupport_F` nor implies historical admission import. The authorization basis and exact introduction are fixed before admission of the next episode, and the source history must be authentic and accessible for this route independently of §2.5's historical import constructor. If later visibility construction uses the historical reference-validation route of Visibility Snapshot §§10–11, its independently supplied historical evidence operands remain explicit, not ambient. The actual reference-validation evidence is established against the actual committed delivery, not inferred at the boundary from a prospective delivery. It is not an additional complete-frame coordinate or a pre-admission condition. Nonconsecutive historical structural import does not itself authorize a nonconsecutive initial-source introduction.
+For a consecutive manifest-authorized initial-source introduction under [Declared Episode Carry](declared-episode-carry.md) §3, the explicitly represented boundary inputs supply the exact source and origin evidence, source conformance, exact declared authorization basis and introduction description required by that formation judgment. This is a declared source of the next episode's fixed visibility seed/declaration input, not a new Complete Admission Frame coordinate. It neither supplies `TransferSourceSupport_F` nor implies historical admission import. The authorization basis and exact introduction are fixed before admission of the next episode, and the source history must be authentic and accessible for this route independently of §2.5's historical import constructor. If later visibility construction uses the historical reference-validation route of Visibility Snapshot §§10–11, its independently supplied historical evidence operands remain explicit, not ambient. The actual reference-validation evidence is established against the actual committed delivery, not inferred at the boundary from a prospective delivery. It is not an additional complete-frame coordinate or a pre-admission condition. Nonconsecutive historical structural import does not itself authorize a nonconsecutive initial-source introduction.
 
 A target-formed historical reference or its preparation-bound interface is not a persisted concrete presentable carrier from the earlier episode. Actual inter-episode carrier movement and persistence remain governed by the declared carry and lifecycle rules.
 
@@ -152,7 +152,7 @@ Every same-protocol route that places a prior-episode Gate-attestation-role Obse
 
 The witness is carried by the import construction; it is never reconstructed from `EpisodeId` spelling. Cross-protocol recursive attestation groundedness is not claimed by the R0 staged-groundedness theorem.
 
-## 2.5 Committed crossing-record import constructor (first import route)
+## 2.5 Committed crossing-record import constructor (first route)
 
 This is a downstream construction of the abstract entry permitted by
 [Complete Admission Frame](complete-admission-frame.md) §2.1a; it does not redefine that frame's
@@ -175,7 +175,7 @@ HIST-ACCESS  H exposes the particular committed events and artifact cited
              unavailable; authenticity alone gives no access.
 HIST-LAW     the source history is independently established to obey the
              crossing-record producer law GR-ROLE of Bounded Boundary Record
-             §3.2 and the CCES §5.1 success publication and unique-role laws
+             §3.2 and the Commit Contract Event Schema §5.1 success publication and unique-role laws
              for each crossing record within the import's domain. This
              conformance is not implied by authenticity, access, record
              content, profile equality, or a global schema-version lookup.
@@ -232,7 +232,7 @@ protocol incidence. Inconsistent, inaccessible, unproven or unauthorised
 imports are rejected without an entry.
 
 
-**Role projection and imported grounding (O4-A′).** For an
+**Role projection and imported grounding.** For an
 actual committed event identity `id(e)=(q,r)`, define `role(id(e)):=r`.
 `GroundedAt(H,e,o)` is the finite verified relation that (i) the selected
 `e` is a committed event of the supplied `H`, (ii) the committed publication
@@ -248,7 +248,7 @@ permission, or a publication by the target episode.
 **FEP-PUB (conditional).** HIST-FAITH, HIST-ACCESS, HIST-LAW and C1–C7 with
 C5″ together with the independently verified committed publisher/output link
 establish that the selected `e_rec` published the exact selected `o` in its
-own source episode. CCES's injective role key and one-success-role-per-member
+own source episode. Commit Contract Event Schema's injective role key and one-success-role-per-member
 make the publisher unique; the record's self-reported grounding value does not.
 The check identifies historical content under the already supplied history;
 it neither guarantees a host can retrieve that history nor authorizes its
@@ -280,12 +280,17 @@ metadata field, admissibility under the other source producer law, or
 whole-import equivalence (PO-F1-S policy). No automatic acceptance of
 arbitrary old producer schemas, schema migration, or metadata dropping is
 licensed. A source history that does not satisfy HIST-LAW cannot enter this
-O4 route merely because it was accessible or authentic.
+route merely because it was accessible or authentic.
 
-**Removed route (D-HIST-LEGACY).** This version replaces C5′ by C5″. A source
-history whose crossing records carry the full event address `(q,RoleKey)` as
-their grounding therefore cannot use this route, even when it is authentic and
-accessible; it needs a separately licensed route. No producer law in this theory fixed a full-address grounding, so this restriction excludes no history produced under those laws. Histories produced by an implementation are outside that statement.
+**Full-address groundings (D-HIST-LEGACY).** A source history whose crossing
+records carry the full event address `(q,RoleKey)` as their grounding cannot use
+this route, even when it is authentic and accessible. It needs a separately
+licensed route.
+
+Every crossing record produced under [Bounded Boundary Record](bounded-boundary-record.md) §3.2
+(GR-ROLE) already satisfies this role-only grounding requirement. The remaining
+import conditions still apply. No corresponding assurance is made for histories
+produced under other grounding laws or for arbitrary implementation archives.
 
 This is **a conformance-conditional construction**, not a proof that any
 arbitrary host supplies faithful or accessible history. No archive,

@@ -6,11 +6,11 @@
 
 For a finite well-formed Parallel-free core Pattern with **at most one Gate position**, one fixed lawful complete modeled input satisfying ENTRY and ENTRY-PROV, and the source query-instrumentation rules, the logical query family produced by a lawful instrumented judgment is finite and unique up to the declared typed occurrence-anchor isomorphism.
 
-For a Parallel-free root with **multiple potentially reached Gate positions**, the corresponding statement is **conditional** on an actual lawful, injective evaluation-name designation over the whole root call, including discarded queries, and preservation of root coordinates under every recursive descent. The ordinary `fold_lift(P;F,K₀)` signature does **not** supply that designation or record its issue history; its general conformance is held under S29. The instrumented judgment's result, if lawfully supplied, must not be mistaken for a proof that `fold_lift` implements issued-name exclusion.
+For a Parallel-free root with **multiple potentially reached Gate positions**, the corresponding statement is **conditional** on an actual lawful, injective evaluation-name designation over the whole root call, including discarded queries, and preservation of root coordinates under every recursive descent. The ordinary `fold_lift(P;F,K₀)` signature does **not** supply that designation or record its issue history; its general conformance remains open. The instrumented judgment's result, if lawfully supplied, must not be mistaken for a proof that `fold_lift` implements issued-name exclusion.
 
 **Restricted sufficient construction (not a native fold theorem).** Fix the expanded source root, including Repeat-copy indices. Enumerate the Gate positions by constructor path in structural child order before any issue. If the root frame has a corresponding ordered eligible prefix at least this long, every designated name remains eligible upon reaching its position, and all recursive calls preserve the root coordinate map, designate the `i`-th position with the `i`-th element. Then distinct positions issue distinct `e` names. Skipped positions issue nothing, though the construction can require surplus available names. ENTRY excludes previous-call issues; an actual query schedule or episode protocol must carry every new issue, even one later discarded. A standalone subtree reindexing does not inherit this argument. The required root-map/natural-fold integration and cross-call producer remain separate obligations.
 
-For uniqueness across distinct lawful judgments, require actual reached-input agreement, including FFNE §2 ordinary allocation/continuation premises and applicable Gate formation transport. In the fixed one-run instrumentation case no cross-procedure equivalence is needed. Potential structural envelopes and their finiteness do not depend on this stronger comparison. The same comparison qualification applies to the shared-schedule and selected-family uniqueness claims below.
+For uniqueness across distinct lawful judgments, require actual reached-input agreement, including Fold Fresh-Name Equivariance §2 ordinary allocation/continuation premises and applicable Gate formation transport. In the fixed one-run instrumentation case no cross-procedure equivalence is needed. Potential structural envelopes and their finiteness do not depend on this stronger comparison. The same comparison qualification applies to the shared-schedule and selected-family uniqueness claims below.
 
 ## 2. Shared-schedule statement (conditional)
 
@@ -64,9 +64,9 @@ On the reached-call witness domain of [Local Potential Query Envelope](local-pot
 Distinct valid Parallel schedules may produce different discarded query
 families. The theorem does not claim cross-schedule exact equality.
 
-## 6. Canonicity closure
+## 6. Scoped-identity canonicity
 
-The canonicity proof uses [Logical Gate Query Family](logical-gate-query-family.md)'s repaired typed isomorphism together with [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md). A lawful admission renaming transports `EpisodeId` and local Gate-evaluation names componentwise, so on the applicable comparison domain of §§1–4 the resulting query family is unique up to the same theorem-level typed fresh-name isomorphism.
+The canonicity proof uses [Logical Gate Query Family](logical-gate-query-family.md)'s typed isomorphism together with [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md). A lawful admission renaming transports `EpisodeId` and local Gate-evaluation names componentwise, so on the applicable comparison domain of §§1–4 the resulting query family is unique up to the same theorem-level typed fresh-name isomorphism.
 
 No query multiplicity, precedence, retained/discarded status, Gate outcome, or protected semantic reliance changes merely because the persistent evaluation anchor is now explicitly scoped.
 

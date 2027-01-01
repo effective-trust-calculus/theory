@@ -38,7 +38,7 @@ sibling branch that selects the same token for a fresh authority match do not
 form a feasible family, even though neither branch reserves it in the other's
 authority footprint.
 
-A one-sided realization must satisfy the constituent branch formation and selection rules in their actual allocated views, including any reached continuation checks affected by the supplied names, as in CLF §5. A compatible final assignment is not sufficient if it cannot lawfully realize those semantic branch results. The two-sided condition of §3 compares the resulting intrinsic feasible-family sets; it is not part of the definition of feasibility on a single input.
+A one-sided realization must satisfy the constituent branch formation and selection rules in their actual allocated views, including any reached continuation checks affected by the supplied names, as in Canonical Lifting Fold §5. A compatible final assignment is not sufficient if it cannot lawfully realize those semantic branch results. The two-sided condition of §3 compares the resulting intrinsic feasible-family sets; it is not part of the definition of feasibility on a single input.
 
 The set is semantic. An implementation may enumerate or solve it differently.
 
@@ -80,7 +80,7 @@ Fix a complete Gate-free family in the preceding domain. In sort σ, let Dσ con
 Necessity follows by restricting a joint witness to each sort. For sufficiency, enumerate each finite Dσ and choose that many distinct elements of Aσ. Interpret every dependent occurrence using its origin’s assigned element. The common eligibility and substitution hypotheses make the union of these assignments a joint witness. If eligibility varies by origin, use the witness predicate itself. If another joint predicate fails, exclude the family from Feas(P).
 ## 3. Proof
 
-**Restriction and induction.** Gate-free branch probes begin from corresponding allocated views of the snapshots under ALLOC-PART and RES-VIEW, not merely corresponding common unallocated inputs. Apply the strict-child comparison and its FFNE premises inside each relevant view. The strict-child induction hypotheses give corresponding branch results, but do **not** by themselves show that independently chosen unused fresh spellings admit a compatible joint realization. That is the separate `XCOMP_GF^corr` obligation below. [Staged Admission Ledger](staged-admission-ledger.md) and [Linear Use Discipline](linear-use-discipline.md) determine the non-name resource/capability merge predicates, and [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md) transports declared reader semantics on the stated domain.
+**Restriction and induction.** Gate-free branch probes begin from corresponding allocated views of the snapshots under ALLOC-PART and RES-VIEW, not merely corresponding common unallocated inputs. Apply the strict-child comparison and its Fold Fresh-Name Equivariance premises inside each relevant view. The strict-child induction hypotheses give corresponding branch results, but do **not** by themselves show that independently chosen unused fresh spellings admit a compatible joint realization. That is the separate `XCOMP_GF^corr` obligation below. [Staged Admission Ledger](staged-admission-ledger.md) and [Linear Use Discipline](linear-use-discipline.md) determine the non-name resource/capability merge predicates, and [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md) transports declared reader semantics on the stated domain.
 
 
 
@@ -97,7 +97,7 @@ Do not treat this as an unproved global fact about every `FreshNameState` or gen
 
 **Scope and decidability.** A separately required terminating feasibility/selection decider must decide the supported finite complete-family domain, including nonuniform matching when permitted. ACC and JOINT-ACC do not themselves supply this algorithm over arbitrary infinite effective eligibility. Only Gate-free candidate families are covered; neither issued `e` nor exact pre-query `b` in Gate-bearing branches is eligible for post-issue renaming by this rule. **The two-sided selected-family correspondence and full-triple transport complete the restricted proof. □**
 
-The actual joint realization must preserve the selected branch semantic blocks under the source-supported coherent family formation rule, including all assignment-dependent predicates; it is not a license to rename a previously issued or committed contract. Two-sided existence alone does not prove the selected branch blocks correspond. When the whole triple is used as input to a further comparison, independently establish the FFNE §2 continuation-domain premises on the actual merged result. This endpoint lemma by itself does not assert that further property.
+The actual joint realization must preserve the selected branch semantic blocks under the source-supported coherent family formation rule, including all assignment-dependent predicates; it is not a license to rename a previously issued or committed contract. Two-sided existence alone does not prove the selected branch blocks correspond. When the whole triple is used as input to a further comparison, independently establish the Fold Fresh-Name Equivariance §2 continuation-domain premises on the actual merged result. This endpoint lemma by itself does not assert that further property.
 
 ## 4. Why the old footprint sublemma is unnecessary
 

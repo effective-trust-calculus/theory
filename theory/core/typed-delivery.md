@@ -54,7 +54,7 @@ support_anchor(d) = a_d : CommittedSupportAnchor(F_d).
 
 The visibility profile does not choose which realized support object committed.
 
-**SQ6-A+ commit-time typing.** In a pipeline-derived
+**Commit-time typing.** In a pipeline-derived
 realized execution typed by `RFrame[P_R]`, the subscript `P` in the
 **committed record** `DelCommit_P(d)` denotes the fixed view/carriage typing
 `P_R` already associated with the publishing realization context.
@@ -68,7 +68,7 @@ record*, including its already-fixed source/receiving views and transform.
 It may reject; it may not rewrite a redaction or reselect a support anchor.
 This clarification is not a proof that `Q` can validate the record.
 
-**SQ6-T2 assembly evidence.** The phrase "publishing realization context" above means the exact `RTypingCert` attached to the valid `EAIn`, not an implicit reconstruction of `P_R` from `d`, `F`, or the support anchor. The local `LDRoleKey` template is fixed under `P_K=P_R` by [Commit Contract Event Schema](commit-contract-event-schema.md) §3. A different snapshot `Q` can accept only the *already-committed* fields it is entitled to validate; no Gate receiving view, source view, transform, schema, origin or anchor can be replaced in place. This provision is not a cross-profile acceptance theorem.
+**Assembly evidence.** The phrase "publishing realization context" above means the exact `RTypingCert` attached to the valid `EAIn`, not an implicit reconstruction of `P_R` from `d`, `F`, or the support anchor. The local `LDRoleKey` template is fixed under `P_K=P_R` by [Commit Contract Event Schema](commit-contract-event-schema.md) §3. A different snapshot `Q` can accept only the *already-committed* fields it is entitled to validate; no Gate receiving view, source view, transform, schema, origin or anchor can be replaced in place. This provision is not a cross-profile acceptance theorem.
 
 ### 1.1 Gate source content and noncollapse
 
@@ -342,7 +342,7 @@ CITE-NOT    a citation is not a semantic identity, an Observation, a read of a
             eligibility remain the admitted G2 checks.
 ```
 
-**Exact source correspondence (O6).** For each
+**Exact source correspondence.** For each
 retained Deliver slot, three differently typed objects designate the one closed
 source:
 
@@ -412,7 +412,7 @@ A delivery whose contract names one subdeclaration while its anchor or any
 declared field belongs to another is not consistent, even when the two
 subdeclarations have identical content in every other respect.
 
-**O1/O3 Gate case.** For pipeline-derived Gate delivery, every committed field and the support/contract origins equal the retained `GateDeliveryPlan_b(s)` and the committed same-step template. Source/receiving view, locus, classification, slot and scope compatibility under the immutable admission profile `P_K` are discharged by admitted G2 and its exact-frame re-admission evidence at E assembly (`RTypingCert`, `PipelineDerived`). They are **not** re-derived by consulting mutable policy or history at Visibility. The realized item stores the *meaning-bearing* admitted views/steps in F (O3); the typed certificate carries *permission-bearing* re-admission evidence (O1). A later lawful visibility interpretation `Q` may reject or present a committed delivery under its own rules, but may not retroactively replace `P_K`, the committed fields, or the witness. Compatibility does not imply effective delivery.
+**Gate case.** For pipeline-derived Gate delivery, every committed field and the support/contract origins equal the retained `GateDeliveryPlan_b(s)` and the committed same-step template. Source/receiving view, locus, classification, slot and scope compatibility under the immutable admission profile `P_K` are discharged by admitted G2 and its exact-frame re-admission evidence at E assembly (`RTypingCert`, `PipelineDerived`). They are **not** re-derived by consulting mutable policy or history at Visibility. The realized item stores the *meaning-bearing* admitted views/steps in F; the typed certificate carries *permission-bearing* re-admission evidence. A later lawful visibility interpretation `Q` may reject or present a committed delivery under its own rules, but may not retroactively replace `P_K`, the committed fields, or the witness. Compatibility does not imply effective delivery.
 
 For a Gate delivery, contract and commit-origin consistency includes
 `boundary_refs(d) = GateRefs(χ, κ_b(s), ι_b(s))`, where `χ` is the crossing

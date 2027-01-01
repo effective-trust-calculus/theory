@@ -145,7 +145,7 @@ probe-completeness requirement of [Authority Comparison Frame](authority-compari
 
 
 
-**S29 structural anchor confinement.** The anchor input may use the represented committed-local state, locus, episode and policy-owned anchor context already permitted by §3, including the permitted represented-data valuation/defaults; it may not read `Ovl_g`, a relocated resource's provisional receiving role, a sibling transfer slot, or staged/retained reservations. The anchor remains requirement-profile neutral and does not read the Action's declared demand/slot family, selected match, or forbidden capability-supply coordinates. These are requirements on the **supported policy-interpretation domain**, not a theorem for all conceivable future policies. Within that domain, `B_A` is total and structurally valid for **every well-formed contained-Action view**, regardless of its eventual admission result.
+**Structural anchor confinement.** The anchor input may use the represented committed-local state, locus, episode and policy-owned anchor context already permitted by §3, including the permitted represented-data valuation/defaults; it may not read `Ovl_g`, a relocated resource's provisional receiving role, a sibling transfer slot, or staged/retained reservations. The anchor remains requirement-profile neutral and does not read the Action's declared demand/slot family, selected match, or forbidden capability-supply coordinates. These are requirements on the **supported policy-interpretation domain**, not a theorem for all conceivable future policies. Within that domain, `B_A` is total and structurally valid for **every well-formed contained-Action view**, regardless of its eventual admission result.
 ## 4. Records projection
 
 For any finite presented token family:
@@ -248,7 +248,7 @@ governs structural comparison-anchor resolution.
 
 
 
-**S29 operational confinement.** A contained Action's declared operational term may inspect a transaction-presented resource only through that Action's own exact **resolved, declared non-supply argument tuple** `ξ`, with the term and argument role declared by its template. It may not inspect the frame's ambient unbound transfer slots, other Actions' input bindings, or unrelated receiving resource roles by mere scope membership. This restricts predicate observations, not reference resolution.
+**Operational confinement.** A contained Action's declared operational term may inspect a transaction-presented resource only through that Action's own exact **resolved, declared non-supply argument tuple** `ξ`, with the term and argument role declared by its template. It may not inspect the frame's ambient unbound transfer slots, other Actions' input bindings, or unrelated receiving resource roles by mere scope membership. This restricts predicate observations, not reference resolution.
 ## 7. Fixed-view law
 
 Every relation indexed by one `A` uses the same semantic or staged state, locus,

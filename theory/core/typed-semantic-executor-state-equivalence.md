@@ -148,7 +148,7 @@ by the semantic interfaces of `X`.
 congruence for subsequent semantic commits. Together those results justify
 whole-schedule adjacent exchange without requiring literal raw-state equality.
 
-## 7. Fixed identity fields
+## 7. Fixed scoped-identity fields
 
 The fixed problem structure includes every `GateEvaluationRef`, prospective `GateCrossingId`, `GateAttestationPlanRef`, and `GateAttestationObsIdPlan` supplied by the realized problem, and every other member of each `GateProspectiveIds(b)` (Boundary Transaction Envelope §10.4). Executor-state equivalence cannot reallocate, fuse, split, or rebind those protected identities/references.
 

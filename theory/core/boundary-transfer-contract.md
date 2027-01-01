@@ -47,7 +47,7 @@ s = (
 
 The slot identifies a typed role. It is not yet bound to one runtime carrier.
 
-**Qe-F1 static output-entry specification.** For a `T_Cap` slot whose
+**Static output-entry specification.** For a `T_Cap` slot whose
 `transfer_mode = Derive`, the existing static `binding_constraints` field may
 carry a finite optional subfamily `CapOutputEntrySpec_g(s,k)` with
 `k : CapOutputEntryKind = Derive | Attenuate`. Each subentry fixes a
@@ -71,9 +71,9 @@ output-producing subentry. This subfamily refines the typing of the existing
 All such output-entry specifications are transported with the typed static
 Gate declaration, not sorted or identified by raw fresh-name spelling.
 
-**O1 declared sorts.** The slot field `disclosure_class` is a static `DName` or `⊥`; `provenance_policy` is a declared provenance-policy name, not a value found by inspecting runtime state. The first supported `Deliver`/same-transaction/non-attestation `BoundaryRecord` source has one formed policy `ExactSourceLineage`, requiring the exact closed `RecordPlanRef(b,j)` of the same `b` and same-b crossing lineage. A separate formed policy `ExactHistoricalCrossingLineage` applies to a `Deliver` slot whose exact closed source is a `BoundArtifact` of an independently established historical non-attestation Gate crossing record. Its closure obligation is exact source form, identity and resolution to one established entry; its full source-lineage, typing and permission conditions are checked by the post-YES fold. This policy initially supports the source artifact view at its original producer locus and positive producer-declared portability. These are the supported scope of this tag, not universal requirements of all historical deliveries. Neither policy grants permission to the other source form by analogy; unsupported or omitted policies fail closed within these scopes.
+**Declared sorts.** The slot field `disclosure_class` is a static `DName` or `⊥`; `provenance_policy` is a declared provenance-policy name, not a value found by inspecting runtime state. The first supported `Deliver`/same-transaction/non-attestation `BoundaryRecord` source has one formed policy `ExactSourceLineage`, requiring the exact closed `RecordPlanRef(b,j)` of the same `b` and same-b crossing lineage. A separate formed policy `ExactHistoricalCrossingLineage` applies to a `Deliver` slot whose exact closed source is a `BoundArtifact` of an independently established historical non-attestation Gate crossing record. Its closure obligation is exact source form, identity and resolution to one established entry; its full source-lineage, typing and permission conditions are checked by the post-YES fold. This policy initially supports the source artifact view at its original producer locus and positive producer-declared portability. These are the supported scope of this tag, not universal requirements of all historical deliveries. Neither policy grants permission to the other source form by analogy; unsupported or omitted policies fail closed within these scopes.
 
-**Qe-F1 ownable provenance-policy reading.** For an ownable `Relocate` or
+**Ownable provenance-policy reading.** For an ownable `Relocate` or
 `Derive` slot, the complete authority source/provenance and terminal
 disposition are governed by the exact §7 binding and §11 witness. The slot's
 `provenance_policy` is a declared name for that discipline but is not a
@@ -82,7 +82,7 @@ policy name is neither a capacity source nor permission to omit the witness.
 The formed `Deliver` policy family retains its exact §3.1 meaning, with no
 new `Deliver` permission inferred by analogy.
 
-**Relocate resource destination discipline (S20 RS-(E) source successor).** A live
+**Relocate resource destination discipline.** A live
 resource Relocate slot's `destination_role` can authorize at most one same-Gate
 receiving-side Action input through `TransactionInputRef(g,s)`. Such an input
 may have `Borrow` or `Advance` disposition under the existing Action contract;
@@ -110,7 +110,7 @@ contract already declares the reduced view and its immutable typing; it cannot
 expose an undeclared raw payload or hidden Gate witness. `ArtifactView` refers
 to the exact artifact view belonging to one source Observation, not the view of
 a boundary manifest. `PayloadView` is not a current-Core
-selector; a slot that would need it has no formed ViewSpec (D12). The destination and Gate direction are still §2/§3 fields, not a second
+selector; a slot that would need it has no formed ViewSpec (a current-Core Gate record limit). The destination and Gate direction are still §2/§3 fields, not a second
 recipient authorization. The selected `VProfileRef(P_K)` must be fixed by the
 Complete Admission Frame. No source-view family `U_s` or independently varying
 recipient selector is added for the post-closure check.
@@ -234,7 +234,7 @@ uniquely to an exact admitted source when the Boundary Transaction plan is built
 Failure to close it aborts the Gate probe. The query may not depend on the later
 fresh dynamic spelling of that source.
 
-**O2-PQ staging.** For any `Deliver` slot, source-specific classification, disclosure compatibility and source-to-slot provenance matching are checked **after** a retained YES and successful guarded-body admission on the uniquely closed source. This holds for `PlannedBoundarySourceRole` and preparation-bound non-ownable `ExactCarrierRef` (with `TransferSourceSupport` checked by G2), even when static declarations make the answer predictable beforehand. Pre-query Deliver binding checks only formed kind, permitted planned membership and destination role; `ExactCarrierRef` additionally checks exact carrier identity/type. Ownable `Relocate`/`Derive` exactness, capability claims, and provenance remain pre-query. Query issuance and prepared query input cannot depend on post-YES source semantics except through an explicitly declared, well-staged `Cond(g)` or `QuerySpec(g)` input. This is a decision-read restriction, not a ban on carrying static declarations in the prepared contract.
+**Post-YES delivery checks.** For any `Deliver` slot, source-specific classification, disclosure compatibility and source-to-slot provenance matching are checked **after** a retained YES and successful guarded-body admission on the uniquely closed source. This holds for `PlannedBoundarySourceRole` and preparation-bound non-ownable `ExactCarrierRef` (with `TransferSourceSupport` checked by G2), even when static declarations make the answer predictable beforehand. Pre-query Deliver binding checks only formed kind, permitted planned membership and destination role; `ExactCarrierRef` additionally checks exact carrier identity/type. Ownable `Relocate`/`Derive` exactness, capability claims, and provenance remain pre-query. Query issuance and prepared query input cannot depend on post-YES source semantics except through an explicitly declared, well-staged `Cond(g)` or `QuerySpec(g)` input. This is a decision-read restriction, not a ban on carrying static declarations in the prepared contract.
 
 **Exact resource-root exclusivity.** Two independently claimable ownable
 Relocate slots cannot bind the same current live resource occurrence in the
@@ -246,7 +246,7 @@ claim, not an early relocation effect.
 
 
 
-**S29 exact live-resource forward-Relocate preparation.** For a well-formed directed Gate, the resource Relocate mode follows the §10 owner change `λ⁻(g) → λ⁺(g)`. If `s` is an ownable current live **resource-occurrence** Relocate slot with `β_xfer^plan(s)=ExactCarrierRef(ρ_s)`, the presenting-side Gate component must actually bind that source and satisfy the **committed branch** of `ResourceLocal_{A_g^-}(ρ_s,λ⁻(g))` before query. The same source must also satisfy the following incoming-claim exclusion:
+**Exact live-resource forward-Relocate preparation.** For a well-formed directed Gate, the resource Relocate mode follows the §10 owner change `λ⁻(g) → λ⁺(g)`. If `s` is an ownable current live **resource-occurrence** Relocate slot with `β_xfer^plan(s)=ExactCarrierRef(ρ_s)`, the presenting-side Gate component must actually bind that source and satisfy the **committed branch** of `ResourceLocal_{A_g^-}(ρ_s,λ⁻(g))` before query. The same source must also satisfy the following incoming-claim exclusion:
 
 ```text
 ρ_s ∉ dom(ResourceClaims(K_g)),
@@ -266,7 +266,7 @@ carrier or source-role sort and, when `β_xfer^plan(s)` is an
 the member records only the declared role: it contains no `BoundaryTxnPlanId`,
 no transaction-plan member reference, no future Observation and no
 commitment fact. Forming the shape is not a source-specific post-YES Deliver
-check (§7, O2-PQ).
+check (§7, post-YES delivery checks).
 
 A **fully bound** contract yields the finite **payload manifest**, formed when
 the Boundary Transaction plan is built, after the retained YES and successful
@@ -354,7 +354,7 @@ for every source index in image(m), a successful terminal source disposition tha
 
 See [Authority Conservation](authority-conservation.md).
 
-For Qe-F1 a bound output-entry position retains the K-fixed token-record
+A bound output-entry position retains the K-fixed token-record
 shape `Out_xfer[i]` **apart from its fresh identity**. Its `CapId` comes solely
 from `GateCapOutClaim_b(s,k,i)` at envelope formation, not from an E-time
 allocation policy. The complete witnessed transformation therefore joins
@@ -362,7 +362,7 @@ its independently retained output record and exact source mapping to one
 prospectively supplied identity. Neither the position key nor the fresh claim
 is an additional authority source.
 
-**Source containment (Qe-F1).** For an output-producing entry `e` of slot
+**Source containment.** For an output-producing entry `e` of slot
 `s`, every source index in `image(m_e)` designates the slot's own exact
 pre-query ownable carrier `β_xfer^plan(s)` (§7), which holds that slot's
 transfer claim. Other members of `Src_xfer` may supply provenance,

@@ -127,7 +127,7 @@ availability witnesses, and the least availability relations correspond up to
 ## 6. Boundary and protected support meaning
 
 The theorem does not restate downstream support-kind semantics. It uses the
-generic S10 requirement that `~=carry[P,R]` preserve the complete
+general requirement that `~=carry[P,R]` preserve the complete
 `CarrySuppCore`, including the protected payload supplied by each support kind.
 Consequently presentation replacement cannot erase or invent any protected
 boundary, origin, locus, transformation, or other support-kind fact already

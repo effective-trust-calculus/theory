@@ -302,7 +302,7 @@ whenever it retained one.
 
 
 
-**S29 transaction reference well-formedness.**
+**Transaction reference well-formedness.**
 
 ```text
 WF_TransactionInputRef(g,s; consumer) iff

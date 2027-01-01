@@ -30,11 +30,11 @@ The common case has `F = F'` and differs only in names staged by an earlier
 child. Transaction-local Gate frames may also correspond under `ι` when their
 fresh carrier bindings differ in spelling.
 
-**SQ6-T2 profile immutability.** The admission-input correspondence additionally fixes `VProfileRef(P_K)` and preserves its independently validated `VStatic` witness and all profile-sensitive declaration judgments. A fresh-name renaming may transport references but cannot change the identity, view language or transform denotation of `P_K`. A different visibility profile is not typed-admission equivalent by mere graph isomorphism or fresh-name renaming. This remains distinct from comparing *completed* visibility snapshots.
+**Profile immutability.** The admission-input correspondence additionally fixes `VProfileRef(P_K)` and preserves its independently validated `VStatic` witness and all profile-sensitive declaration judgments. A fresh-name renaming may transport references but cannot change the identity, view language or transform denotation of `P_K`. A different visibility profile is not typed-admission equivalent by mere graph isomorphism or fresh-name renaming. This remains distinct from comparing *completed* visibility snapshots.
 
 
 
-**S29 established names versus unused supply.** The graph of `ι` fixes already represented names and their exact claims, provenance and incidence. The complete-frame order-preserving typed supply witness is frame-level evidence, not an assignment frozen on names still unused. Corresponding staged continuations instead preserve the per-sort cardinality of eligible unallocated names, together with all other input conditions; name allocations extend `ι` by exact introducing origins. No successor may collapse existing names or retrospectively rename an issued contract within one history.
+**Established names versus unused supply.** The graph of `ι` fixes already represented names and their exact claims, provenance and incidence. The complete-frame order-preserving typed supply witness is frame-level evidence, not an assignment frozen on names still unused. Corresponding staged continuations instead preserve the per-sort cardinality of eligible unallocated names, together with all other input conditions; name allocations extend `ι` by exact introducing origins. No successor may collapse existing names or retrospectively rename an issued contract within one history.
 
 
 ### 1a. Domain-indexed transaction admission-input correspondence
@@ -65,9 +65,9 @@ Keep ordinary `ι:(F,K)≅in(F',K')` for complete-frame inputs. For two formed G
    new Gate body evidence-support constructor.
 ```
 
-The relation is a many-sorted **input isomorphism** and extends the ordinary relation; it is not a claim of equality of raw fresh spellings. Every retained corresponding child step may extend `ι_k` by the structurally paired fresh names of that step. The local-view transport law quantifies over each such current extension, not only the map at the Gate entry. For complete-frame inputs the original order-preserving typed supply correspondence remains mandatory; for staged continuations ACC available-count correspondence applies. Neither permits collapsing fresh names. The generic `GateEvalContract` prepared planned-name family for current Core is `{b}` (GEO §5), so no unowned extra preparation name is silently introduced.
+The relation is a many-sorted **input isomorphism** and extends the ordinary relation; it is not a claim of equality of raw fresh spellings. Every retained corresponding child step may extend `ι_k` by the structurally paired fresh names of that step. The local-view transport law quantifies over each such current extension, not only the map at the Gate entry. For complete-frame inputs the original order-preserving typed supply correspondence remains mandatory; for staged continuations ACC available-count correspondence applies. Neither permits collapsing fresh names. The generic `GateEvalContract` prepared planned-name family for current Core is `{b}` ([Gate Evaluation Occurrence](gate-evaluation-occurrence.md) §5), so no unowned extra preparation name is silently introduced.
 
-This definition alone proves neither fold equivariance nor global query-anchor non-reuse. Those belong respectively to the generalized constructor/FFNE proof and [Parallel Query Evaluation Schedule](parallel-query-evaluation-schedule.md) §4.2 and the open issued-history obligation of S29. The full typed result relation in §§2–12 remains unchanged except where its theorems explicitly consume `≅in^txn`.
+This definition alone proves neither fold equivariance nor global query-anchor non-reuse. Those belong respectively to the generalized constructor/Fold Fresh-Name Equivariance proof and [Parallel Query Evaluation Schedule](parallel-query-evaluation-schedule.md) §4.2 and the open issued-history obligation. The full typed result relation in §§2–12 remains unchanged except where its theorems explicitly consume `≅in^txn`.
 
 
 ### 1b. Available-Count Correspondence (ACC)
@@ -186,7 +186,7 @@ for each Deliver slot s of each retained plan b:
     literally equal and SourceTypingRef_b(s) fixed for a pre-existing
     committed source and transported by the result isomorphism for a
     post-closure BoundaryRecord source
-for each j in StructuralRecordPlan_b (S28):
+for each j in StructuralRecordPlan_b:
   GateRecordObsPlan_b(j), keyed by RecordPlanRef(b,j) under the result
     isomorphism, with every non-identity Obs coordinate literally equal and
     its identity-allocation rule and origin transported
@@ -194,7 +194,7 @@ BoundaryTxnPlan structure and prospective crossing endpoints
 atomic commit and abort conditions
 ```
 
-The S28 clauses are required, not decorative. Exact-frame re-admission
+These clauses are required, not decorative. Exact-frame re-admission
 ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §8.1; Realized Execution Problem §2.0.1(ii);
 Layer R Realization Contract §2.1) compares the re-derived result with the
 retained one only up to this relation. A retained result whose stored `v_s`,

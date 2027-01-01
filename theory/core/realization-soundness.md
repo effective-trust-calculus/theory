@@ -35,12 +35,12 @@ The preservation conclusions are:
 **Scope.** The theorem does not assert that a successful well-formed
 construction exists. For the reference realization frame `RFrame_ref[P_K]`
 ([Layer R Realization Contract](layer-r-realization-contract.md) §7) that existence claim is established by [Reference Realization Existence](reference-realization-existence.md) for the selected reference frame only. For
-another frame, satisfiability of its representation rules is the open
-all-frame obligation of S30 (formerly S20 SQ5, SQ12). Arguments that need a successful
+another frame, satisfiability of its representation rules is an open
+all-frame obligation. Arguments that need a successful
 realization carry it as a premise. Typing rejections are characterized exactly
-by [Canonical Realization](canonical-realization.md) §1. The theorem asserts no visibility snapshot for
-`F`, no `P-V0` or `P-V`, and no lawfulness of the history-indexed members of the
-selected profile ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §2.4).
+by [Canonical Realization](canonical-realization.md) §1. The theorem establishes neither a visibility snapshot
+for `F` nor the downstream visibility laws for the history-indexed members
+of the selected profile ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §2.4).
 
 ## 2. Proof
 
@@ -49,9 +49,7 @@ selected profile ([Visibility Profile Selection Contract](visibility-profile-sel
 > `RTypeOK(K,KLedger,P_K)` holds, and `P_R = P_K`. So [Canonical Realization](canonical-realization.md) §1
 > does not reject on typing grounds, and by its Lemma CR-TYPE every emitted item
 > has one defined view under `P_R`, lies within its kind bound and is licensed by
-> its source contract. The only failure mode that the SQ6 carriage typing added
-> is untypable or unlicensed emitted carriage ([Layer R Realization Contract](layer-r-realization-contract.md)
-> §2.1, stage 3); (T) excludes it.
+> its source contract.
 >
 > **(P).** Pattern Structural Finiteness and finite admitted contracts give
 > termination and finiteness. Proceed by structural induction on the admitted
@@ -61,13 +59,13 @@ selected profile ([Visibility Profile Selection Contract](visibility-profile-sel
 > occurrence-closed construction of [Action Occurrence Realization](action-occurrence-realization.md), giving
 > F-WF4 and F-WF8. Its §4 constructor emits, for each key of `K_P2(τ)`, one
 > direct edge of the key's kind from its slot's own capability-interface node,
-> which shares a node with no other slot and no head (D-P2-3), and records that edge under `key_τ`. Each `E_k` is therefore a
+> which shares a node with no other slot and no head (capability-node exclusivity), and records that edge under `key_τ`. Each `E_k` is therefore a
 > one-edge simple path, with no interior nodes at which keys could be spliced,
 > hence F-WF8b holds. Its §§4, 4a and 7 constructors likewise emit one direct
 > keyed edge per key of `K_P3(τ)`: from a node holding only evidence-use roles
 > of `τ` into `act_R(τ)`, and from `act_R(τ)` into nodes holding only
 > failure-support or only auxiliary-plan roles of `τ`, none of them a frontier
-> node. So F-WF8c holds. **Where the fixed realization frame selects the P4
+> node. So F-WF8c holds. **Where the fixed realization frame selects the
 > reference-node discipline**, its §7 constructor also creates declaration-indexed
 > `SemanticSupport` mutation, projection and local-delivery plan nodes with
 > separate canonical hosts. For every non-input admitted projection source, the
@@ -82,7 +80,7 @@ selected profile ([Visibility Profile Selection Contract](visibility-profile-sel
 > occurrence-scoped and constructors add no `CapabilityAvailability`,
 > `AuthorityUse`, `EvidenceAvailability`, `FailureSupportPlan` or
 > `AuxiliaryPlan` edge, so F-WF8b and F-WF8c survive typed union. Because
-> P3 role nodes are not frontier nodes, constructor `ControlDependency` edges
+> evidence, failure-support and auxiliary-plan role nodes are not frontier nodes, constructor `ControlDependency` edges
 > never meet them.
 >
 > **Dependency and carriage completeness (3).** Constructor edges are exactly
@@ -113,8 +111,8 @@ selected profile ([Visibility Profile Selection Contract](visibility-profile-sel
 > **Well-formed constructor composition.** Sequence adds only forward control
 > dependencies; Parallel adds no invented inter-branch dependency; Choice
 > realizes only its selected branch; the Gate footprint is one atomic group.
-> F-WF7 and F-WF11–11b preserve commit-group schedulability, and every remaining
-> well-formedness clause is componentwise under the typed unions.
+> The well-formedness premise of (P) applies to the completed graph, including
+> commit-group integrity (F-WF7) and F-WF11, F-WF11a and F-WF11b.
 >
 > **Prospective supply.** [Canonical Realization](canonical-realization.md) §9.1 adds one
 > `PlannedResourceSupply` edge per retained planned claim. Clause 3 needs it: the
@@ -122,8 +120,13 @@ selected profile ([Visibility Profile Selection Contract](visibility-profile-sel
 > used downstream, and the complete path is producer Action-plan → output role
 > → Supply → input role → consumer Action-plan. Clause 6 holds because the edge
 > is Internal with same-locus ordinary endpoints (F-WF15), so it lies in
-> `E_int`. [Planned Supply Order Redundancy](planned-supply-order-redundancy.md) shows that the augmented graph
-> keeps F-WF11 and F-WF11a and has the same commit-group order.
+> `E_int`. For admitted Gate-free results retaining planned resource claims,
+> [Planned Supply Order Redundancy](planned-supply-order-redundancy.md) §1(2)–(3a) establishes unchanged
+> executable commit-group order and quotient acyclicity (F-WF11a).
+> Its (3b) establishes node-level dependency acyclicity (F-WF11) for
+> `RFrame_ref` by the independent reference-frame construction. In other
+> frames (P) requires F-WF11 through well-formedness of the completed graph.
+> Quotient acyclicity alone does not establish it.
 >
 > **Uniqueness (7).** Canonical Realization Uniqueness supplies the typed graph
 > isomorphism for the fixed realization profile. □

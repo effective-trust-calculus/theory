@@ -163,8 +163,7 @@ produce that same globally selected family.
 Choice branches are probed in declared order against the same pre-Choice frame and
 ledger.
 
-The least fully admitting branch is selected. Every earlier failed or partial
-probe and every later unchosen branch is discarded.
+Stop at the first fully admitting branch and select it. Later branches are unvisited. After each failed or partial probe restore the incoming ledger and preserve the issued-name exclusions of §9 for any subsequent probe.
 
 If no branch fully admits, the original Choice remains residual and the incoming
 ledger is unchanged.
@@ -197,9 +196,9 @@ Every issued query in a completed current Core procedure must resolve to the dec
 
 For a Gate with `Deliver` slots, an ETC-valid admission procedure constructs
 all twelve retained plan fields and the derived `DeliveryTyping_b(s)`
-subrecord by BTE §8/§8.1, reads only the declared
+subrecord by Boundary Transaction Envelope §8/§8.1, reads only the declared
 `ViewSpec` and exactly permitted admission-visible source metadata, and applies
-G1 and G2 at [Canonical Lifting Fold](canonical-lifting-fold.md) (CLF) §§7.5–7.5.1 after the successful query/body/source-closure stage.
+G1 and G2 at [Canonical Lifting Fold](canonical-lifting-fold.md) §§7.5–7.5.1 after the successful query/body/source-closure stage.
 An imported structural Observation can be used as an `ExactCarrierRef`
 `Deliver` source only with `PolicySnapshot.TransferSourceSupport`, independently
 of EvidenceSupport. Undefined source or record typing discards the Gate probe.
@@ -208,16 +207,17 @@ that every older admission procedure already implemented it.
 
 
 
-Every ETC-valid Gate procedure `L`, canonical or alternative, must, exactly on provisional acceptance following YES, probe the complete guarded body under the two-locus transaction frame `BuildTxnFrame(F,GateEvalContract_L(ε̂_L))` obtained by applying the **same declared constructor** of Complete Admission Frame §10 to **that procedure's own** prepared Gate evaluation contract, as required by Canonical Lifting Fold §7.3, with the corresponding scoped root exclusion and coherent child ledger. This frame is a function of the procedure's lawfully prepared Gate evaluation, exact transfer bindings and prepared plan identity `b`, not an arbitrary receiving-side subframe or a private implementation choice. Every contained presenting-side and receiving-side Atom receives the exact projection required by its locus. The procedure may differ in implementation but cannot add ambient carriers, capability supply, undisclosed evidence, unsupported policy reads or a new body-frame representation. It must honor the static `Body_WF(g)` type and the exact pre-query claim/locality checks of CLF §7.1.
+Every ETC-valid Gate procedure `L`, canonical or alternative, must, exactly on provisional acceptance following YES, probe the complete guarded body under the two-locus transaction frame `BuildTxnFrame(F,GateEvalContract_L(ε̂_L))` obtained by applying the **same declared constructor** of Complete Admission Frame §10 to **that procedure's own** prepared Gate evaluation contract, as required by Canonical Lifting Fold §7.3, with the corresponding scoped root exclusion and coherent child ledger. This frame is a function of the procedure's lawfully prepared Gate evaluation, exact transfer bindings and prepared plan identity `b`, not an arbitrary receiving-side subframe or a private implementation choice. Every contained presenting-side and receiving-side Atom receives the exact projection required by its locus. The procedure may differ in implementation but cannot add ambient carriers, capability supply, undisclosed evidence, unsupported policy reads or a new body-frame representation. It must honor the static `Body_WF(g)` type and the exact pre-query claim/locality checks of Canonical Lifting Fold §7.1.
 
 **Correspondence boundary.** Gate Transaction Determinacy §2 pairs each procedure's separately prepared `(e,b)` by structural origin; Typed Admission Equivalence §1a then compares the two exact `TxnIn_g` inputs. This comparison permits different raw spellings across distinct derivations, never a retrospective rewrite of an issued contract.
 
 
-**S29 issued-name and visitation discipline.**
+**Issued-name and visitation discipline.**
 
-Issued-name exclusion: a Gate preparation designates a `GateEvaluationId` not issued earlier in the episode (Gate Non-Success and Non-Commitment §1), including issues in discarded probes; if none is available, the preparation fails before publication;
+**Issued-name exclusion (EXCL).** A Gate preparation designates a `GateEvaluationId` not issued earlier in the episode (Gate Non-Success and Non-Commitment §1), including issues in discarded probes; if none is available, the preparation fails before publication.
 
-visitation: Ordered Choice and Sequence visit only the probes the Query-Instrumented Layer K Judgment visits (§§4–5), and each reached Gate position yields at most one evaluation occurrence per probe.
+**Visitation (VIS).** Ordered Choice and Sequence visit only the probes the Query-Instrumented Layer K Judgment visits (§§4–5), and each reached Gate position yields at most one evaluation occurrence per probe.
+
 ## 10. Positive evidence stability
 
 For one fixed local candidate and one fixed positive predicate, a
@@ -237,8 +237,7 @@ complete frame and declared constructor contracts. This does not force
 all ETC-valid procedures to choose the same raw spelling for fresh identifiers.
 
 This clause does not assume that two independently implemented ETC-valid Pattern
-procedures are already equivalent. That cross-procedure result is
-[Fold Canonicity](fold-canonicity.md).
+procedures are already equivalent. Cross-procedure agreement requires the applicable domain and premises of [Fold Canonicity](fold-canonicity.md).
 
 Heuristic or optimized algorithms are valid only when proved to implement the
 same local and constructor rules.
@@ -325,7 +324,7 @@ That companion contract does not alter the ordinary result type or the
 retained-result domain of [Fold Canonicity](fold-canonicity.md).
 
 
-**S29 query-interaction boundary.** An issued evaluation identity remains spent throughout its episode, including if Choice or Parallel discards its ordinary retained Gate claims. This actual-history obligation cannot be reconstructed from the ordinary `(K,R,K₁)` result; the query-instrumented judgment preserves actual issue events separately. Exact prepared `(e,b)` contracts are immutable within an issued history under B5, although typed α-equivalence between different derivations and authorized later reuse of a released `b` remain lawful.
+**Query-interaction boundary.** An issued evaluation identity remains spent throughout its episode, including if Choice or Parallel discards its ordinary retained Gate claims. This actual-history obligation cannot be reconstructed from the ordinary `(K,R,K₁)` result; the query-instrumented judgment preserves actual issue events separately. Exact prepared `(e,b)` contracts are immutable within an issued history. Typed α-equivalence between different derivations and authorized later reuse of a released `b` remain lawful. For citation and terminal release in Parallel, see Parallel Query Evaluation Schedule §4.2.
 
 ---
 

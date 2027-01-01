@@ -31,7 +31,10 @@ and the exact residuals are literally equal.
 
 
 **Domain-indexed canonical fold equivariance.** Given corresponding lawful `OrdIn` inputs, or corresponding `TxnIn_g` inputs for one fixed Gate-flat body, the canonical fold transports the established-name input relation to a typed result relation extending it, with literally equal source residuals, under source-supported policy-reader/structural reference transport. The Gate case invokes the unique `BuildTxnFrame` on corresponding prepared contracts and the transaction-domain induction hypothesis. For each reached pair of corresponding Atom inputs require two-sided existence of a complete legal name assignment for its corresponding non-name descriptor. For nonuniform policies this condition must hold at every compared continuation reached under the actual retained origin pairings; equality of total remaining capacity alone cannot propagate it. Uniform free eligibility gives the name-side test by sortwise counts. ACC transports remaining total capacities. Parallel feasibility must be a typed, renaming-invariant *semantic* predicate with two-sided existence of compatible assignments for each corresponding complete family (not just individually isomorphic branch results). No new Gate-bearing Parallel compatibility premise is discharged by the ordinary Atom amendment. This theorem does not assert that a procedure's actually issued query identifiers are episode-nonreusable or that every valid query schedule exists.
-**Reached-domain qualification (AP-4).** Use the allocation part of CLF §3 throughout the compared calls. The local two-sided assignment condition covers all corresponding reached semantic proposals needed to determine selection, not only the winning proposals or paths already known to agree. In addition to ACC and the existing source-reader hypotheses, the actual selected support extensions must leave every further reached comparison in its independently established domain. Compare ordinary discarded-probe restoration under the source rules; issued Gate names retain their separate history discipline. A relation preserved by actual transitions is one sufficient discharge; explicit reached-call witnesses also suffice on a finite comparison. Matched existence alone is not sufficient for arbitrary independent selectors. A global unused-supply bijection is neither required nor, without the applicable reader, selector and continuation hypotheses, sufficient. Where body or Parallel results are followed by further calls, compare the actual resulting state, not an alternative possible assignment. The endpoint conclusion is unchanged; continuation-domain closure is an additional premise when needed.
+
+**Gate-preparation premise.** At every paired Gate preparation needed for this comparison, require that eligible evaluation names remain on both sides or on neither. On each side remove unavailable names, current claims and all earlier issues of the episode, including discarded issues. Establish this agreement independently of the result, also after rollback or a retained prefix. Input isomorphism, ACC and equal retained ledgers alone do not compare discarded issues. Where Parallel occurs, its separate family and successor premises must account for the effects of each actual search, including any unpaired probes. No pairing of all exploratory visits is inferred.
+
+**Reached-domain qualification.** Use the allocation part of Canonical Lifting Fold §3 throughout the compared calls. The local two-sided assignment condition covers all corresponding reached semantic proposals needed to determine selection, not only the winning proposals or paths already known to agree. In addition to ACC and the existing source-reader hypotheses, the actual selected support extensions must leave every further reached comparison in its independently established domain. Compare ordinary discarded-probe restoration under the source rules; issued Gate names retain their separate history discipline. A relation preserved by actual transitions is one sufficient discharge; explicit reached-call witnesses also suffice on a finite comparison. Matched existence alone is not sufficient for arbitrary independent selectors. A global unused-supply bijection is neither required nor, without the applicable reader, selector and continuation hypotheses, sufficient. Where body or Parallel results are followed by further calls, compare the actual resulting state, not an alternative possible assignment. The endpoint conclusion is unchanged; continuation-domain closure is an additional premise when needed.
 
 ## 3. Isomorphism closure used by the proof
 
@@ -75,7 +78,7 @@ No claim is made that all discarded probes allocate disjoint raw spellings.
 > ordinary slot constraints at their authorized stages, including established
 > name transport. This treats lack of a supply assignment separately from
 > structural rejection; it does not classify a masked first stop or fix the
-> richer S26 refusal record. Together with the reader-transport premises all
+> complete set of refusal causes. Together with the reader-transport premises all
 > admission predicates and the existence of a complete name assignment
 > correspond. The Gate-owned preparation/closure conditions remain separate.
 >
@@ -85,12 +88,12 @@ No claim is made that all discarded probes allocate disjoint raw spellings.
 > the actual retained representatives by their exact origins and carry their
 > dependent coordinates, extending `ι` on the newly represented support; ACC
 > preserves the eligible remaining counts. On refusal, both residuals are the
-> same source Atom and their incoming ledgers correspond. Any other state used by a subsequent compared call must satisfy the applicable restoration/transport hypotheses of §2 and CLF §3.
+> same source Atom and their incoming ledgers correspond. Any other state used by a subsequent compared call must satisfy the applicable restoration/transport hypotheses of §2 and Canonical Lifting Fold §3.
 >
 > **Sequence.** Apply the induction hypothesis to the first child, obtaining an
 > extension `ι₁`. Equal residual syntax makes both folds stop at the same child,
 > or both continue. In the latter case apply the induction hypothesis to the
-> next child under `ι₁`. Finite iteration yields the final transported result.
+> next child under `ι₁` with the actual issue exclusions and §2 premises. Finite iteration yields the final transported result.
 >
 > **Parallel.** Start with corresponding pre-Parallel snapshots. Pair candidate allocations of available tokens and current resource-use claims by their established maps. Each child runs in its corresponding allocated branch view. Apply the child induction hypothesis there, in both directions, for the candidate allocations under comparison. Feasibility additionally requires the stated two-sided
 > complete-family assignment/merge hypothesis, including complete admission,
@@ -99,17 +102,14 @@ No claim is made that all discarded probes allocate disjoint raw spellings.
 > under the transport; the strict-child induction alone does not establish
 > joint name realizability. Canonical family order uses no raw fresh spelling by
 > [Complete Admission Frame](complete-admission-frame.md), so the least feasible families correspond.
-> Use the maps of the actual coherently realized selected child derivations, justified by CLF §5 and PBD §3; amalgamate only those compatible maps as in §3, not arbitrary prior probe maps. Empty
+> Use the maps of the actual coherently realized selected child derivations, justified by Canonical Lifting Fold §5 and Parallel Bundle Determinacy §3; amalgamate only those compatible maps as in §3, not arbitrary prior probe maps. Empty
 > feasibility gives the identical whole-Parallel residual.
 >
-> **Ordered Choice.** Each branch pair corresponds. Full admission is exact
-> residual emptiness, hence invariant. The least fully admitting structural
-> index is equal and the retained branch map extends `ι`; all other probe maps
-> are discarded.
+> **Ordered Choice.** Compare the first pair of actual probes under §2. At each reached pair exact residual emptiness agrees. On failure restore the saved ledger map and discard the private probe maps. Each side keeps its issued-name exclusions. Apply §2, including its Gate-preparation premise, at the resulting actual inputs if a next arm exists. Thus the first full pair supplies the common selected index and a retained map extending `ι`, with no later probes. On exhaustion the input map suffices for the unchanged ledger and whole Choice residual.
 >
 > **Gate.** The current body is Gate-flat. Local matches, transfer-source
 > bindings, GateKey, obligation identity, public fields, SnapshotId, and declared
-> DeploymentSnapshotId correspond. QI-No-Fresh in [Bounded Gate Verdict Interface](bounded-gate-verdict-interface.md) makes the two
+> DeploymentSnapshotId correspond. At the name check use the Gate-preparation premise for `e` and ACC on the actual probe ledgers for `b`. With the other preparation checks transported, both prepare or both refuse. Refusal preserves the respective incoming ledgers and returns the same whole Gate residual without issue. On preparation pair the actual `(e,b)` by origin, extending the established map on the prepared contracts. QI-No-Fresh in [Bounded Gate Verdict Interface](bounded-gate-verdict-interface.md) makes the two
 > declared query values literally equal, so snapshot stability returns the same
 > verdict class. Non-success yields the identical whole-Gate residual. On
 > `YES`, transaction-local frames correspond under an extension of `ι`; apply
@@ -119,7 +119,7 @@ No claim is made that all discarded probes allocate disjoint raw spellings.
 > transported admission equivalence. Exact residual recursion never inserts a
 > procedure-local fresh name, so residual equality is literal. □
 
-**Gate closure qualification.** Corresponding prepared `(e,b)` and lawful body results do not alone establish name-feasibility agreement for newly formed Gate-native plan members. Apply the actual post-body source rules of CLF §§7.5–7.5.1 and Boundary Transaction Envelope §§8.2, 10.3–10.4, including crossing, observation/attestation and direct capability output identities as applicable. The exact existing claims and fixed prepared identities remain fixed under the current map; require two-sided legal formation and transport of actual prospective claims. Abort discards the ordinary ledger delta, not an issued evaluation. No general Gate-bearing Parallel discharge follows.
+**Gate closure qualification.** Corresponding prepared `(e,b)` and lawful body results do not alone establish name-feasibility agreement for newly formed Gate-native plan members. Apply the actual post-body source rules of Canonical Lifting Fold §§7.5–7.5.1 and Boundary Transaction Envelope §§8.2, 10.3–10.4, including crossing, observation/attestation and direct capability output identities as applicable. The exact existing claims and fixed prepared identities remain fixed under the current map; require two-sided legal formation and transport of actual prospective claims. Abort discards the ordinary ledger delta, not an issued evaluation. No general Gate-bearing Parallel discharge follows.
 
 ### 4.1 Gate delivery source-lookup transport
 
@@ -136,17 +136,17 @@ G2(ρ(b),P_K;F) iff G2(b,P_K;F)
 where fresh identity coordinates are interpreted through `ρ` rather than
 compared literally. Conditional on actual legal formation and corresponding supply/eligibility for each Deliver slot, `ρ` also transports the exact
 `GateDeliveryIdClaim_b(s)` and its typed supply to the corresponding claim
-for `ρ(b)`; the BTE §8.2 / CLF §7.5.1 name-supply check is invariant. This
+for `ρ(b)`; the Boundary Transaction Envelope §8.2 / Canonical Lifting Fold §7.5.1 name-supply check is invariant. This
 introduces no committed delivery identity at Layer K. The argument is by cases on `BoundArtifact` (committed
 metadata transported) and `BoundaryRecord` (record plan member reference and
 production template transported). It does not cover `ContainedProjection`
 until its source owner supplies complete typing. The conclusion requires
-S27's record-member injectivity and S29's typed transaction-local frame
+record-member injectivity (Boundary Transaction Envelope §10.0) and typed transaction-local frame
 transport for the general Gate-body case; it is not a proof of either premise.
 
 
 
-**S29 canonical structural cases.** Gate-free Atom and Sequence cases transport every source-owned reader and use ACC together with the independently established reached allocation comparisons on retained staged continuations. Ordered Choice discards the maps of unselected branches; Parallel merges only compatible selected-family maps, under the explicitly stated joint feasibility/realizability premise. For a Gate reached at an ordinary input, pair locally prepared `(e,b)` by sort and origin, construct the unique corresponding `BuildTxnFrame` inputs, and use the Gate-flat body induction hypothesis. The Gate case inherits the G1/G2 and Deliver exact-record transport clauses. This is canonical-to-canonical typed transport, not proof that issued identities are never reused within an actual episode or that general Parallel candidate selection is realizable.
+**Canonical structural cases.** Gate-free Atom and Sequence cases transport every source-owned reader and use ACC together with the independently established reached allocation comparisons on retained staged continuations. Ordered Choice discards the maps of unselected branches; Parallel merges only compatible selected-family maps, under the explicitly stated joint feasibility/realizability premise. For a Gate reached at an ordinary input, compare preparation under §2 and, on success, pair locally prepared `(e,b)` by sort and origin, construct the unique corresponding `BuildTxnFrame` inputs, and use the Gate-flat body induction hypothesis. The Gate case inherits the G1/G2 and Deliver exact-record transport clauses. This is canonical-to-canonical typed transport, not proof that issued identities are never reused within an actual episode or that general Parallel candidate selection is realizable.
 ## 5. Corollaries
 
 Under the applicable §2 and §4 premises, the lemma supplies:

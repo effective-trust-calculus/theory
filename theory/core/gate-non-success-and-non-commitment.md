@@ -32,7 +32,7 @@ is not such a provisional name: it remains the episode-local anchor of the
 logical query occurrence ([Gate Evaluation Occurrence](gate-evaluation-occurrence.md) §§12, 15) and is not
 reused within the episode.
 
-**O2 disposition clarification.** A post-YES K-time source-closure, G1, G2 or envelope failure takes `BoundaryEnvelopeValidationFailure` and discards the probe without committing a Gate crossing. It is distinct from an E-layer Atomic failure class.
+**Post-YES disposition.** A post-YES K-time source-closure, G1, G2 or envelope failure takes `BoundaryEnvelopeValidationFailure` and discards the probe without committing a Gate crossing. It is distinct from an E-layer Atomic failure class.
 
 The current Core transaction abort here follows YES. Absence of a bounded verdict does not derive a completed refusal or residual. Nonpublication alone cannot supply a missing admission step.
 

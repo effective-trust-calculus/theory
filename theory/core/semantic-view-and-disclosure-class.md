@@ -113,7 +113,7 @@ whether a further declared transformation is permitted
 Disclosure metadata is not authority. It does not itself create a delivery or
 make the view available.
 
-**First-scope finite interpretation (O1-A1).** A selected finitary-static profile evaluates disclosure restrictions only through the finite, closed-read `DiscOf_P`, `DiscInterp_P` and `ArtifactViewDiscCompat_P` tables ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §2.2b). A source contract declares a `DName`, not a runtime-discovered profile class. The result restricts proposals and grants no production, delivery, Base, local availability, resource or capability authority.
+**First-scope finite interpretation.** A selected finitary-static profile evaluates disclosure restrictions only through the finite, closed-read `DiscOf_P`, `DiscInterp_P` and `ArtifactViewDiscCompat_P` tables ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §2.2b). A source contract declares a `DName`, not a runtime-discovered profile class. The result restricts proposals and grants no production, delivery, Base, local availability, resource or capability authority.
 
 ## 6. Semantic equivalence
 

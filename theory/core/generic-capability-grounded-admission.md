@@ -150,7 +150,7 @@ unless the relevant item is itself represented as a declared ETC input.
 
 
 
-**S29 non-authority precondition confinement.** Within a Gate body, `Cond(x@λ)` may test an exact transaction-presented carrier only through that component's own resolved, declared input or other explicitly authorized binding. It cannot query unrelated `Ovl_g` slots or other components' carrier roles as ambient state. It gains neither new evidence support nor fresh authority supply. These are conditions on lawful current-Core policy readings and may not be bypassed through a policy-owned comparison anchor.
+**Non-authority precondition confinement.** Within a Gate body, `Cond(x@λ)` may test an exact transaction-presented carrier only through that component's own resolved, declared input or other explicitly authorized binding. It cannot query unrelated `Ovl_g` slots or other components' carrier roles as ambient state. It gains neither new evidence support nor fresh authority supply. These are conditions on lawful current-Core policy readings and may not be bypassed through a policy-owned comparison anchor.
 ## 6. Full local admissibility
 
 Write:

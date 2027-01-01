@@ -45,8 +45,7 @@ supported for every actual logical query issue by the reached local path witness
 and consistent with current authority, linearity, residual, and transaction rules.
 ```
 
-The ordinary retained result produced under `SQ` must equal the current
-canonical fold result.
+The ordinary retained result produced under `SQ` must be typed admission equivalent to the canonical fold result for the input being qualified. Exact residual syntax and the fixed identities of each issued contract remain binding. This condition requires an independently established comparator. It cannot establish uniqueness over the candidate searches used to construct that comparator. Agreement at a nested Parallel alone does not establish agreement at the enclosing root.
 
 ## 4. Schedule-indexed family
 
@@ -70,8 +69,7 @@ A citation preserves the issuing owner and its exact prepared contract, includin
 ETC does not require one exhaustive, first-feasible, or complete-candidate-only
 search discipline.
 
-Distinct valid schedules may produce different discarded query families while
-retaining the same canonical Layer K result.
+Distinct valid schedules may produce different discarded query families even when their retained results at that Parallel agree. Actual issues can leave different evaluation-name exclusions for a later preparation. Agreement at a continuation requires the applicable comparison premises.
 
 ## 6. Shared-schedule equality
 

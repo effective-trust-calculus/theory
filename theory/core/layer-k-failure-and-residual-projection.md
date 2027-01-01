@@ -35,8 +35,7 @@ fold_lift(P;F,K0) = (K,R,K1).
 ```
 
 The **canonical admission derivation** is the finite constructor-local proof
-object determining that result, including only semantic choices fixed by the
-complete input:
+object recording the semantic decisions of that fixed result for this projection. It is extracted from the actual admission traversal and includes the applicable items below.
 
 ```text
 resolved or unresolved declared references;
@@ -48,7 +47,7 @@ retained staged-ledger extensions;
 exact residual reconstruction.
 ```
 
-It excludes:
+This projection omits the following implementation details.
 
 ```text
 solver search order;
@@ -57,6 +56,8 @@ wall-clock timing;
 implementation exception paths;
 which failed branch happened to be inspected first.
 ```
+
+It does not replay the search or infer that omitted probes had no effect on eligibility. Use the actual traversal for issue exclusions and the applicable uniqueness premises for comparisons across traversals.
 
 ## 3. Admission disposition
 
@@ -149,8 +150,7 @@ plans is empty. It does not select one branch as the unique culprit.
 ChoiceExhausted
 ```
 
-The class means that no branch fully admitted against the fixed pre-Choice
-input. Probe-local residuals remain discarded. The semantic projection may
+The class means that all branches were reached in order and none fully admitted from the restored pre-Choice ledger under the issue exclusions then in force. Probe-local residuals remain discarded. The semantic projection may
 record the finite branch disposition vector when the interface protects it; it
 never records implementation probe timing.
 
@@ -198,7 +198,7 @@ In completed current Core admission the three pre-query stops of §4 have stage 
 
 
 
-**S29 prepared-name staging.** `NotPrepared` applies when structural and name-formation refusal occurs before a prepared Gate evaluation is published. It must not collapse `PresentingAuthorityRefusal` or `ReceivingAuthorityRefusal` into structural refusal. A post-preparation, pre-issue stop remains `PreparedAndNotIssued` where that source-specific case actually occurs.
+**Prepared-name staging.** `NotPrepared` applies when structural and name-formation refusal occurs before a prepared Gate evaluation is published. It must not collapse `PresentingAuthorityRefusal` or `ReceivingAuthorityRefusal` into structural refusal. A post-preparation, pre-issue stop remains `PreparedAndNotIssued` where that source-specific case actually occurs.
 ## 6. Probe outcome projection
 
 The **probe outcome projection** contains only constructor decisions that the
@@ -223,6 +223,8 @@ extension. Its semantic outcome may still matter to selection or query-emission
 frontiers; publication and semantic occurrence are not the same claim.
 
 ## 7. Residual interface projection
+
+Take this projection from the fixed derivation of §2. Uniqueness of the ordinary triple alone does not determine the stop classes recorded by that derivation.
 
 For substitution interface `chi = (I,rho_1,rho_2)`, define:
 

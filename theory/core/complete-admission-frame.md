@@ -33,7 +33,7 @@ The `VisibilityProfileBinding` coordinate of the complete admission frame is:
 VisibilityProfileBinding = (VProfileRef(P_K), VStatic(P_K,w_K))
 ```
 
-It is selected and statically validated **before** any Atom or Gate is admitted. `P_K` is an immutable complete profile instance in the finitary static class `FinStat` ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §3; owner choice OC-1), not a new Layer K runtime choice, a value reconstructed from `PolicySnapshot`, or a visibility snapshot. Under this exact instance the canonical fold applies the static realizability typing `RTypeOK` of [Canonical Lifting Fold](canonical-lifting-fold.md) §3.1: the ActionSpec checks of ActionSpec Semantic Contract §13 at every Atom and Gate item check G1 plus delivery/record check G2 in Canonical Lifting Fold §§7.5–7.5.1 at every retained Gate. The source-owned Gate Deliver ViewSpec is fixed statically by Boundary Transfer Contract §3.1 and resolved from exact source contracts; its source rule was ratified with the C22 P1 Boundary Transfer Contract; concrete formation and admission-typing checks remain separate obligations. A different selected profile constitutes a different admission frame, even if the same structural Pattern and resulting graph happen to be representable under both. `PolicySnapshot` still owns authority comparison policy, not this selected visibility-profile binding.
+It is selected and statically validated **before** any Atom or Gate is admitted. `P_K` is an immutable complete profile instance in the finitary static class `FinStat` ([Visibility Profile Selection Contract](visibility-profile-selection-contract.md) §3), not a new Layer K runtime choice, a value reconstructed from `PolicySnapshot`, or a visibility snapshot. Under this exact instance the canonical fold applies the static realizability typing `RTypeOK` of [Canonical Lifting Fold](canonical-lifting-fold.md) §3.1: the ActionSpec checks of ActionSpec Semantic Contract §13 at every Atom and Gate item check G1 plus delivery/record check G2 in Canonical Lifting Fold §§7.5–7.5.1 at every retained Gate. The source-owned Gate Deliver ViewSpec is fixed statically by Boundary Transfer Contract §3.1 and resolved from exact source contracts; concrete formation and admission-typing checks remain separate obligations. A different selected profile constitutes a different admission frame, even if the same structural Pattern and resulting graph happen to be representable under both. `PolicySnapshot` still owns authority comparison policy, not this selected visibility-profile binding.
 
 The binding is a coordinate of the frame, not a component of the admitted result `(K,KLedger)`. The association of an admitted result with its profile is carried by the exact frame reference that the Layer R realization frame and the realization-typing certificate retain, and it is validated by re-admission (Realized Execution Problem §2.0.1). The two-locus Gate transaction frame of §10 forwards this binding unchanged. Every episode frame of one residual-staging or frozen-episode protocol carries the same binding (Frozen Episode Protocol §2).
 
@@ -127,7 +127,7 @@ Where the selected source's finite typed projection or verified provenance
 readout is undefined, inaccessible, or inconsistent, the record is not
 admission-visible in this class.
 
-### 2.1a Protocol-neutral historical structural-record import interface (E2)
+### 2.1a Protocol-neutral historical structural-record import interface
 
 Within the **existing** `Σ_committed` admission-visible structural-record
 component, a frame constructor may declare a finite optional imported
@@ -485,7 +485,7 @@ Layer K may not inspect later realization, execution, or visibility state.
 
 
 
-**S29 fold-consumer coordinate.** The complete `FrameIn` interface also forwards `EpisodeId_F`, the episode identity needed by evaluation naming. This does not enlarge local candidate predicates: `CommittedOutputIndex` remains resolver-only and `VerdictInterfaceSnapshot` query-only.
+**Fold-consumer coordinate.** The complete `FrameIn` interface also forwards `EpisodeId_F`, the episode identity needed by evaluation naming. This does not enlarge local candidate predicates: `CommittedOutputIndex` remains resolver-only and `VerdictInterfaceSnapshot` query-only.
 ## 10. Exact Gate transaction frame and typed fold interface
 
 ### 10.1 Typed admission-frame interface and exact Gate transaction frame
@@ -577,12 +577,12 @@ EpisodeId_F : EpisodeId.
 
 Every Gate Evaluation Occurrence prepared by this lifting episode receives that same supplied scope. `EpisodeId_F` is a complete-input coordinate only for persistent dynamic-name designation; it does not enter local admission truth, authority comparison, evidence support, policy interpretation, or verdict input merely by existing.
 
-**Episode-scope non-interference.** Holding every pre-RCA5 semantic input fixed, changing only the representation spelling of `EpisodeId_F` under a lawful typed episode renaming cannot change admission success, selected capabilities, residual, structural Pattern result, or semantic effects. The renamed result differs only in the corresponding scoped dynamic references.
+**Episode-scope non-interference.** Under a lawful typed episode renaming, hold all semantic inputs fixed up to the induced renaming of scoped references. Changing the representation spelling of `EpisodeId_F` in this way cannot change admission success, selected capabilities, residual, structural Pattern result, or semantic effects. The renamed result differs only in the corresponding scoped dynamic references.
 
 `FreshNameState` allocates local names inside this fixed scope; it does not choose a second episode identity.
 
 
-**S29 episode ENTRY and root provenance.** At formation of a root episode frame, `FreshNameState(F)` excludes every `GateEvaluationId[η]` actually issued in an earlier call of the same episode, including discarded issues. This is a frame-formation requirement, not a mechanism by which the ordinary retained ledger reconstructs issued history.
+**Episode ENTRY and root provenance.** At formation of a root episode frame, `FreshNameState(F)` excludes every `GateEvaluationId[η]` actually issued in an earlier call of the same episode, including discarded issues. This is a frame-formation requirement, not a mechanism by which the ordinary retained ledger reconstructs issued history.
 
 Separately, a lawful root input pair `OrdIn(F,K₀)` satisfies **ENTRY-PROV**: every retained `GateEvalContract` entering in `K₀` originated in a query actually issued by an earlier call of the same episode. The episode caller owes evidence for this formation condition; `LedgerCoherent_F(K₀)` alone is insufficient. No import of Staged Admission Ledger into this frame definition is implied. The episode-history producer and cross-call persistence remain explicit open obligations.
 

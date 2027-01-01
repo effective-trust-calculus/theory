@@ -7,7 +7,7 @@
 Let `L` be any [ETC-Valid Admission Procedure](etc-valid-admission-procedure.md). For every finite Gate-free
 surface Pattern `P`, which may contain `FutureOutputRef`, every complete
 admission frame `F` and every coherent incoming ledger `K₀`, with root baseline
-`B := K₀`, under the applicable reached-input and complete-family comparison premises of [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md), Sequential Prefix Determinacy and Parallel Bundle Determinacy:
+`B := K₀`, under the applicable reached-input and complete-family comparison premises of [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md), Sequential Prefix Determinacy, Ordered Choice Determinacy and Parallel Bundle Determinacy:
 
 ```text
 L(Desugar(P); F, K₀)
@@ -126,7 +126,7 @@ changing authority, evidence, policy, or admission frames.
 
 ## 5. Scope and non-claims
 
-This theorem covers Gate-free Patterns. Patterns without `FutureOutputRef`, including Gate-bearing ones, are covered by [Fold Canonicity](fold-canonicity.md) **only on the explicitly certified fold tier and its lawful root/issuer premises**; their absence of prospective references is not sufficient by itself.
+This theorem covers Gate-free Patterns. Patterns without `FutureOutputRef`, including Gate-bearing ones, are covered by [Fold Canonicity](fold-canonicity.md) **only on the explicitly certified tier and its lawful root/issuer premises**; their absence of prospective references is not sufficient by itself.
 
 Not covered:
 
@@ -141,10 +141,7 @@ Gate-enclosed producers or consumers.
 
 
 
-**Fold Canonicity boundary.** The absence of `FutureOutputRef` alone no longer places every Gate-bearing Pattern inside an unconditional Fold Canonicity theorem. A Gate-bearing, nonprospective Pattern obtains the Fold Canonicity conclusion only if its current fold tier premises are met. The original Gate-free prospective theorem is otherwise unchanged; this note does not promote held Gate-bearing Parallel results.
-## Research provenance (non-normative)
-
-
+**Inherited Fold Canonicity boundary.** The absence of `FutureOutputRef` alone does not place a Gate-bearing Pattern inside an unconditional Fold Canonicity theorem. A Gate-bearing, nonprospective Pattern obtains the Fold Canonicity conclusion only if the premises of its tier are met. This note does not promote held Gate-bearing Parallel results.
 
 ---
 

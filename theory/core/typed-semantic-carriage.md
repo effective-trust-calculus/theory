@@ -50,7 +50,7 @@ This rule makes no new commitment, availability or cross-profile theorem.
 
 The finite source-owned license matrix and the mandatory-versus-empty-permitted distinction are in [FlowGraph Edge Semantics](flowgraph-edge-semantics.md) §3.5. For empty carriage, the universal check is vacuous **but the profile identity and `RTypingCert` remain mandatory** for pipeline-derived execution. No generic `DeclLicense` predicate may replace the heterogeneous source contracts by an unverified Boolean.
 
-**O3-A Gate field fidelity.** The `CarriageChecked` output check compares every Gate support item's transaction, evaluation, declaration, slot, exact closed source, ordered loci, support role, and four typing fields with the retained admitted Gate delivery plan under BTR §7.1. Its single support role and factor edge carry that exact item. A correct slot with a corrupted view or step value is rejected. The checker may read the source plan; the eventual `CarrySuppCore` readout may read only the `F`-resident fields.
+**Gate field fidelity.** The `CarriageChecked` output check compares every Gate support item's transaction, evaluation, declaration, slot, exact closed source, ordered loci, support role, and four typing fields with the retained admitted Gate delivery plan under Boundary Transaction Realization §7.1. Its single support role and factor edge carry that exact item. A correct slot with a corrupted view or step value is rejected. The checker may read the source plan; the eventual `CarrySuppCore` readout may read only the `F`-resident fields.
 
 ### 1.3 Ingress of mandatory item views
 
@@ -71,7 +71,7 @@ destination schema of a local delivery, are its reference fields under §1, not
 its view. Admission checks that each such view is defined (`RTypeOK`, Canonical Lifting
 Fold §3.1). The empty-permitted kinds carry no item in current Core.
 
-**O3-A ingress clarification.** A Gate support item's source typing identity, source and receiving view values, and declared steps are reference fields, not its `ItemView` descriptor and not new presentation or carriage permissions.
+**Ingress of reference fields.** A Gate support item's source typing identity, source and receiving view values, and declared steps are reference fields, not its `ItemView` descriptor and not new presentation or carriage permissions.
 
 ## 2. Profile-relative carriage vocabulary
 

@@ -4,15 +4,15 @@
 
 ## 1. Statement — bounded conformance and held extensions
 
-**CFC-R (lawful retained conformance, Tier 0a).** Let `P` be a finite desugared, well-formed **Parallel-free** current-Core Pattern with **at most one static Gate position**. `GP(P)` denotes the number of Gate positions in that desugared syntax, counting distinct Repeat copies. Fix a lawful root `OrdIn(F,K₀)` satisfying the episode-entry `FreshNameState` exclusion and the separately owed root-ledger ENTRY-PROV condition. Assume the installed S29 source successors for the directed Gate schema, exact two-locus `BuildTxnFrame`, one prepared `(e,b)` before query, staged Source/Claim/Authority checks and retained-Gate closure; the [ETC-Valid Admission Procedure](etc-valid-admission-procedure.md) §9 visitation/issued-name requirements; and the terminating-frame and local result conditions of [Lifting Termination and Decidability](lifting-termination-and-decidability.md) §§1–2, including effective complete formation and finite bounded resolution. Assume the applicable §2 transport and Admission Determinism hypotheses for uniqueness.
+**CFC-R (lawful retained conformance, Tier 0a).** Let `P` be a finite desugared, well-formed **Parallel-free** current-Core Pattern with **at most one static Gate position**. `GP(P)` denotes the number of Gate positions in that desugared syntax, counting distinct Repeat copies. Fix a lawful root `OrdIn(F,K₀)` satisfying the episode-entry `FreshNameState` exclusion and the separately owed root-ledger ENTRY-PROV condition. Assume the directed Gate schema of Gate Schema §5 and Boundary Transfer Contract §2, exact two-locus `BuildTxnFrame`, one prepared `(e,b)` before query, staged Source/Claim/Authority checks and retained-Gate closure; the [ETC-Valid Admission Procedure](etc-valid-admission-procedure.md) §9 visitation/issued-name requirements; and the terminating-frame and local result conditions of [Lifting Termination and Decidability](lifting-termination-and-decidability.md) §§1–2, including effective complete formation and finite bounded resolution. Assume the applicable §2 transport and Admission Determinism hypotheses for uniqueness.
 
 Under these exact hypotheses the canonical `fold_lift(P;F,K₀)` exists, is unique up to typed admission equivalence, and conforms to the applicable ETC-valid admission clauses for this **Tier 0a domain**, with a Gate-flat guarded body evaluated at `TxnIn_g`, without claiming a new committed crossing at Layer K. The one Gate-position bound makes issue non-reuse within the root call immediate; episode entry excludes earlier-call names. This is a source-relative construction, not an unrestricted current-Core theorem.
 
-**Independent proof sketch (not derived from Fold Canonicity).** Termination is inherited from strict structural descent and all §1 local termination premises of Lifting Termination and Decidability. Empty, Atom, Sequence and Ordered Choice satisfy their source-owned validity clauses by structural induction. There is no Parallel constructor. At the only possible Gate position, pre-query validation includes both `e` and the exact `b`; the accepted body receives its own full two-locus transaction frame, while post-YES source closure, G1/G2 and envelope checks determine retained status. An unsuccessful probe discards its ledger but leaves an actual issued query in the proof-indexed query history. Retained fresh `b` and evaluation claims are stage-valid under [Staged Admission Ledger](staged-admission-ledger.md). Thus all admitted result components and the exact residual satisfy the declared Tier 0a clauses. □
+**Independent proof sketch (not derived from Fold Canonicity).** Termination is inherited from strict structural descent and all §1 local termination premises of Lifting Termination and Decidability. Empty, Atom, Sequence and Ordered Choice satisfy their source-owned validity clauses by structural induction. There is no Parallel constructor. At the only possible Gate position, pre-query validation includes both `e` and the exact `b`; the accepted body receives its own full two-locus transaction frame, while post-YES source closure, G1/G2 and envelope checks determine retained status. An unsuccessful Gate probe discards its tentative ledger changes and preserves in the proof-indexed query history any query it actually issued. Retained fresh `b` and evaluation claims are stage-valid under [Staged Admission Ledger](staged-admission-ledger.md). Thus all admitted result components and the exact residual satisfy the declared Tier 0a clauses. □
 
-**Higher-tier obligations, not additional proved CFC-R statements.** When more than one Gate position is reachable, the native fold's lawful issuance of all `e` names (including discarded probes) requires a separately established multi-position designation and its caller/episode producer. For Gate-free Parallel, construction of one lawful fold requires the effective one-sided complete-family feasibility and selection contract (including a lawful realization of the selected family) of Canonical Lifting Fold (CLF) §5. The two-sided `XCOMP_GF^corr` witness from Parallel Bundle Determinacy belongs to the additional cross-procedure comparison. Neither a general higher-tier construction nor that comparison is proved here. With Gate-bearing Parallel, the joint `XCOMP_G` construction, valid issue scheduling, complete `Feas(P)`/least-family semantics, PLAN-SET and effective solver adequacy remain open under S29. The syntactic upper bound `RG(P)` on simultaneously retained Gate contracts is **not** a feasibility guarantee. Staged retained-`e` claims (RED-Seq) do not themselves make discarded issues reusable or prove a general fold algorithm. These are held premises, not established extensions of the Tier 0a theorem.
+**Higher-tier obligations, not additional proved CFC-R statements.** When more than one Gate position is reachable, the native fold's lawful issuance of all `e` names (including discarded probes) requires a separately established multi-position designation and its caller/episode producer. For Gate-free Parallel, construction of one lawful fold requires the effective one-sided complete-family feasibility and selection contract (including a lawful realization of the selected family) of [Canonical Lifting Fold](canonical-lifting-fold.md) §5. The two-sided `XCOMP_GF^corr` witness from Parallel Bundle Determinacy belongs to the additional cross-procedure comparison. Neither a general higher-tier construction nor that comparison is proved here. With Gate-bearing Parallel, the joint `XCOMP_G` construction, valid issue scheduling, complete `Feas(P)`/least-family semantics, PLAN-SET and effective solver adequacy remain open. The syntactic upper bound `RG(P)` on simultaneously retained Gate contracts is **not** a feasibility guarantee. Staged retained-`e` claims (RED-Seq) do not themselves make discarded issues reusable or prove a general fold algorithm. These are held premises, not established extensions of the Tier 0a theorem.
 
-## 2. Why this is the repaired soundness theorem
+## 2. What the theorem establishes
 
 The theorem concerns admission, not execution or realization.
 
@@ -50,8 +50,8 @@ effect has committed.
 > admission, staged linearity, determinism, residual exactness, and layer
 > discipline hold.
 >
-> **Sequence.** The fold visits children left-to-right and threads only the
-> staged ledger. At the first nonempty residual it stops and retains the exact
+> **Sequence.** The fold visits children left-to-right and threads the staged ledger.
+> Earlier issues remain subject to episode-wide exclusion, even after discard. At the first nonempty residual it stops and retains the exact
 > residual child followed by the unvisited suffix. No later child is inspected.
 > Thus Sequence discipline, aggregate linearity, and exact residual semantics
 > hold.
@@ -137,31 +137,31 @@ Read as the canonical fold's query interaction, this meets the QIK §10 conforma
 - each event corresponds to one logical consultation;
 - no extra logical consultation occurs.
 
-**Scope.** This is **semantic** query-interaction conformance only. Host dispatch, receipt, transport retries, logging and policy-observation facts are not certified. QIK §10 itself treats transport retries as realization events and captured records as diagnostics. Q0 also does **not** claim that `QK` can be reconstructed from `(K,R,K₁)` (fixture Q0-e).
+**Scope.** This is **semantic** query-interaction conformance only. Host dispatch, receipt, transport retries, logging and policy-observation facts are not certified. QIK §10 itself treats transport retries as realization events and captured records as diagnostics. Q0 also does **not** claim that `QK` can be reconstructed from `(K,R,K₁)`.
 
 *Proof.* If `GP(P) = 0`, then `QK = 0_Q`. That follows from QIK §3 for Empty and Atom, and from §§4–5, since ordered sums and Choice-discards of empty families are empty. Otherwise let `g` be the unique Gate position.
 
-**Reachability.** By VIS (QIK §§4–5), `g` is visited at most once:
+**Reachability.** By the visitation discipline of [ETC-Valid Admission Procedure](etc-valid-admission-procedure.md) §9 and QIK §§4–5, `g` is visited at most once:
 - Sequence leaves later children unvisited after the first residual;
 - Choice leaves later branches unvisited after the least fully admitting branch;
 - Repeat is a desugared Sequence (QIK §8);
 - the Gate-flat body contains no Gate.
 
-If `g` is unvisited, `QK = 0_Q`. Otherwise exactly one probe of `g` occurs, and exactly one of the following cases applies.
+If `g` is unvisited, `QK = 0_Q`. Otherwise exactly one probe of `g` occurs, and exactly one of (a)–(c) applies locally. For an occurrence issued in (b) or (c), apply (d) to determine its final disposition through the enclosing constructors.
 
-**(a) Pre-query refusal.** Presenting or receiving authority comparison, `Cond(g)`, a transfer-source/source-locality check, or preparation of `e` or `b` fails. This includes the case where no unissued `e` exists (EXCL) or no `b` is feasible against this Gate's own incoming ledger ([Complete Admission Frame](complete-admission-frame.md) §10).
+**(a) Pre-query refusal.** A required pre-query check of [Canonical Lifting Fold](canonical-lifting-fold.md) §7.1 fails. These checks cover presenting and receiving authority, `Cond(g)`, transfer sources and locality, ownable capability transfer claims, capability output-entry formation and preparation of `e` and `b`. This includes the case where no eligible `e` remains under the issued-name exclusion of [ETC-Valid Admission Procedure](etc-valid-admission-procedure.md) §9 or no `b` is feasible against this Gate's own incoming ledger ([Complete Admission Frame](complete-admission-frame.md) §10).
 - By QIK §6, any authority or other pre-query refusal contributes **zero** logical query occurrences, and the ordinary result is the unchanged whole Gate residual.
-- **Preserve the source-specific stop class.** The two authority comparisons use `PresentingAuthorityRefusal` or `ReceivingAuthorityRefusal`, respectively. `Cond(g)`, exact-source and name-preparation failures are `PreQueryStructuralRefusal` under [Layer K Failure and Residual Projection](layer-k-failure-and-residual-projection.md) (LKFRP) §§4–5; no refusal is relabeled merely because it issues no query. The stage is `NotPrepared` when preparation has not completed. If a future source defines an actual post-preparation/pre-issue refusal, retain LKFRP §5's `PreparedAndNotIssued` rule instead.
+- **Preserve the source-specific stop class.** The two authority comparisons use `PresentingAuthorityRefusal` or `ReceivingAuthorityRefusal`, respectively. `Cond(g)`, exact-source and name-preparation failures are `PreQueryStructuralRefusal` under [Layer K Failure and Residual Projection](layer-k-failure-and-residual-projection.md) (LKFRP) §§4–5; no refusal is relabeled merely because it issues no query. The stage is `NotPrepared` when preparation has not completed. If a future source defines an actual post-preparation/pre-issue refusal, retain Layer K Failure and Residual Projection §5's `PreparedAndNotIssued` rule instead.
 - This classification distinction is independent of the Q0 zero-event theorem and preserves all protected refusal distinctions.
 
 **(b) Issued; non-success or post-YES failure.** Preparation succeeds, so by QIK §6 the Gate contributes exactly one logical occurrence, anchored at `ε̂=(η,e)`. Its final state, outcome role and Gate-local disposition are given by QIK §6's table:
 - `Resolved(NO)`: `VerdictNO`, `Discarded([])`
 - `Resolved(UNKNOWN)`: `VerdictUNKNOWN`, `Discarded([])`
 - YES with body residual: `GuardedBodyResidual`
-- The general reservation-invalidation row has no canonical instance by CLF §7.2 and Gate Evaluation Occurrence §12.
+- The general reservation-invalidation row has no canonical instance by Canonical Lifting Fold §7.2 and Gate Evaluation Occurrence §12.
 - YES with envelope failure: `BoundaryEnvelopeValidationFailure`
 
-S28 post-YES `Deliver`, G1, G2 and envelope failures route by QIK §6.1. Both reachable YES failure roles also have local disposition `Discarded([])`. Finite resolution and the canonical order of checks exhaust the cases. In every row of (b) the ordinary Gate result is the unchanged Gate residual with no retained Gate state (CLF §§7.2–7.5). The body contributes no event, because "The current Gate-flat body contributes no nested Gate query family."
+Post-YES `Deliver`, G1, G2 and envelope failures route by QIK §6.1. Both reachable YES failure roles also have local disposition `Discarded([])`. Finite resolution and the canonical order of checks exhaust the cases. In every row of (b) the ordinary Gate result is the unchanged Gate residual with no retained Gate state (Canonical Lifting Fold §§7.2–7.5). The body contributes no event, because "The current Gate-flat body contributes no nested Gate query family."
 
 **(c) Issued and admitted.** `Resolved(YES)`, `GateAdmitted`, `Retained`. The ordinary Gate result retains the Gate contract and `BoundaryTxnPlan(b)`.
 
@@ -182,7 +182,7 @@ S28 post-YES `Deliver`, G1, G2 and envelope failures route by QIK §6.1. Both re
 
 □
 
-**Scope.** Q0 holds **relative to** ENTRY as a frame-formation hypothesis and to the S29 exact Gate-preparation and source-closure rules. It constructs no episode-history persistence. Keeping ENTRY true across root calls is the episode caller's obligation, and Q0 does not discharge it.
+**Scope.** Q0 holds **relative to** ENTRY as a frame-formation hypothesis and to the exact Gate-preparation and source-closure rules. It constructs no episode-history persistence. Keeping ENTRY true across root calls is the episode caller's obligation, and Q0 does not discharge it.
 
 ---
 

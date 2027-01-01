@@ -1,6 +1,6 @@
 # What belongs in this edition?
 
-**Core edition · 0.1.0** This edition contains 210 mathematical notes, including eight axioms. It offers mathematical arguments in prose. The demonstrations illustrate finite calculations. Lean proof coverage and conformance of a particular implementation are separate questions.
+**Core edition · 0.1.1** This edition contains 210 mathematical notes, including eight axioms. It offers mathematical arguments in prose. The demonstrations illustrate finite calculations. Lean proof coverage and conformance of a particular implementation are separate questions.
 
 **Review status.** Review to date has relied primarily on AI collaborators, with human direction and selection. We claim no external peer review or machine-checked proofs for this edition. Lean 4 formalization is planned. See [how the work was reviewed](DEVELOPMENT.md).
 

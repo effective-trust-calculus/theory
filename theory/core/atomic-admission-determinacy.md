@@ -15,7 +15,7 @@ fold_lift(Atom(c);F,K₀).
 
 
 
-For one fixed lawful `OrdIn` or `TxnIn_g` Atom input and two ETC-valid admission procedures satisfying the same source-owned step and binding requirements, the decision, literal residual, typed retained contract and claims agree up to the ordinary identical-input typed admission equivalence. Structural-origin pairing of genuinely new names and their corresponding remaining availability follow from TAE §4 and ACC. An isomorphism of different input frames is the separate FFNE domain, not an additional assumption of this theorem.
+For one fixed lawful `OrdIn` or `TxnIn_g` Atom input and two ETC-valid admission procedures satisfying the same source-owned step and binding requirements, the decision, literal residual, typed retained contract and claims agree up to the ordinary identical-input typed admission equivalence. Structural-origin pairing of genuinely new names and their corresponding remaining availability follow from Typed Admission Equivalence §4 and ACC. An isomorphism of different input frames is the separate Fold Fresh-Name Equivariance domain, not an additional assumption of this theorem.
 ## 2. Proof
 
 > **Proof**
@@ -38,7 +38,7 @@ For one fixed lawful `OrdIn` or `TxnIn_g` Atom input and two ETC-valid admission
 >
 > Therefore the results are typed admission equivalent. □
 
-**Identical-input allocation scope.** The fixed input includes all applicable allocation rules and the source-legal complete assignment problem, not merely the aggregate capability match. Both lawful procedures must obey the same source feasibility and local semantic selection contract; successful publication uses actual legal assignments, with the distinct newly retained identities paired by origin. This establishes immediate typed result agreement only. It does not show that independently permitted assignments remain interchangeable in a later continuation, nor require the heterogeneous CLF §3 comparison theorem for this fixed input.
+**Identical-input allocation scope.** The fixed input includes all applicable allocation rules and the source-legal complete assignment problem, not merely the aggregate capability match. Both lawful procedures must obey the same source feasibility and local semantic selection contract; successful publication uses actual legal assignments, with the distinct newly retained identities paired by origin. This establishes immediate typed result agreement only. It does not show that independently permitted assignments remain interchangeable in a later continuation, nor require the heterogeneous [Canonical Lifting Fold](canonical-lifting-fold.md) §3 comparison theorem for this fixed input.
 
 ## 3. Important strengthening
 

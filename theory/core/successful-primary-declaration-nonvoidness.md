@@ -55,7 +55,7 @@ primary completion.
 
 ## 5. Boolean generator-support shadow
 
-The theorem strengthens but does not alter the ratified Boolean support facts:
+The theorem strengthens but does not alter the Boolean support facts:
 
 ```text
 AuthMut_a != empty  iff  DA_tau != empty on Success;

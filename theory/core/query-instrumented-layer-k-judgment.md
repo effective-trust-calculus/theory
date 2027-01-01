@@ -111,11 +111,8 @@ This preserves the existing order: a failing Gate may cause Ordered Choice to
 inspect further branches, so full old/new query-history equality is claimed
 only where every reached added check passes.
 
-**O2-PQ-NA (pre-query nonanticipation; proof target, not a proved theorem).** For a Gate probe `x`, define `PreGate(x)` as the exact **decision read set** of the pre-query judgments of [Canonical Lifting Fold](canonical-lifting-fold.md) §7.1: local admission comparisons and matched results, author-declared `Cond(g)` inputs and results, allowed transfer-binding inputs, ownable transfer/provenance claims, and `QuerySpec`-declared `QueryInput_ε` and snapshot preparation. Carrying fields in the prepared Gate contract without reading them is not decision access. If `PreGate(x)=PreGate(x')`, then both issue or do not issue this Gate's logical query, and if issued their `QueryInput_ε`, `SnapshotId_ε` and query trace **restricted to this Gate occurrence** agree. This is not an equality of surrounding Ordered Choice query histories: a post-YES failure at g may allow a subsequent h query. No general confidentiality or no-signalling theorem follows. Proof is still required from the complete fold/judgment rules.
+**Pre-query nonanticipation (proof target, not a proved theorem).** For a Gate probe `x`, define `PreGate(x)` as the exact **decision read set** of the pre-query judgments of [Canonical Lifting Fold](canonical-lifting-fold.md) §7.1: local presenting- and receiving-side authority comparisons and their selected matches; declared `Cond(g)` inputs/results; exact transfer-binding and provenance decisions; for current live-resource Relocate slots, committed presenting-side `ResourceLocal` and absence of the exact source from incoming `ResourceClaims(K_g)`; ownable capability transfer claims; capability output-entry formation decisions, including the declared kinds and positions, the limit of one output-producing specification per Derive slot, and source containment against the bound carrier under [Boundary Transfer Contract](boundary-transfer-contract.md) §§3 and 11; feasibility/collision-freedom of the Gate's prepared typed evaluation and planned names, including evaluation-name exclusions from earlier issues in the episode; and the declared `QuerySpec` inputs needed to form `QueryInput_ε` and its snapshot. Carrying fields in the prepared Gate contract without reading them is not decision access. If `PreGate(x)=PreGate(x')`, then both issue or do not issue this Gate's logical query, and if issued their `QueryInput_ε`, `SnapshotId_ε` and query trace **restricted to this Gate occurrence** agree. This is not an equality of surrounding Ordered Choice query histories: a post-YES failure at g may allow a subsequent h query. No general confidentiality or no-signalling theorem follows. Proof is still required from the complete fold/judgment rules.
 
-
-
-local presenting- and receiving-side authority comparisons and their selected matches; declared `Cond(g)` inputs/results; exact transfer-binding and provenance decisions; for current live-resource Relocate slots, committed presenting-side `ResourceLocal` and absence of the exact source from incoming `ResourceClaims(K_g)`; ownable capability transfer claims; feasibility/collision-freedom of the Gate's prepared typed evaluation and planned names; and the declared `QuerySpec` inputs needed to form `QueryInput_ε` and its snapshot.
 ## 7. Parallel
 
 Parallel uses the declared valid `SQ`.
@@ -134,16 +131,9 @@ instrumentation of that desugared Sequence.
 
 ## 9. Definitional erasure
 
-Erasing `QK` from any valid instrumented derivation yields the ordinary
-canonical fold judgment:
+For each valid instrumented derivation, erasing `QK` gives the ordinary fold derivation with exactly its retained triple `(K,R,K1)`. The underlying derivation is the actual traversal with its reached probes and eligibility constraints. Erasure does not rerun admission. The semantic failure and residual projection of a fixed result need not record that traversal.
 
-```text
-erase_Q(
-  F,K0;SQ ⊢ P ⇓K (K,R,K1) ▹ QK
-)
-=
-fold_lift(P;F,K0) = (K,R,K1).
-```
+On a domain where the ordinary fold result is established as unique up to typed admission equivalence, this triple represents that value of `fold_lift(P;F,K0)`. Comparing results across schedules requires the applicable independent uniqueness or comparison premises. Erasure alone proves no such agreement.
 
 Query instrumentation does not allocate retained names, reserve authority,
 change branch selection, alter residual syntax, or provide input to Layer R.

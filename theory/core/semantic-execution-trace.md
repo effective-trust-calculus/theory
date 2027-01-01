@@ -64,7 +64,7 @@ it, and a crossing event publishes both `Crossing(χ)` and `Disc(χ)`. Publicati
 from `E_Theta` is read from its `Out(e)` only
 ([Commit Contract Event Schema](commit-contract-event-schema.md) §2.3, PUB-REL). A positive `E_block` event
 already *is* the exact BlockRecord keyed by its two source indices; it has no
-second CCES publisher and no independent publication output. Every projection,
+second Commit Contract Event Schema publisher and no independent publication output. Every projection,
 equivalence or history that keeps an event must preserve its source event class
 and the associated output family (empty for `E_block`).
 

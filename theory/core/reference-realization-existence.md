@@ -7,7 +7,7 @@
 
 Fix a well-formed admission frame `AFrame[P_K]` with one selected, statically
 validated visibility profile `P_K`. Let `(K,KLedger)` be **any** successfully
-admitted retained result returned by the installed [Canonical Lifting Fold](canonical-lifting-fold.md)
+admitted retained result returned by [Canonical Lifting Fold](canonical-lifting-fold.md)
 in the *current finite Gate-flat Core* of [Pattern Grammar](pattern-grammar.md). The result may
 contain arbitrary finite admitted combinations of Empty, ordinary Atoms,
 Sequence, Parallel, selected Ordered Choice, and Gate with its Gate-flat body.
@@ -19,7 +19,7 @@ Choose `RFrame_ref[P_K]` of [Layer R Realization Contract](layer-r-realization-c
 same selected profile and its validated static witness, discrete required-role
 hosting, direct keyed edges and the canonical typed fresh-name supply.
 
-**RS-(E)-REF.** The canonical realizer returns
+**Reference realization.** The canonical realizer returns
 
 ```text
 realize_R(K,KLedger; RFrame_ref[P_K])
@@ -29,7 +29,7 @@ realize_R(K,KLedger; RFrame_ref[P_K])
 where `F` satisfies **F-WF1 through F-WF22**, including the lettered
 F-WF8a–f and F-WF11a–b clauses, and
 `CarriageChecked(F,P_K)` holds. No additional graph-construction premise is
-placed on `(K,KLedger)` beyond successful admission under the installed fold.
+placed on `(K,KLedger)` beyond successful admission under that fold.
 
 This is an **existence result for the selected reference realization frame**,
 not an assertion that all other lawful realization frames can construct a
@@ -46,7 +46,7 @@ Atoms, discarded Gate probes and unselected Choice candidates do not become
 sources. [Canonical Lifting Fold](canonical-lifting-fold.md) §§3–7.5, [Staged Admission Ledger](staged-admission-ledger.md)
 §§1.1, 3, 10–11.
 
-By the installed lemma **ADM-RTYPE** ([Canonical Lifting Fold](canonical-lifting-fold.md) §3.1),
+By Lemma **ADM-RTYPE** ([Canonical Lifting Fold](canonical-lifting-fold.md) §3.1),
 `RTypeOK(K,KLedger,P_K)` holds. In particular, `VDeclOK = V1∧V2∧V3` holds
 for each retained Action, including every contained Action, and `G1` holds
 for every retained Gate's closed transfer, record and delivery plans. The
@@ -64,13 +64,13 @@ a sole authorized receiving-side Relocate consumer retains an ordinary
 Parallel and Choice feasibility excludes duplicate or independently routed
 claims before the Gate closes, and its plan/Action projections identify one
 semantic claim at merge. A Relocate slot cannot authorize Retire of that
-carrier. These are installed admission rules, not assumed witness properties
+carrier. These are admission rules, not assumed witness properties
 ([Staged Admission Ledger](staged-admission-ledger.md) §§3,10–11; [Canonical Lifting Fold](canonical-lifting-fold.md) §§3,5–7.5;
 [Boundary Transfer Contract](boundary-transfer-contract.md) §3).
 
 ## 3. Finite direct reference construction
 
-**O3-A source fidelity.** The canonical constructor copies the four Gate support typing fields from the already admitted `GateDeliveryPlan_b(s)` to the realized `F` item (not only `RF`), preserving every comparison required by `CarriageChecked`. No independent `Den` evaluation is performed at R. The values are available after full G2 admission, so no new existence hypothesis is introduced.
+**Source-typing fidelity.** The canonical constructor copies the four Gate support typing fields from the already admitted `GateDeliveryPlan_b(s)` to the realized `F` item (not only `RF`), preserving every comparison required by `CarriageChecked`. No independent `Den` evaluation is performed at R. The values are available after full G2 admission, so no new existence hypothesis is introduced.
 
 ### 3.1 Units, roles and hosts
 
@@ -123,34 +123,33 @@ is generated ([FlowGraph Edge Semantics](flowgraph-edge-semantics.md) §2.1).
 
 | Emitted kind | Declaration key and mandatory orientation | Source |
 |---|---|---|
-| `ResourceAvailability` | each `(τ,x)`: `in(τ,x)→act(τ)` | AOR §3 |
-| `PlannedResourceOutput` | each `(τ,y)`: `act(τ)→out(τ,y)`; **one** direct edge here, satisfying generic “at least one” | AOR §5 |
-| `ResourceVersionPlan` | each admitted same-identity Advance `(τ,x,y)`: `in→out` | AOR §6 |
-| `ResourceDerivationPlan` | each `(i,τ,o)∈D^plan_τ`: `in(i)→out(o)` | AOR §6 |
-| `CapabilityAvailability` | each Action `q∈Req_a`: `cap(q)→act`; each selected Gate-side assignment: `gcap^σ→eval^σ` | AOR §4; BTR §2.1 |
-| `AuthorityUse` | each Action `v∈Use_a`: `cap(q(v))→UseDest(v)`; each selected Gate-side use: `gcap^σ→eval^σ` | AOR §4; BTR §2.1 |
-| `EvidenceAvailability` | each `(τ,u)`: `ev(u)→act` | AOR §4a |
-| `FailureSupportPlan` | each `(τ,c)`: `act→fail(c)`, even for an empty failure-authority map | AOR §4 |
-| `AuxiliaryPlan` | each `(τ,z)`: `act→aux(z)` | AOR §7 |
-| `CapabilityMutationPlan` | each `(τ,m)`: `act→mut(m)` | AOR §7 |
-| `CapabilityProvenancePlan` | each `(τ,m,j,q)` for `(j,q)∈Prov_m`: `cap(q)→mut(m)` | AOR §7 |
-| `ProjectionSourcePlan` | each `(τ,π)`: `in(x_π)` **or** `srcproj(π)` → `proj(π)` | AOR §7 |
-| `LocalDeliverySupportPlan` | each `(τ,π,δ)`: `proj(π)→lds(π,δ)` | AOR §7 |
-| `PlannedResourceSupply` | each retained prospective consumer input `(τ_c,x)`: producer's exact `out(τ_p,y)→in(τ_c,x)` | CR §9.1 |
-| `ControlDependency` | each `(Sequence position,u,v)` for every complete-bipartite pair of adjacent nonempty child exit/entry frontiers | CR §4 |
-| `BoundaryInput` | each Gate-side `eval^σ→bnd` (noncarrying), plus each preparation-bound `pres(b,s)→bnd` | BTR §§2.1,3 |
-| `BoundaryOutput` | each ordinary receive key `bnd→recv(b,s)` and each sole authorized Relocate resource `(b,s,τ,x)` entry key `bnd→in(τ,x)` | BTR §§4–5 |
-| `AttestationDependency` | each retained `(b,j)`: `bnd→rec(b,j)` | BTR §7.3 |
-| `GateDeliveryFactorPlan` | each closed `(b,d)`: `bnd→sup(b,d)` | BTR §7 |
+| `ResourceAvailability` | each `(τ,x)`: `in(τ,x)→act(τ)` | Action Occurrence Realization §3 |
+| `PlannedResourceOutput` | each `(τ,y)`: `act(τ)→out(τ,y)`; **one** direct edge here, satisfying generic “at least one” | Action Occurrence Realization §5 |
+| `ResourceVersionPlan` | each admitted same-identity Advance `(τ,x,y)`: `in→out` | Action Occurrence Realization §6 |
+| `ResourceDerivationPlan` | each `(i,τ,o)∈D^plan_τ`: `in(i)→out(o)` | Action Occurrence Realization §6 |
+| `CapabilityAvailability` | each Action `q∈Req_a`: `cap(q)→act`; each selected Gate-side assignment: `gcap^σ→eval^σ` | Action Occurrence Realization §4; Boundary Transaction Realization §2.1 |
+| `AuthorityUse` | each Action `v∈Use_a`: `cap(q(v))→UseDest(v)`; each selected Gate-side use: `gcap^σ→eval^σ` | Action Occurrence Realization §4; Boundary Transaction Realization §2.1 |
+| `EvidenceAvailability` | each `(τ,u)`: `ev(u)→act` | Action Occurrence Realization §4a |
+| `FailureSupportPlan` | each `(τ,c)`: `act→fail(c)`, even for an empty failure-authority map | Action Occurrence Realization §4 |
+| `AuxiliaryPlan` | each `(τ,z)`: `act→aux(z)` | Action Occurrence Realization §7 |
+| `CapabilityMutationPlan` | each `(τ,m)`: `act→mut(m)` | Action Occurrence Realization §7 |
+| `CapabilityProvenancePlan` | each `(τ,m,j,q)` for `(j,q)∈Prov_m`: `cap(q)→mut(m)` | Action Occurrence Realization §7 |
+| `ProjectionSourcePlan` | each `(τ,π)`: `in(x_π)` **or** `srcproj(π)` → `proj(π)` | Action Occurrence Realization §7 |
+| `LocalDeliverySupportPlan` | each `(τ,π,δ)`: `proj(π)→lds(π,δ)` | Action Occurrence Realization §7 |
+| `PlannedResourceSupply` | each retained prospective consumer input `(τ_c,x)`: producer's exact `out(τ_p,y)→in(τ_c,x)` | Canonical Realization §9.1 |
+| `ControlDependency` | each `(Sequence position,u,v)` for every complete-bipartite pair of adjacent nonempty child exit/entry frontiers | Canonical Realization §4 |
+| `BoundaryInput` | each Gate-side `eval^σ→bnd` (noncarrying), plus each preparation-bound `pres(b,s)→bnd` | Boundary Transaction Realization §§2.1,3 |
+| `BoundaryOutput` | each ordinary receive key `bnd→recv(b,s)` and each sole authorized Relocate resource `(b,s,τ,x)` entry key `bnd→in(τ,x)` | Boundary Transaction Realization §§4–5 |
+| `AttestationDependency` | each retained `(b,j)`: `bnd→rec(b,j)` | Boundary Transaction Realization §7.3 |
+| `GateDeliveryFactorPlan` | each closed `(b,d)`: `bnd→sup(b,d)` | Boundary Transaction Realization §7 |
 
-Here AOR abbreviates [Action Occurrence Realization](action-occurrence-realization.md), BTR
-[Boundary Transaction Realization](boundary-transaction-realization.md), and CR [Canonical Realization](canonical-realization.md). The
+The
 `BoundaryOutput(entry,b,s,τ,x)` key is a *second incidence of an existing
 kind*, not a twentieth edge kind or a second relocation effect. It comes
 from the retained Boundary Transaction, not the Action footprint, and the
 Gate's receiving role remains distinct from the Action's input. **Every**
 frame must represent this semantic prerequisite; `RFrame_ref` specializes
-it to one direct boundary-to-input edge. Under the installed
+it to one direct boundary-to-input edge. Under
 [Boundary Transaction Realization](boundary-transaction-realization.md) §5 and F-WF9, it exists iff the
 exact retained binding `TransactionInputRef(g,s)` is a permitted
 receiving-side Relocate input use; Derive, Deliver, capability, evidence and
@@ -256,13 +255,13 @@ Every cross-unit edge goes **forward in structural unit order**, for exactly
 three reasons:
 
 1. Sequence frontiers: the exit role of an earlier nonempty child belongs to
-   an earlier unit than every entry role of the next nonempty child (CR §4).
+   an earlier unit than every entry role of the next nonempty child (Canonical Realization §4).
 2. Prospective resource supply: the allowed producer lies in a **strictly
    earlier Sequence child** at the least common ancestor of the exact
    consumer/producer references, on the Gate-free reference domain
    ([Pattern Carrier Reference](pattern-carrier-reference.md) §6; [Ordinary Resource Locality](ordinary-resource-locality.md) §2.3).
 3. Gate body-entry: `bnd(b)` belongs to the Gate unit and the authorized
-   input belongs to a subsequent contained body Action unit (BTR §5).
+   input belongs to a subsequent contained body Action unit (Boundary Transaction Realization §5).
 
 No constructor emits a body-to-own-Gate dependency. In particular, source
 correspondence for contained-projection Gate delivery is *not* a graph edge.
@@ -307,12 +306,12 @@ verified all possible admissions.
 | **F-WF4** | `origin_N`, `origin_E` copy the exact admitted Action, Gate or constructor-position witness. Citations do not become hosted foreign origins. |
 | **F-WF5** | Exact `ν` structural positions are copied onto every allocated role and edge; Choice selection, Parallel correspondence and Empty-child positions with no host node are `RF` side-table entries (§3.4). Every Gate delivery support role carries its Gate's position. |
 | **F-WF6** | Action and Gate-side evaluation roles have source singleton loci; boundary, record and Gate delivery support have exactly source-declared two-locus footprints. |
-| **F-WF7** | Every required execution-relevant role receives its owner group; P4/discrete hosts never mix different role owners. No extra group is introduced by an external citation. |
+| **F-WF7** | Every required execution-relevant role receives its owner group; the discrete reference hosts never mix different role owners. No extra group is introduced by an external citation. |
 | **F-WF8** | Every admitted Action's exact occurrence footprint is allocated: dedicated roles and keyed edges (§§3.1–3.2), plus the role fields and annotations of §3.4. No admitted obligation is left unrepresented. |
 | **F-WF8a** | Exactly one local delivery support role, edge and identical source item per declared `(τ,π,δ)`, the role carrying the exact `LocalDeliveryIdClaim_τ(π,δ)` field (§3.4); none when the family is empty. |
 | **F-WF8b** | Each `Req_a`/`Use_a` key has one direct CA/AU incidence, exact selected capability and use target; every edge satisfies the one-edge INC-PATH option. Distinct keys never collapse. |
 | **F-WF8c** | Every evidence/failure/auxiliary declaration has one dedicated family role and direct key edge; no other edges meet those hosts. No evidence artifact is externally co-hosted. |
-| **F-WF8d** | Reference P4 plan nodes are distinct and private per mutation/projection/local delivery declaration; non-input projection references have private source-role hosts. |
+| **F-WF8d** | Reference plan nodes are distinct and private per mutation/projection/local delivery declaration; non-input projection references have private source-role hosts. |
 | **F-WF8e** | Every admitted `Prov_m` pair and mutation plan gets its exact direct CPP/CMP keyed edge (CPP-SINGLE/CMP-SINGLE), with no duplicate or refinement. |
 | **F-WF8f** | Every admitted projection gets its exact direct PSP-SINGLE source-role→plan edge; bound input source reuses its **role** without creating another host. |
 | **F-WF9** | Complete `RFoot(b)`, including the §3.4 side-table entries for manifest, placement and capability-mutation plans; Gate evaluation supports, preparation-bound present roles, actual receiving interfaces, authorized resource body entry, every bounded record and closed Gate delivery factor are realized with exact declared key cardinality. Planned Deliver sources have no phantom presenting carrier. |
@@ -329,7 +328,7 @@ verified all possible admissions.
 | **F-WF18** | Each capability assignment/use/provenance/mutation edge retains its selected token, destination and exact provenance reference, with no authority creation at Layer R. |
 | **F-WF19** | Every closed Gate Deliver plan has its unique exact BoundArtifact, BoundaryRecord or occurrence-qualified ContainedProjection source and locus, checked at admission and copied without a new source edge. Ordinary projection source-role identity remains exact. |
 | **F-WF20** | No reserved StructuralContainment/JournalOrder/CommitDependency/BoundaryPayload kinds are emitted and no structural annotation becomes an executable prerequisite. |
-| **F-WF21** | All dependency sources exhaust the admitted constructor keys in §3.2. Gate delivery is represented by closed source correspondence and factor, not invented arc. An `ExecIn_a` declaration without `InputRef` cannot formally designate a current-episode producer; lawful Layer E assembly forbids consuming graph-unrepresented current-episode output and fixes such values in `Capsule(q)`. Supplyability of arbitrary source classes remains S20 `ExecSourceOK`, *not* an extra Layer R existence premise. |
+| **F-WF21** | All dependency sources exhaust the admitted constructor keys in §3.2. Gate delivery is represented by closed source correspondence and factor, not invented arc. An `ExecIn_a` declaration without `InputRef` cannot formally designate a current-episode producer; lawful Layer E assembly forbids consuming graph-unrepresented current-episode output and fixes such values in `Capsule(q)`. Supplyability of arbitrary source classes remains an open Layer E question, *not* an extra Layer R existence premise. |
 | **F-WF22** | No scheduler event, log, worker assignment, cache, retry or other runtime-only implementation role is generated. |
 
 **CarriageChecked.** Canonical Realization §1 defines the only mandatory
@@ -339,7 +338,7 @@ nonempty item families: Action input/source derivation `ResView`, consumer
 record-plan `ItemView`, and Gate delivery support `ItemView`. The item
 of each admitted Action input is typed by V3; local-delivery support by V2;
 Gate transfer/record/support by G1. Admission's `ADM-RTYPE` therefore
-supplies the hypotheses of the already installed **CR-TYPE** lemma. Copy
+supplies the hypotheses of Lemma **CR-TYPE**. Copy
 exact source reference fields and leave other empty-permitted families empty:
 all emitted items satisfy view, upper bound, source license and field
 fidelity under the *one* profile `P_K`. A `BoundaryOutput(entry)` copies the
@@ -372,15 +371,15 @@ There is no other constructor-time rejection left under the reference
 encoding. Hence the canonical result is `Success(F,Entry_K,Exit_K,RF)`,
 which proves §1. □
 
-### 7.1 Strengthened admission premise
+### 7.1 Admission premise
 
-Under the S28 admission rule, the theorem's `ADM-RTYPE` and
+The theorem's `ADM-RTYPE` and
 `CarriageChecked` premises include retained Gate `G1`/`G2` results and exact
 compact support descriptor formation. This does not change the theorem's
 quantifiers or furnish a source metadata import, Gate production plan,
 committed `CarrySuppCore` profile presentation, Layer E execution, or
 successful visibility delivery. It uses only source contracts established
-independently by the strengthened admission fold.
+independently by the admission fold.
 
 ## 8. Exact limits and proof usage
 
@@ -398,7 +397,7 @@ independently by the strengthened admission fold.
 - The admitted Borrow/Advance resource claim and joint atomic postconditions
   are *upstream consistency restrictions*. Their separate successful-commit
   theorem is [Gate Transaction-Local Resource Locality](gate-transaction-local-resource-locality.md) and the atomic
-  commit contract; RS-(E) does **not** use successful commitment to prove
+  commit contract; this theorem does **not** use successful commitment to prove
   graph construction or dependency order.
 - [Planned Supply Order Redundancy](planned-supply-order-redundancy.md), downstream quotient-shape results
   and every result previously conditional on realization success remain
@@ -406,10 +405,10 @@ independently by the strengthened admission fold.
   realization existence premise** when their other assumptions hold; it does
   not automatically prove their remaining conclusions or remove the premise
   for arbitrary frames.
-- S20 `ExecSourceOK`, S29 committed-frame exactness, 
-  S28 Gate delivery semantics, future Core carriage-license design, and full all-frame representation
-  order reflection (S30)
-  remain separately open.
+- Whether arbitrary declared execution-only values are fixed, supplyable and
+  locus-lawful in a valid R→E assembly, committed-frame exactness beyond the
+  proved cases, general Gate delivery semantics, a future Core carriage-license
+  design, and representation order reflection for all frames remain separately open.
 
 ---
 

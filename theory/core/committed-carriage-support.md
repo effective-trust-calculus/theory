@@ -26,7 +26,7 @@ core.
 This note does not define an executor, a Visibility Snapshot, local availability,
 or cross-pattern disclosure refinement.
 
-**SQ6-T2 certificate scope.** A pipeline-derived committed core has an exact realized-graph origin under `EAIn.RTypingCert`. Presentation invariance remains a claim about the immutable anchor/core and lawful profile-relative presentations; it does not prove `Q≠P_R` can retype a used `CarriageItem_(P_R)`. No general `Q` reuse constructor is introduced.
+**Certificate scope.** A pipeline-derived committed core has an exact realized-graph origin under `EAIn.RTypingCert`. Presentation invariance remains a claim about the immutable anchor/core and lawful profile-relative presentations; it does not prove `Q≠P_R` can retype a used `CarriageItem_(P_R)`. No general `Q` reuse constructor is introduced.
 
 ## 2. Exact support-anchor references
 
@@ -159,7 +159,7 @@ actual Layer R/Lawful CarriageSupportPresentation and `ExpandCarry` evidence
 where the profile demands it; the plan field alone does not make a support
 presentation exist or make a DeliveryCommitment effective.
 
-**O3-A F-determined meaning.** The committed Gate compact support core reads the exact source identity and `(steps_s,v_s,w_s)` from the F-resident reference fields of the anchored realized support item ([Boundary Transaction Realization](boundary-transaction-realization.md) §7). It never dereferences that source identity or reads an admission ledger, realization certificate, committed `DeliveryCommitment`, E template or later visibility interpretation to construct its meaning. The committing witness grounds the anchor but does not permit the delivery to self-certify its own type.
+**F-determined meaning.** The committed Gate compact support core reads the exact source identity and `(steps_s,v_s,w_s)` from the F-resident reference fields of the anchored realized support item ([Boundary Transaction Realization](boundary-transaction-realization.md) §7). It never dereferences that source identity or reads an admission ledger, realization certificate, committed `DeliveryCommitment`, E template or later visibility interpretation to construct its meaning. The committing witness grounds the anchor but does not permit the delivery to self-certify its own type.
 
 ## 5. Support-presentation-neutral committed carriage handoff
 
@@ -213,7 +213,7 @@ Now fix one support-presentation profile parameter `P` satisfying the laws below
 A lawful visibility interpretation later supplies such a concrete profile
 instance; no dependency on visibility theory is needed to state the interface.
 
-**SQ6-A+ interpretation boundary.** The symbol `P` in the
+**Interpretation boundary.** The symbol `P` in the
 following support-presentation language is a *presentation parameter*. It
 may coincide with the `P_R` that typed prospective `Carries_F`, but
 `CarrySuppPres_P(F,a)` does **not** itself establish that an arbitrary

@@ -34,7 +34,7 @@ invokes no support-presentation or visibility-profile representation law.
 The handoff is a projection of existing semantic state/history. It is not a new
 executor store and has no independent transition relation.
 
-**SQ6-A+ fixed-typing clarification.** If `F` is the output
+**Fixed-profile typing.** If `F` is the output
 of a fixed `RFrame[P_R]`, every committed anchor in this handoff preserves
 the same `P_R`-typed exact carriage incidences (and their semantic cores).
 `H_E` is not a choice of either `P_R` or an alternative profile `Q`.
@@ -43,7 +43,7 @@ profile from that emptiness. A lawful downstream `Q` presentation, where one
 is independently shown compatible, is a presentation of the *same* committed
 core; it is neither re-commitment nor retyping of the original `Carries_F`.
 
-**SQ6-T2 retained evidence.** In a pipeline-derived execution the handoff's reference to `F` is verified under the immutable `EAIn.RTypingCert` that binds the exact `(F,RF)` and `P_K=P_R`. `H_E` need not duplicate the profile in mutable semantic state, but no independent consumer may claim a typed handoff while dropping its assembly certificate or trying to recover its profile from possibly empty carriage. Committed anchors preserve their exact core, and separate snapshot presentation cannot replace that identity.
+**Retained evidence.** In a pipeline-derived execution the handoff's reference to `F` is verified under the immutable `EAIn.RTypingCert` that binds the exact `(F,RF)` and `P_K=P_R`. `H_E` need not duplicate the profile in mutable semantic state, but no independent consumer may claim a typed handoff while dropping its assembly certificate or trying to recover its profile from possibly empty carriage. Committed anchors preserve their exact core, and separate snapshot presentation cannot replace that identity.
 
 ## 2. Exact support publication projection
 
@@ -96,7 +96,7 @@ For a `CompactSupportRef_F`, the normative reference names the exact compact
 factor and support item. By [FlowGraph Well-Formedness](flowgraph-well-formedness.md), that factor is grounded
 in one exact admitted `GateDeliveryPlan_b(s) ∈ GateDeliveryPlanSet_b`, preserving
 the same declaration id, Deliver slot, closed source, ordered loci, support
-role and O3-A exact admitted typing reference fields. The handoff therefore follows the complete admitted-plan → realized-factor
+role and exact admitted typing reference fields. The handoff therefore follows the complete admitted-plan → realized-factor
 → committed-support chain; it does not begin from endpoints or from a generic
 Gate role.
 

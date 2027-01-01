@@ -217,7 +217,7 @@ is a routing interface. A relation with both supported and ancestorless
 outputs is mixed. Consumers that use routing only structurally depend on
 RR-S.
 
-## Corrections to the historical reading
+## What routing does not require
 
 Routing need not consume every input. Borrowed contributing inputs are lawful.
 

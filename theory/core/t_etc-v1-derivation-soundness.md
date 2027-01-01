@@ -2,8 +2,6 @@
 
 # T_ETC v1 Derivation Soundness
 
-> **Theorem scope.**
->
 > This note discharges the model-theoretic soundness obligation for the exact
 > `T_ETC¹` kernel of [Obligation Provability Frame](obligation-provability-frame.md).
 > It does not enlarge that kernel, internalize provability, or validate any

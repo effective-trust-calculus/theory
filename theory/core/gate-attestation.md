@@ -100,7 +100,7 @@ A Gate Attestation may satisfy a later declared evidence predicate or attestatio
 
 `portability_policy(a)` and the generic Observation classification describe bounded portability/recipient eligibility. They do not authorize a Gate `Deliver` slot, create a `GateDeliveryPlan`, commit a delivery, or make the artifact locally available.
 
-Gate delivery remains exclusively governed by the RCA3-F1 route:
+Gate delivery remains exclusively governed by the planned Gate delivery route:
 
 ```text
 Xfer Deliver slot

@@ -61,9 +61,9 @@ problem created by [Boundary Transaction Realization](boundary-transaction-reali
 
 ```text
 anchor(GXRoleKey(b))                 = bnd_R(b)     the boundary-commit node of b
-anchor(StructuralRecordRoleKey(b,j)) = rec_R(b,j)   its record-plan node (BTR §7.3)
+anchor(StructuralRecordRoleKey(b,j)) = rec_R(b,j)   its record-plan node (Boundary Transaction Realization §7.3)
 anchor(GCSRoleKey(b,s))              = sup_R(d)     the Gate delivery support node
-                                                    (BTR §7), d = GateDeliveryPlan_b(s)
+                                                    (Boundary Transaction Realization §7), d = GateDeliveryPlan_b(s)
 ```
 
 `GDRoleKey(b,s)` has no anchor; its support field cites the anchor committed by
@@ -182,7 +182,7 @@ RM-ORD  for a group with W1Scope(b) (§3.3), the generators of Semantic
         apply, including the dependencies carried by DEP positions.
 ```
 
-The distinction is already required by installed text. The crossing identity
+The distinction is already required. The crossing identity
 `χ` is consumed by the crossing role alone (PID-USE), yet the Gate delivery
 template of §3.1 cites it and the crossing record carries it as its origin and
 as a core field. Read as further consumptions, those occurrences would
@@ -413,7 +413,7 @@ The template of `LCSRoleKey(tau,pi,delta)` preserves
 for that reference in §1, whose item `gamma_delta` preserves the required
 support role `supprole_a(pi,delta)`.
 
-**SQ6-T2 fixed profile for the ordinary delivery template.** The `P_K` in the `LDRoleKey` event template is exactly `AFrame.VisibilityProfileBinding.P_K` and equals `P_R` of the validated `RTypingCert` in `EAIn`. Static transform well-typedness/non-amplification was checked under that profile before admission; the actual source view and computed receiving view are then fixed at event-template assembly and checked against `destschema_a(pi,delta)`. A later visibility interpretation `Q` may reject or present the already committed record under its own lawful rules but may not replace `P_K`, its transform witness, or the receiving view. This clause concerns ordinary local delivery only; the Gate counterpart is §3.1, and this clause grants no local delivery a cross-locus scope.
+**Fixed profile for the ordinary delivery template.** The `P_K` in the `LDRoleKey` event template is exactly `AFrame.VisibilityProfileBinding.P_K` and equals `P_R` of the validated `RTypingCert` in `EAIn`. Static transform well-typedness/non-amplification was checked under that profile before admission; the actual source view and computed receiving view are then fixed at event-template assembly and checked against `destschema_a(pi,delta)`. A later visibility interpretation `Q` may reject or present the already committed record under its own lawful rules but may not replace `P_K`, its transform witness, or the receiving view. This clause concerns ordinary local delivery only; the Gate counterpart is §3.1, and this clause grants no local delivery a cross-locus scope.
 
 **Local-delivery declaration fidelity.** The template of `LDRoleKey(tau,pi,delta)`
 preserves `LocalDeliveryRef(tau,pi,delta)` and publishes exactly one
@@ -481,7 +481,7 @@ Source-indexed blocking-record events are supplied by the fixed Failure
 Propagation Contract, not invented by a local event template. No separate
 first-cause Blocked event belongs to a group-local schema.
 
-### 3.0 Transaction-native boundary capability-output roles (Qe-F1)
+### 3.0 Transaction-native boundary capability-output roles
 
 For every statically formed direct capability output position `(s,k,i)` of
 `CapabilityPlan_b` ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §7), the Atomic Success
@@ -499,7 +499,8 @@ and every other event-role constructor. Its typed PUB identity is **only**
 execution. The role publishes exactly one `DA^boundary_b` output-position
 contribution: a fresh capability token with that `CapId`, the K-fixed
 `Out_e[i]` token record shape, receiving owner `λ⁺` in the committed
-semantic state, and the retained complete §11 source witness (including
+semantic state, and the retained complete source witness of
+Boundary Transfer Contract §11 (including
 `m_e(i)`, governing frame, provenance and terminal source disposition).
 The identity is PUB; the source token is DEP; the plan, entry and root
 references carry the reference modes already specified by §2.2.
@@ -559,7 +560,7 @@ boundary_refs   = GateRefs(χ, κ_b(s), ι_b(s))                             [CI
 commit_origin   = (q_b,GDRoleKey(b,s))                                     [SELF]
 ```
 
-**O6-COMMIT (exact item fidelity).** `ι_b(s)` is the closed-source identity that
+**Committed item identity preservation.** `ι_b(s)` is the closed-source identity that
 the delivery template preserves (§3); the role publishes it in the item position.
 The kind is the one [Typed Delivery](typed-delivery.md) §7.1 assigns: the transfer-manifest kind
 for `BoundArtifact`, the bounded-record or portable-attestation kind for
@@ -626,7 +627,7 @@ than `χ` is a citation (§2.2): `b`, `ε̂`, `VerdictRef_ε`, `SnapshotId_ε`,
 `GateKey(g)`, `ObligationId(g)` and every manifest source reference. Carrier
 transfer is published by its own role family, not by this one.
 
-### 3.3 First publication scope, its order, and citation resolution
+### 3.3 First scope, its order, and citation resolution
 
 `W1Scope(b)` holds for a retained Boundary Transaction `b` with Atomic group
 `q_b` exactly when its admitted plan and Gate schema satisfy:
@@ -647,7 +648,7 @@ Execution Problem §2.4) and may contribute capability-disposition events
 (Semantic Execution Trace §3), and this note fixes no role family for them.
 Under WS-1 and WS-5 every closed source is a `BoundArtifact` or a non-attestation
 `BoundaryRecord`. The plan may have any finite number of record members and
-Deliver slots; B10's W1 witness has one of each and satisfies WS-1 to WS-6.
+Deliver slots. A plan with one of each can satisfy WS-1 to WS-6.
 
 **Success roles (within `W1Scope`).** The Success role family of
 `EventSchema(q_b)` is exactly:
@@ -773,8 +774,7 @@ prospective crossing source from Boundary Transaction Envelope §3 and resolves
 within the same atomic successful event. Production does not create a Base
 introduction or an effective delivery.
 
-**Structural-record publication-role designation (O4 single-owner layout;
-S28/W1).** This note is the sole owner of the role-key sort:
+**Structural-record publication-role designation.** This note is the sole owner of the role-key sort:
 
 ```text
 StructuralRecordRoleKey(b,j) : RecordPublicationRole

@@ -182,7 +182,7 @@ It does not create new semantic-effect channels beyond
 `Boundary Transaction Envelope` channel exhaustiveness.
 
 
-### 5.1 Crossing-record value-source fidelity (O4-A′)
+### 5.1 Crossing-record value-source fidelity
 
 For each retained member `j` whose `GateRecordObsPlan_b(j)` has
 `role_P = GateCrossingRecord`, `BSuccRole_b` contains one corresponding
@@ -190,7 +190,7 @@ For each retained member `j` whose `GateRecordObsPlan_b(j)` has
 `StructuralRecordRoleKey(b,j)` owned by [Commit Contract Event Schema](commit-contract-event-schema.md) §5.1.
 The template carries *by value* the exact K-formed role-only grounding
 `StructuralRecordRoleKey(b,j)` required by [Bounded Boundary Record](bounded-boundary-record.md) §3.2
-(GR-ROLE). If `j` also satisfies the narrow first-scope constructor of BBR
+(GR-ROLE). If `j` also satisfies the narrow first-scope constructor of Bounded Boundary Record
 §3.3, that same template carries the complete finite `CRSpec_b(j)` *by value*.
 
 For precisely these fixed components, the boundary capsule `BInput_b`,
@@ -205,7 +205,7 @@ are sufficient; publication-status interpretation occurs only on Success.
 `CloseBoundaryContract(ABSemContract(b),BCap_E(b))` preserves the exact
 record-template values under its declared `ABRepClosure_b` representation
 witness; `AtomicClosure(q_b)` does not rederive them. Successful assembly
-publishes the values through the CCES record role as BBR's GR-ROLE/GR-CORE
+publishes the values through the Commit Contract Event Schema record role as Bounded Boundary Record's GR-ROLE/GR-CORE
 require. Failure publishes no successful record. The source contract owns
 the obligation to establish this fidelity; it is not a new runtime check, an
 extra failure class, or permission to use an outcome as its own input.
@@ -214,9 +214,9 @@ This obligation fixes only role grounding for general crossing records, and
 only the full eight-field core for the exactly first-scope record class. It
 does **not** require all other record families or optional record fields to be
 K-static, reclassify attestations, or discharge the separate admission, G2,
-`RTypingCert`, representation, or O5 construction obligations.
+`RTypingCert`, representation, or construction obligations.
 
-### 5.2 Direct boundary capability-output template fidelity (Qe-F1)
+### 5.2 Direct boundary capability-output template fidelity
 
 For each statically formed output position `(s,k,i)` of `CapabilityPlan_b`,
 `BSuccRole_b` contains exactly one **value-bearing** success template

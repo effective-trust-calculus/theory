@@ -550,9 +550,10 @@ This same claim is carried unchanged through realization into the exact staged
 footprint of the executable group containing the occurrence, whether Independent
 or Atomic. Its sole Success consumer is `LDRoleKey(tau,pi,delta)`, which publishes
 its supplied value as `DeliveryId(d)`. The support-anchor role does not consume
-it. Direct failure and blocked noncommit release it under REP §2.4. Discarded
-admission probes restore their incoming staged ledger and fresh-name state,
-without publication or semantic history. The claim is occurrence-owned and is
+it. Direct failure and blocked noncommit release it under Realized Execution Problem §2.4. Discarded
+admission probes restore the incoming staged ledger without publication or
+semantic history for this local delivery identity claim. Issued Gate evaluation
+names remain excluded for the episode. The claim is occurrence-owned and is
 outside the Gate-native `GateProspectiveIds(b)` family.
 
 ---

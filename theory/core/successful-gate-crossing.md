@@ -57,7 +57,7 @@ Boundary Transaction. The `_ε` subscripts retain the existing episode-local
 notation inside that fixed exact occurrence; they are not persistent lookup
 keys.
 
-**Bounded provenance fields (formation; S28/W1).** The
+**Bounded provenance fields (formation).** The
 `bounded provenance fields` of `Crossing(χ)` are exactly the verdict
 provenance class of the retained YES `VerdictResult` named by `VerdictRef_ε`
 ([Bounded Gate Verdict Interface](bounded-gate-verdict-interface.md) §6), within the family fixed by the
@@ -107,7 +107,7 @@ It records the transfer slots and typed carrier references needed for validation
 Private content remains governed by its own later visibility and disclosure
 rules.
 
-**Exact committed copy (M-COMMIT; S28/W1).** On Atomic
+**Exact committed copy (M-COMMIT).** On Atomic
 Success of the owning Boundary Transaction `b`, `Manifest_χ` is the exact
 committed copy of the retained bound `ManifestPlan_b`
 ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §4), entry for entry, up to the typed

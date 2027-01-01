@@ -110,10 +110,10 @@ Gate-evaluation local authority support
 Gate-delivery compact support
 ```
 
-**S20-P4 reference-profile plan-role classification (D-P4-1).** The
+**Reference-profile plan-role classification.** The
 distinguished mutation-plan, projection-plan and ordinary
 local-delivery-support plan roles are `SemanticSupport` when the fixed
-realization frame selects the current P4 reference-node discipline. Their admitted
+realization frame selects the reference-node discipline. Their admitted
 keys are `AuthMutPlanRef(τ,m)`, `ProjPlanRef(τ,π)`, and `(τ,π,δ)`. These nodes
 retain declarations and exact future-effect/view contracts; they are *not* the
 committed authority result, a committed classified Observation Artifact, or a
@@ -131,7 +131,7 @@ claim all future capability outputs can be consumed inside the same admission;
 [ActionSpec Semantic Contract](actionspec-semantic-contract.md) §5.1 forbids using a not-yet-created capability
 to satisfy a requirement.
 
-For one admitted ordinary Action Occurrence `τ`, the P3 rules additionally
+For one admitted ordinary Action Occurrence `τ`, the rules additionally
 specify the following three private `SemanticSupport` role families
 ([Action Occurrence Realization](action-occurrence-realization.md) §§4, 4a, 7):
 
@@ -154,11 +154,11 @@ Declared failure-class support retains the class and its
 `FailAuthRule_τ(c,·)` entries for a possible declared-failure publication; it
 is distinct from the discharge obligation of a successful use. An auxiliary
 record plan is a planned record shape, not a committed record. Under
-[Realization Footprint](realization-footprint.md) §2.3 (D-P3-1), a node hosting a role of one of these
+[Realization Footprint](realization-footprint.md) §2.3 (support-node exclusivity), a node hosting a role of one of these
 families hosts only roles of that family from `τ` and meets no dependency edge
-other than that family's keyed edges. This is the S20 SQ4 node-family rule for these three families; the
+other than that family's keyed edges. This is the node-family rule for these three families; the
 families of projection-plan, mutation-plan and local-delivery-support roles
-remain open for other lawful realization frames (S30); under the P4 reference-node
+remain open for other lawful realization frames; under the reference-node
 discipline they are fixed by the classification above.
 
 For one admitted Boundary Transaction plan `b` associated with accepted Gate

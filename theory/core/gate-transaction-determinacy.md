@@ -8,11 +8,11 @@ Assume an ETC-valid procedure `L` agrees with the canonical fold on the strict g
 
 For one fixed complete frame `F` (including its `VisibilityProfileBinding` with `P_K`) and incoming staged ledger, `L` and the canonical fold produce typed-admission-equivalent Gate results and assign the same Gate outcome role in [Query-Instrumented Layer K Judgment](query-instrumented-layer-k-judgment.md), subject to the explicit preparation/history and source hypotheses below. The guarded body is Gate-flat under [Pattern Grammar](pattern-grammar.md).
 
-**S29 two-locus prepared-name bridge.** For every reached Gate with an accepted prepared evaluation, each procedure constructs its own `BuildTxnFrame(F,GateEvalContract(ε̂))`. This frame presents the unchanged committed projection at `λ⁻(g)`, exact prepared resource-role Relocate presentation at `λ⁺(g)`, and forwards other lawful `FrameIn` projections without creating capability authority, evidence support or a second fresh supply. The two procedures need not choose literally equal `(e,b)` names. §2 specifies their pairing and relates the two body inputs under [Typed Admission Equivalence](typed-admission-equivalence.md) §1a.
+**Two-locus prepared-name bridge.** For every reached Gate with an accepted prepared evaluation, each procedure constructs its own `BuildTxnFrame(F,GateEvalContract(ε̂))`. This frame presents the unchanged committed projection at `λ⁻(g)`, exact prepared resource-role Relocate presentation at `λ⁺(g)`, and forwards other lawful `FrameIn` projections without creating capability authority, evidence support or a second fresh supply. The two procedures need not choose literally equal `(e,b)` names. §2 specifies their pairing and relates the two body inputs under [Typed Admission Equivalence](typed-admission-equivalence.md) §1a.
 
-The theorem is relative to the **proof-only issued-history** comparison of §2, the directed Gate-schema contract of [Gate Schema](gate-schema.md) §5 and [Boundary Transfer Contract](boundary-transfer-contract.md) §2, and the effective feasibility decider of [Lifting Termination and Decidability](lifting-termination-and-decidability.md). It does **not** establish canonical-fold episode-wide non-reuse across several reached Gate positions; that obligation remains open under `S29`.
+The theorem is relative to the **proof-only issued-history** comparison of §2, the directed Gate-schema contract of [Gate Schema](gate-schema.md) §5 and [Boundary Transfer Contract](boundary-transfer-contract.md) §2, and the effective feasibility decider of [Lifting Termination and Decidability](lifting-termination-and-decidability.md). It does **not** establish canonical-fold episode-wide non-reuse across several reached Gate positions; that obligation remains open.
 
-The globally injective typed `RecordPlanRef(b,j)` constructor remains defined in [Boundary Transaction Envelope](boundary-transaction-envelope.md) §10.0 by the S27 construction (`S27`).
+The globally injective typed `RecordPlanRef(b,j)` constructor is defined in [Boundary Transaction Envelope](boundary-transaction-envelope.md) §10.0.
 
 ## 2. Determinate pre-query surface
 
@@ -36,11 +36,11 @@ QueryInput and SnapshotId
 No procedure may issue the query before the authority and structural conditions
 succeed.
 
-**O2 decision-read separation.** The present section lists data *determined* by the fixed input, including Deliver ViewSpecs and imported source typing later used by G2. It does not assert that a pre-query **decision** reads all those data. The strictly smaller decision-read projection `PreGate` is owned by [Query-Instrumented Layer K Judgment](query-instrumented-layer-k-judgment.md) §6.1; its authorized read set is what controls query issuance.
+**Decision-read separation.** The present section lists data *determined* by the fixed input, including Deliver ViewSpecs and imported source typing later used by G2. It does not assert that a pre-query **decision** reads all those data. The strictly smaller decision-read projection `PreGate` is owned by [Query-Instrumented Layer K Judgment](query-instrumented-layer-k-judgment.md) §6.1; its authorized read set is what controls query issuance.
 
 
 
-**Prepared identities, issued history and fresh-name pairing (S29).**
+**Prepared identities, issued history and fresh-name pairing.**
 
 *Prepared names.* Each procedure prepares, under [Canonical Lifting Fold](canonical-lifting-fold.md) §7.1 and [Gate Evaluation Occurrence](gate-evaluation-occurrence.md) §§2, 5, its own evaluation identifier `e : GateEvaluationId[η]` and its own singleton planned name `b : BoundaryTxnPlanId`. The two procedures' names need not be literally equal. Neither name occurs in the query value (QI-No-Fresh, [Bounded Gate Verdict Interface](bounded-gate-verdict-interface.md); [Logical Gate Query Occurrence](logical-gate-query-occurrence.md) §2). The preparation is judged against **this Gate's own incoming probe ledger**. It says nothing about joint compatibility with concurrently probed siblings.
 
@@ -54,7 +54,7 @@ If the supply is presented as an enumeration, `Supply_F(σ)` is its range. Effec
 - The comparison therefore carries, as a **proof-only parameter**, the finite sets `H_L` and `H_fold` of evaluation names each procedure has issued earlier in this root call.
 - These sets are related by an origin-preserving bijection `π : H_L → H_fold` that pairs each issued name with the name issued at the same Gate position and visit, discarded issues included.
 - `H` is not an admission-input coordinate, a ledger field, or part of either result. It is a constraint the proof describes. A procedure that enforces issued-name exclusion must actually track earlier issues in its instrumented history or episode protocol. They cannot be reconstructed from the retained result after an Ordered Choice discard.
-- Nothing in this note asserts that the `fold_lift(P;F,K₀)` signature implements that tracking. **For the canonical fold**, conformance with issued-name exclusion at this preparation is an explicit premise. It is vacuous when this is the only Gate position the call can reach, and is otherwise the open designation obligation of S29.
+- Nothing in this note asserts that the `fold_lift(P;F,K₀)` signature implements that tracking. **For the canonical fold**, conformance with issued-name exclusion at this preparation is an explicit premise. It is vacuous when this is the only Gate position the call can reach, and is otherwise an open designation obligation.
 
 *History–ledger coherence.* The procedure's configuration at this preparation must be reachable in the sense of [Sortwise Fresh-Name Eligibility](sortwise-fresh-name-eligibility.md). A **configuration** consists of:
 - the incoming probe ledger `K`;
@@ -119,7 +119,7 @@ The clause does not establish:
 - episode-wide non-reuse of issued names by the canonical fold;
 - the cross-call episode-entry producer;
 - joint plan-name feasibility for Parallel siblings (the Gate-bearing Parallel compatibility and Parallel candidate-set questions);
-- any rewriting of an issued contract's `b` (B5).
+- any rewriting of an issued contract's `b` ([ETC-Valid Admission Procedure](etc-valid-admission-procedure.md) §16).
 
 **Single-position specialization.** When this Gate is the only Gate position the root call can reach, `H_L = H_fold = ∅`, `Claims_e(K) ∩ Avail_F = ∅` by history–ledger coherence, and both procedures read the same `(F,K)`. The designatable sets are then literally equal, and the preparation-agreement step needs neither the eligibility lemma nor `π`.
 ## 3. Every retained Gate delivery plan field is formed
@@ -127,8 +127,8 @@ The clause does not establish:
 For a retained Boundary Transaction plan `b` and Deliver slot `s` with
 `d = DeliveryDeclarationId(b,s)`, the table lists the **12 tuple fields** of
 [Boundary Transaction Envelope](boundary-transaction-envelope.md) §8, then **1 attached slot declaration**, then
-**2 derived views** and **1 prospective identity supply claim**. These four non-tuple entries are not BTE §8 tuple members unless
-BTE §8 is separately amended to add them. "Static" means fixed by `(g,s)` alone. "Iso" means it
+**2 derived views** and **1 prospective identity supply claim**. These four non-tuple entries are not Boundary Transaction Envelope §8 tuple members unless
+Boundary Transaction Envelope §8 is separately amended to add them. "Static" means fixed by `(g,s)` alone. "Iso" means it
 corresponds under the typed admission isomorphism `ρ` already established by
 the guarded-body and closure steps of §4.
 
@@ -138,7 +138,7 @@ the guarded-body and closure steps of §4.
 | `TransferSlotId(s)` | slot | static |
 | `GateKey(g)` | positioned instance | static |
 | `GateEvaluationRef ε̂` | accepted evaluation | iso |
-| `ClosedSource_b(s)` | unique closure (BTE §8) | iso |
+| `ClosedSource_b(s)` | unique closure (Boundary Transaction Envelope §8) | iso |
 | `source_locus_b(s)` | `λ⁻(g)` | static |
 | `receiving_locus_b(s)` | `λ⁺(g)` | static |
 | `destination_role(s)` | slot | static |
@@ -149,7 +149,7 @@ the guarded-body and closure steps of §4.
 | *attached:* view specification | `(selector_s, destschema_s, steps_s)` of the slot | static |
 | *derived:* source view `v_s` | `Den_{P_K}(selector_s, ClosedSource_b(s))` from admission-visible source typing | invariant under `ρ` (no clause reads a fresh name) |
 | *derived:* receiving view `w_s` | `⟦steps_s⟧_{P_K}(v_s)` | determined by `v_s` |
-| *prospective name claim outside the 12-field tuple:* `GateDeliveryIdClaim_b(s)` | one typed fresh-name supply indexed by `(b,TransferSlotId(s),DeliveryId)` under BTE §8.2 | iso on b; typed name supply transported |
+| *prospective name claim outside the 12-field tuple:* `GateDeliveryIdClaim_b(s)` | one typed fresh-name supply indexed by `(b,TransferSlotId(s),DeliveryId)` under Boundary Transaction Envelope §8.2 | iso on b; typed name supply transported |
 
 Each delivery plan additionally retains the derived
 `DeliveryTyping_b(s) = (SourceTypingRef_b(s),v_s,w_s)` subrecord. The
@@ -193,7 +193,7 @@ static.
 > sources correspond under `ρ`.
 >
 > **Plan fields.** Every remaining field, including the per-slot
-prospective `DeliveryId` name-supply claim, is fixed by §3 and BTE §8.2.
+prospective `DeliveryId` name-supply claim, is fixed by §3 and Boundary Transaction Envelope §8.2.
 The claim key is formed from `b` and the static slot identity. The actual supplied value and feasibility transport under `ρ` only by the post-body formation premises of §4.1; corresponding failures to supply it are G2 rejections. No
 committed `DeliveryId` is allocated at Layer K. Every other field is fixed by §3: static fields are equal;
 > iso fields correspond under `ρ`; `v_s` and `w_s` are equal because the
@@ -202,7 +202,7 @@ committed `DeliveryId` is allocated at Layer K. Every other field is fixed by §
 > is fixed by admitted Gate Schema declarations and by functions of
 > corresponding typed sources ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §10.3), so its
 > non-identity coordinates are equal and its identity coordinates correspond
-> under `ρ`. These are exactly the S28 fields Typed Admission Equivalence §6
+> under `ρ`. These are exactly the fields Typed Admission Equivalence §6
 > preserves.
 >
 > **G1.** Each clause tests definedness of `ItemView_{P_K}` on a static
@@ -238,7 +238,7 @@ The §4 argument is a **conditional proof**, not a completed unconditional
 establishment: it requires actual source-owner successors for every newly
 formed value; the immutable admission-visible record metadata and explicit
 PolicySnapshot transfer permission; declared one-view record formation;
-S27's record-member injectivity; the source-owned two-locus `BuildTxnFrame` and §2 history/ACC pairing; and the canonical fold’s general issued-name designation obligation under `S29`; and an established
+record-member injectivity; the source-owned two-locus `BuildTxnFrame` and §2 history/ACC pairing; and the canonical fold’s general issued-name designation obligation; and an established
 fresh-name transport preserving the metadata lookup. The proof does not
 establish a novel frame projection or turn a validly typed committed delivery
 into an effective delivery.
@@ -252,7 +252,7 @@ All QI outcomes are evaluated under the strengthened fold. Pass-case
 conservativity against the predecessor holds when every newly reached G2 check
 passes; full old/new equivalence upon new rejection is *not* asserted.
 
-**Allocation boundary within the conditional proof.** The §2 pre-query result concerns only preparation of `e,b` on its corresponding lawful inputs; it neither proves both procedures reach the Gate nor transports ordinary body allocations. The body comparison invokes the actual reached-input conditions of [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md) §2. After a fully admitted body, compare the complete legal prospective-name formation required by BTE §§8.2, 10.3–10.4 and CLF §§7.5–7.5.1 at the actual retained state, including the exact crossing, record/observation, attestation, delivery and direct capability-output claims wherever declared. Equality of non-identity fields or structural claim keys is not itself a proof that the corresponding supplied values exist. Require two-sided legal formation and transport of actual chosen name claims; use the resulting comparison in G1/G2 and envelope checks. A Gate that cannot form a required claim does not retain a partial envelope. Preserve exact source-defined rejection and issued history; no retrospective reallocation of prepared `e,b`, and no new outcome role.
+**Allocation boundary within the conditional proof.** The §2 pre-query result concerns only preparation of `e,b` on its corresponding lawful inputs; it neither proves both procedures reach the Gate nor transports ordinary body allocations. The body comparison invokes the actual reached-input conditions of [Fold Fresh-Name Equivariance](fold-fresh-name-equivariance.md) §2. After a fully admitted body, compare the complete legal prospective-name formation required by Boundary Transaction Envelope §§8.2, 10.3–10.4 and Canonical Lifting Fold §§7.5–7.5.1 at the actual retained state, including the exact crossing, record/observation, attestation, delivery and direct capability-output claims wherever declared. Equality of non-identity fields or structural claim keys is not itself a proof that the corresponding supplied values exist. Require two-sided legal formation and transport of actual chosen name claims; use the resulting comparison in G1/G2 and envelope checks. A Gate that cannot form a required claim does not retain a partial envelope. Preserve exact source-defined rejection and issued history; no retrospective reallocation of prepared `e,b`, and no new outcome role.
 
 ## 5. Outcome roles
 
@@ -291,8 +291,8 @@ This lemma does not prove:
 - that the receiving locus learns no other view of the source through another
   route;
 - realization or execution of the plan;
-- completion of the transaction-local frame definition (S29) or of record
-  member identity (S27).
+- completion of the transaction-local frame definition or of record
+  member identity.
 
 
 - that `fold_lift(P;F,K₀)` tracks issued history, or episode-wide non-reuse of issued `GateEvaluationId`s by the canonical fold, or a producer carrying issued history across root calls;

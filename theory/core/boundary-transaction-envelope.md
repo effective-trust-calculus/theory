@@ -141,7 +141,7 @@ extension that needs such a channel must add it explicitly to the envelope and
 to the static Gate contract before any verdict is known; it may not be inferred
 from `GateDeliveryPlanSet_b` or from a positive verdict.
 
-## 4.2 Exhaustive current-Core commit-condition formation (CC-1; current-Core formation)
+## 4.2 Exhaustive current-Core commit-condition formation
 
 For every retained current-Core Boundary Transaction `b`, form the exact
 component:
@@ -291,7 +291,7 @@ A `Relocate` entry produces no capability output and therefore carries no deriva
 
 Every bound ownable capability source carrier is also covered by the transaction's staged capability transfer claims. Those claims are separate from Gate-admission authority reservations and discharge costs and commit no capability-state mutation merely by existing.
 
-**Qe-F1 static output-entry formation (bounded current Core).** For an ownable
+**Static output-entry formation (bounded current Core).** For an ownable
 `Derive` transfer slot `s`, the Gate's static `binding_constraints` may contain a
 finite, typed `CapOutputEntrySpec_g(s,k)`, where
 `k : CapOutputEntryKind = Derive | Attenuate`. `CapOutputEntryKind` is an
@@ -301,7 +301,7 @@ finite ordered output-position family, K-typed output-record shapes (without
 new `CapId` values), the declared source-index roles, and terminal-disposition
 obligations. These are structural contract data, not a private-runtime output.
 No `Relocate` or `Deliver` slot forms an output-producing specification. The
-bounded current-Core Qe-F1 route is limited to these two kinds; any other
+bounded current-Core route for direct capability outputs is limited to these two kinds; any other
 output-producing form requires a separately declared and reviewed formation
 rule, not an inferred key.
 
@@ -318,7 +318,7 @@ output positions are `(s_e,k,i)` for `i ∈ Index(Out_e)`. Every source index in
 are frozen before the envelope is retained. The filled-in fresh `CapId` is
 supplied separately by §10.4. Neither an outcome, a record's raw spelling, nor
 Layer E may create a new entry kind, entry key or output position. These
-static formation restrictions are a **Qe-F1 extension**, not pre-existing
+static formation restrictions are **additional rules**, not
 consequences of the three transfer modes.
 
 **Boundary global source injection (BGSI).** A retained plan satisfies BGSI
@@ -522,7 +522,7 @@ The name-supply claim is part of the **admitted/realized problem** for
 an additional identity nor derive a fresh-name entitlement from a successful
 Gate verdict. See `Commit Contract Event Schema` §3.1.
 
-### 8.3 Historical crossing-record source designation (first import route)
+### 8.3 Historical crossing-record source designation (first route)
 
 For an exact `BoundArtifact(TransferSlotId(s),CarrierRef)` whose record is an
 imported **non-attestation Gate crossing record**, `CarrierRef` resolves to
@@ -532,8 +532,8 @@ Complete Admission Frame. Its exact source is designated by the pair
 `SourceTypingRef_b(s)` and `DeliveryTyping_b(s)` must refer to the same
 resolved record/metadata, never to a different entry with an equal view.
 
-The importing frame supplies the independently established imported entry, including the complete immutable generic typing of CAF §2.1. For the historical non-attestation crossing-record Deliver branch of `ExactHistoricalCrossingLineage`, §8.1 forms `Den` from the exact artifact view of this entry; the other selectors of §8.1 do not confer permission for this tag. The CLF post-YES check consumes the exact immutable classification, producing locus, portability, and scope of the same entry; no view-equality substitution is permitted. This is the typed lookup and retained-reference rule, not a second permission judgment.
-That entry is neither produced by BTE nor inferred from possession or
+The importing frame supplies the independently established imported entry, including the complete immutable generic typing of Complete Admission Frame §2.1. For the historical non-attestation crossing-record Deliver branch of `ExactHistoricalCrossingLineage`, §8.1 forms `Den` from the exact artifact view of this entry; the other selectors of §8.1 do not confer permission for this tag. The Canonical Lifting Fold post-YES check consumes the exact immutable classification, producing locus, portability, and scope of the same entry; no view-equality substitution is permitted. This is the typed lookup and retained-reference rule, not a second permission judgment.
+That entry is neither produced by Boundary Transaction Envelope nor inferred from possession or
 `EvidenceSupport_F`. Pre-query source binding still validates only the
 bound carrier reference's type and identity as already required by §8.
 Post-YES `G2` checks source metadata, same-object designation, immutable
@@ -573,8 +573,8 @@ formed from stable semantic/structural anchors, not iteration order or
 constructor branches that disappear. Corresponding typed admissions transport
 `j` under their fresh-name isomorphism. `GateAttestationPlanRef(b,j)` is its
 distinct typed attestation subfamily reference; prospective `ObservationId`
-and commit-event identity remain separate. The SLC-8c-specific `REC-ANCH`
-restriction is **not** a general record-schema admissibility rule.
+and commit-event identity remain separate. A restriction that one certificate
+profile places on record schemas is **not** a general admissibility rule.
 
 The plan may include bounded records declared by the Gate schema, including
 typed provenance and later crossing-record fields.
@@ -611,7 +611,7 @@ pick a unique `artifact_view`. Every member declares one exact
 Core that locus is `λ⁻(g)` for a presenting-side member and `λ⁺(g)` for a
 receiving-side member; a member produced at any other locus (for example a
 boundary interface) has no current-Core formation and fails `G2_record`. This
-is part of the D12 Core narrowing, not a normal-form claim about every
+is one of the current-Core Gate record limits, not a normal-form claim about every
 boundary-produced record.
 
 For attestation members, specialize §10.1's complete generic Observation
@@ -639,7 +639,7 @@ Production, classified visibility, source availability, evidence use, and
 neither provides its view at the presenting locus nor makes every Gate delivery
 from it ill-typed.
 
-### 10.3.1 First non-attestation producer scope formation (D-ES-1)
+### 10.3.1 First non-attestation producer scope formation
 
 For `j ∈ StructuralRecordPlan_b \ GateAttestationPlanSet_b`, the producing
 Gate's exact side-record schema fixes `GateRecordEpisodeUseMode(g,j)` at
@@ -738,7 +738,7 @@ member, as one plan-reserved entry of `KLedger.FreshClaims` (Staged Admission
 Ledger §1.1, no orphan fresh claim); this entry is what PID-USE consumes and
 PID-REL releases.
 
-**Scope (Qe-F1).** The family covers the crossing name, every
+**Scope.** The family covers the crossing name, every
 structural-record identity, every Gate delivery identity, and each fresh
 `CapId` of a statically formed direct capability-output position of `b`.
 Precisely one `GateCapOutClaim_b(s,k,i) : FreshClaim[CapId]` is created from the
@@ -894,7 +894,7 @@ produced
   ≠ available.
 ```
 
-If an `Xfer(g)` `Deliver` slot names the planned attestation as its exact transaction source, the corresponding `GateDeliveryPlanSet_b` member points to the exact `GateAttestationPlanRef`/structural-record source role. The RCA3-F1 delivery path remains exclusive.
+If an `Xfer(g)` `Deliver` slot names the planned attestation as its exact transaction source, the corresponding `GateDeliveryPlanSet_b` member points to the exact `GateAttestationPlanRef`/structural-record source role. The planned Gate delivery route remains exclusive.
 
 This note describes the prospective role through generic Observation/structural-record machinery and [Gate Schema](gate-schema.md); it must not depend on the downstream [Gate Attestation](gate-attestation.md) definition.
 

@@ -27,7 +27,7 @@ Destination ownership need not have committed yet.
 
 
 
-**S29 route-qualified receiving locality.** A relocated resource at `λ⁺` is available for a contained Action's same-transaction Borrow/Advance only through the exact authorized resolved `TransactionInputRef(g,s)` route, for the transfer slot and destination role `d_s` declared by the accepted Gate. A direct `ResourceOccurrenceRef` with the same denotation does not acquire receiving permission from being in the same envelope. Such an unauthorized direct-route use fails locality as `OwnershipOrLivenessRefusal` at the Atom locality check, before attempting independent root-claim attribution. The overlay grants no committed ownership, capability, or evidence support.
+**Route-qualified receiving locality.** A relocated resource at `λ⁺` is available for a contained Action's same-transaction Borrow/Advance only through the exact authorized resolved `TransactionInputRef(g,s)` route, for the transfer slot and destination role `d_s` declared by the accepted Gate. A direct `ResourceOccurrenceRef` with the same denotation does not acquire receiving permission from being in the same envelope. Such an unauthorized direct-route use fails locality as `OwnershipOrLivenessRefusal` at the Atom locality check, before attempting independent root-claim attribution. The overlay grants no committed ownership, capability, or evidence support.
 ## 2. Proof
 
 [Complete Admission Frame](complete-admission-frame.md) §10 constructs `F_g^txn=(F,Ovl_g,Scope_g)` from the unchanged complete frame and the accepted exact prepared Gate contract. At `λ⁺`, `Ovl_g` presents only the prepared live-resource Relocate roles, without transferring committed ownership or adding capabilities. The candidate's `Sigma_A` is this scoped local semantic-state presentation, and its `transaction_view_A` is derived from `Scope_g` and the current child ledger. By [Local Admission Comparison View](local-admission-comparison-view.md) §2 and [Ordinary Resource Locality](ordinary-resource-locality.md) §2.2, the receiving-locality conditions hold **only** for the exact resolved `TransactionInputRef(g,s)` whose disposition role is authorized; the same-denotation direct route is not licensed.
@@ -82,7 +82,7 @@ transaction-local receiving locality
 no destination committed locality.
 ```
 
-**Advance variant (S20 RS-(E) source successor).** If the accepted destination-role
+**Advance variant.** If the accepted destination-role
 use is an Action `Advance` of `ρ=(r,k)` and the entire enclosing Atomic group
 commits, the unique ownership poststate is `owns(λ⁺,r)` and the *current*
 resource occurrence is `(r,k+1)`, as fixed by the contained Action's `V` plan.
@@ -91,7 +91,7 @@ assign owner `λ⁺`, while only the Action contributes the version and content
 transition. No precommit receiving ownership is inferred; failure/discard
 leaves neither effect. This is distinct from the revision-free case above.
 
-**Proof of the Advance variant.** Step 6 of the repaired Canonical Lifting Fold
+**Proof of the Advance variant.** Step 6 of Canonical Lifting Fold
 permits one transaction-root-attributed Action `ResourceClaims` entry only via
 the receiving-side slot and Borrow/Advance destination role. The contained
 `Advance` therefore has `loc(τ)=λ⁺`. In the *single atomic* Semantic Commit

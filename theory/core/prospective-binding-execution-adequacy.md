@@ -88,10 +88,6 @@ committed inputs claimed within `X`. Within `X`, a prospectively bound
 occurrence is protected between the producer's commit and the consumer's attempt
 by claim exclusivity and the naming argument above.
 
-## Research provenance (non-normative)
-
-
-
 ---
 
 **Declared prerequisites**

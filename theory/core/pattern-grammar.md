@@ -127,9 +127,7 @@ OrderedChoice(P1, ..., Pn)
 
 is left-biased transactional alternative selection.
 
-Branches are probed in declared order against the same pre-Choice inputs. The
-first branch that completely admits is selected. Every rejected, partial, or
-unchosen probe is discarded.
+Probe branches in declared order against the same pre-Choice frame and restored ledger, subject to the issue exclusions then in force. Stop at the first fully admitting branch and select it. Discard the staged effects of each failed or partial probe. Issued evaluation names remain spent. Later branches are unvisited. If no probe fully admits, the whole Choice remains residual.
 
 Choice order is semantic. It is not a presentation detail.
 
@@ -169,7 +167,7 @@ open frontier rather than assigned accidental semantics.
 If the body does not completely admit under the exact two-locus Gate transaction frame `F_g^txn` of Complete Admission Frame §10, the whole Gate constructor remains residual and all Gate staging is discarded. The frame presents the unchanged committed projection at the presenting locus and only the exact declared transaction roles at the receiving locus; it does not commit a relocation.
 
 
-**S29 static body formation.** Every contained Atom, including one in an unselected Choice branch, is located at exactly `λ⁻(g)` or `λ⁺(g)`; the guarded body is Gate-flat at every depth. The Pattern value under its namespace containing a `FutureOutputRef` must be Gate-free. Static failures are detected on the complete desugared Pattern **before** fold admission or any Gate query. Under the stated fold theorem domain, every live-resource Relocate is directed `λ⁻→λ⁺`, not silently filtered from the transfer family; any distinct reverse schema outside that domain remains a separate declared construction.
+**Static body formation.** Every contained Atom, including one in an unselected Choice branch, is located at exactly `λ⁻(g)` or `λ⁺(g)`; the guarded body is Gate-flat at every depth. The Pattern value under its namespace containing a `FutureOutputRef` must be Gate-free. Static failures are detected on the complete desugared Pattern **before** fold admission or any Gate query. Under the stated Gate transaction-frame theorem domain, every live-resource Relocate is directed `λ⁻→λ⁺`, not silently filtered from the transfer family; any distinct reverse schema outside that domain remains a separate declared construction.
 
 ## 8. Finite lists, not implicit equations
 

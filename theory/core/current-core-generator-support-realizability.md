@@ -62,14 +62,14 @@ schema realizes every support.
 
 **Proof route.** Sections 2–4 give the ordinary supports. Sections 5–6 realize the remaining supports by choosing the exact receiving-side member and the same complete point interpretation throughout each run.
 
-**Historical identity-source analysis.** The strict represented-source reading of [Realized Execution Problem](realized-execution-problem.md) §2.3 requires the following sources, now present in the cited definitions. The table isolates that requirement alone. Its positive cells assume all other obligations, including record formation where applicable.
+**Identity-source analysis.** The strict represented-source reading of [Realized Execution Problem](realized-execution-problem.md) §2.3 requires the following sources, given in the cited definitions. The table isolates that requirement alone. Its positive cells assume all other obligations, including record formation where applicable.
 
 - `GateRecordObsIdClaim_b(j*)` for the crossing record
   ([Boundary Transaction Envelope](boundary-transaction-envelope.md) §§10.3–10.4);
 - `ProjObsIdPlan_{τ_S}(π)` for the contained projection artifact when `PO ∈ S`
   ([Action Occurrence](action-occurrence.md) §5).
 
-| Part | Declared policy suffices (basis of the earlier ratifications) | Strict, neither source | Strict, record claim only | Strict, both sources |
+| Part | Declared policy suffices | Strict, neither source | Strict, record claim only | Strict, both sources |
 |---|---|---|---|---|
 | R-ORD (32) | source requirement met | source requirement met | source requirement met | source requirement met |
 | R-BT, `PO ∉ S` (16) | source requirement met | proof-incomplete: crossing-record identity | source requirement met | source requirement met |
@@ -145,7 +145,7 @@ The static point signature `P_•(N)` in [Visibility Profile Selection Contract]
 §4 is **not**, by itself, a lawful visibility interpretation. For the particular
 finite witness language of this theorem we now construct the missing history-
 indexed members. Denote the resulting *complete instance* by
-`P_•^wit(N)`. Its `VisSig` is exactly the **completed** `P_•(N)` of VPSC §4, including `DiscOf=∅`, `DiscInterp(c_•)=(∅,∅,∅,∅,Unsupported)` and empty `ArtifactViewDiscCompat`; its successor `VProfileRef` binds both
+`P_•^wit(N)`. Its `VisSig` is exactly the **completed** `P_•(N)` of Visibility Profile Selection Contract §4, including `DiscOf=∅`, `DiscInterp(c_•)=(∅,∅,∅,∅,Unsupported)` and empty `ArtifactViewDiscCompat`; its successor `VProfileRef` binds both
 that static signature and every member below. We never infer this completion
 from `VStatic` alone.
 
@@ -279,7 +279,7 @@ admission language:
 universal ETC profile constructor and not a proof that every static `P_•(N)`
 can be completed. Its immutable contract admits only the above witness
 vocabulary, exact selected sources, path support, and no typed delivery.
-It does not solve `S28`, give an alternate-profile snapshot bridge, or
+It does not settle general Gate delivery typing, give an alternate-profile snapshot bridge, or
 construct compact Gate-delivery expansion. For the 64 instances below, choose
 `D_vis = ∅`; the point profile still supplies its complete Base operations,
 but those runs contain no declared Base introduction. This is allowed because
@@ -303,7 +303,7 @@ a policy snapshot under which these slot demands are the declared comparison
 a typed fresh-name supply covering the occurrence, the Fresh outputs, the
   projection artifact, and the fresh output capability;
 the visibility-profile binding (VProfileRef(P_•^wit(N_S)),
-  VStatic(P_•^wit(N_S),w_•)), where the **complete** selected instance (with the repaired S8 declaration) is the
+  VStatic(P_•^wit(N_S),w_•)), where the **complete** selected instance (including its S8 declaration) is the
   explicit §2a completion of the static point profile for N_S. N_S contains
   resource types, projection and bounded Gate record schema/class keys where
   used, and B_•; the selected D_vis is empty.
@@ -340,7 +340,7 @@ The residual is `Empty`.
 `RFrame_ref[P_•^wit(N_S)]` (Layer R Realization Contract §7). `RTypeOK` holds, so no
 typing rejection occurs and every carried item is typed `•` and source-licensed
 ([Realization Soundness](realization-soundness.md) §1(T)). The construction is one occurrence footprint
-([Action Occurrence Realization](action-occurrence-realization.md) §§2–7). Under the P4 reference-node
+([Action Occurrence Realization](action-occurrence-realization.md) §§2–7). Under the reference-node
 discipline every footprint edge runs strictly upward in the local order
 
 ```text
@@ -356,8 +356,8 @@ discipline every footprint edge runs strictly upward in the local order
 hold trivially. F-WF8a–8f and the remaining clauses hold by the occurrence
 constructor, which emits exactly one keyed incidence per admitted source key.
 This is a direct construction for these finitely many witness schemas, not an
-appeal to a general existence theorem; the SQ6-R3 finite witness constructs and
-checks all 32 graphs. The realization-typing certificate naming `P_•^wit(N_S)` makes
+appeal to a general existence theorem; an earlier finite computation also
+built these 32 graphs and checked them at interface level. The realization-typing certificate naming `P_•^wit(N_S)` makes
 the assembled problem pipeline-derived ([Realized Execution Problem](realized-execution-problem.md) §2.5).
 The occurrence forms one Independent group `q_tau`; it is ready at `Sigma_0` because it has no
 predecessor. `Sem_a` is defined on the exact capsule and returns Success, so
@@ -388,7 +388,7 @@ CommitDependency in these one-Atom witnesses.
 | F-WF8a | Vacuous: no local-delivery declarations | Same |
 | F-WF8b | Exact separate capability assignment/use keys from the admitted slots and `UseAct`/`UseProj` partition | Same contained Action keys; Gate-side use families empty |
 | F-WF8c | `Evid`, `Fail`, `Aux` empty, so no associated incidence or unmatched role | Same |
-| F-WF8d | Distinct P4 plan-role hosts for the selected mutation and projection | Same inside the Atomic group |
+| F-WF8d | Distinct reference-node hosts for the selected mutation and projection | Same inside the Atomic group |
 | F-WF8e | Unique direct CPP for each actual `(m,j,q)` and unique CMP for `m`; no refinement | Same contained contract |
 | F-WF8f | Exactly one direct PSP from the declared `x_PO` input role to `proj_R(τ,π)` when PO present; otherwise none | Same contained contract |
 | F-WF9 | No boundary plan | One complete `b_S` footprint; exactly one record incidence per *actually retained* plan member, no Gate delivery factor |
@@ -490,7 +490,7 @@ crossing/manifest provenance and episode scope. The selected Gate record
 view schemas expose only expressly declared opaque structural fields; the
 point profile validates the explicitly declared artifact/payload view • and
 selects no Base declaration for the record. This is a *particular Gate witness policy*, not an all-Gate
-artifact-typing rule or an S28 discharge.
+artifact-typing rule or a general Gate delivery result.
 ```
 
 See [Gate Schema](gate-schema.md) · [Bounded Gate Verdict Interface](bounded-gate-verdict-interface.md) · [Boundary Transfer Contract](boundary-transfer-contract.md) · [Bounded Boundary Record](bounded-boundary-record.md).
@@ -563,15 +563,16 @@ succeeds as in section 3: the boundary roles take ranks below the contained
 footprint (Gate-side capability interfaces, then the two evaluation roles, then
 `bnd_R(b)`, then the record-plan roles), the contained footprint keeps its local
 order above them, every boundary edge runs upward, and all nodes form the one
-Atomic group, so F-WF9, F-WF11, F-WF11a, F-WF11b and F-WF16 hold; the SQ6-R3
-finite witness constructs and checks all 32 graphs. The one Atomic group is
+Atomic group, so F-WF9, F-WF11, F-WF11a, F-WF11b and F-WF16 hold; an
+earlier finite computation also built these 32 graphs and checked them at
+interface level. The one Atomic group is
 ready at `Sigma_0`,
 and [Semantic Commit Step](semantic-commit-step.md) section 3 supplies a terminating Success
 transition.
 
 
 
-**S29 bounded Gate witness frame choice.** Choose a Complete Admission Frame whose committed state at `λ⁺` contains exactly the resources and tokens required by `a_S` as in §3, and whose `FreshNameState` offers at least one eligible `BoundaryTxnPlanId` against the incoming staged ledger, with the selected complete profile binding and all other required declared snapshots. The Gate's `b` is prepared before query and the body uses the same two-locus `BuildTxnFrame`; this remains a bounded single-Gate witness, not a general multiple-Gate existence proof.
+**Bounded Gate witness frame choice.** Choose a Complete Admission Frame whose committed state at `λ⁺` contains exactly the resources and tokens required by `a_S` as in §3, and whose `FreshNameState` offers at least one eligible `BoundaryTxnPlanId` against the incoming staged ledger, with the selected complete profile binding and all other required declared snapshots. The Gate's `b` is prepared before query and the body uses the same two-locus `BuildTxnFrame`; this remains a bounded single-Gate witness, not a general multiple-Gate existence proof.
 ### 5.1 Uniform record and profile construction
 
 Here is the source formation argument for every S, including the empty S. The local choices below specialize the declarations above. They introduce no global record constructor.
@@ -607,7 +608,7 @@ episode scope                 η from CurrentProducingEpisode
 
 Thus the schema's payload, classification, origin, assurance and availability constraints (Observation Artifact §3) are explicit. The exact view is the payload view by reflexivity. The source is the selected non-attestation member, with its own unique prospective claim in the producing episode (Boundary Transaction Envelope §§10.3–10.4). Key this claim by (b,RecordPlanRef(b,j*),ObservationId), once. The template has eleven generic fields plus the separate member reference in the retained plan. No attestation alternative applies.
 
-**Static and source checks.** Add the label, schema and key (GateRecord,S_cross^•,⊥) to the finite §2a vocabulary before choosing the frame. The third key component is the GateRecord key convention, independent of the classification's disclosure name. The singleton view has one family, one view class and disc(•)=c_•. Identity equivalence, order and step give S1–S4. The finite singleton schemas and point compatibility relation give S5, including Compatible(S_cross^•,L). Every declared ingress returns • and the metadata are total (S6–S7). The empty DiscOf has no image. The only reached class comes from the view. Its four typed empty sets and Unsupported residual together with empty ArtifactViewDiscCompat give S8. No concrete locus or slot occurs in that interpretation, so the separate O1-PIN test has no such entry to reject. This does not erase the producer's two declared loci or the resolved classification.
+**Static and source checks.** Add the label, schema and key (GateRecord,S_cross^•,⊥) to the finite §2a vocabulary before choosing the frame. The third key component is the GateRecord key convention, independent of the classification's disclosure name. The singleton view has one family, one view class and disc(•)=c_•. Identity equivalence, order and step give S1–S4. The finite singleton schemas and point compatibility relation give S5, including Compatible(S_cross^•,L). Every declared ingress returns • and the metadata are total (S6–S7). The empty DiscOf has no image. The only reached class comes from the view. Its four typed empty sets and Unsupported residual together with empty ArtifactViewDiscCompat give S8. No concrete locus or slot occurs in that interpretation, so the separate profile selection check has no such entry to reject. This does not erase the producer's two declared loci or the resolved classification.
 
 G1 now holds for the unique record, including its static label. The complete eleven coordinates above, the source declaration, legal scope and injective claim give G2_record by Canonical Lifting Fold §7.5.1. In particular Gate Schema §11.1 and Visibility Profile Selection Contract §2.2b permit ⊥ at production. Observation Artifact §6 leaves dc(c_j*) undefined. No equality with disc(•) is asserted. RecordDisclosureOK would fail on this record as a Deliver source. Its quantifier ranges over relevant delivery slots, of which there are none. There is no historical import. Hence the remaining slot conjunctions hold and G2 follows. No available artifact is required as an input to its own production.
 
@@ -666,8 +667,8 @@ Sections 3–6 give 32 supports without DC and 32 with DC. These disjoint famili
 
 It remains relative to the declared primary signature, the explicitly
 constructed complete restricted point visibility interpretation of §2a, and
-coordinate-preserving trace equivalence. It establishes no general RS-(E),
-no `S28` Gate delivery, and no all-profile realization existence.
+coordinate-preserving trace equivalence. It establishes no general realization existence,
+no general Gate delivery typing, and no all-profile realization existence.
 
 It does not prove:
 
@@ -685,7 +686,7 @@ F4 Pattern expansion;
 that support determines any finer semantic field.
 ```
 
-**Identity-source dependency (S28 Q-e package; status in §1).** Under the strict
+**Identity-source dependency (status in §1).** Under the strict
 reading of Realized Execution Problem §2.3 the 32 Gate-flat witnesses depend on
 `GateRecordObsIdClaim_b(j*)`, and the 16 with `PO ∈ S` also on
 `ProjObsIdPlan_{τ_S}(π)`. The 32 ordinary witnesses are not under the

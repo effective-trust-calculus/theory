@@ -64,7 +64,7 @@ ambient host facts;
 unmodeled evaluator state.
 ```
 
-**SQ6-T2 profile-fixed comparison.** `VisibilityProfileBinding=(VProfileRef(P_K),VStatic(P_K,w_K))` is non-capability fixed data in `beta`. A capability-state comparison does not vary this selected static profile, and no resulting profile-independent admission theorem follows from the comparison. The Gate receiving-frame projection also preserves the same selected-profile identity.
+**Profile-fixed comparison.** `VisibilityProfileBinding=(VProfileRef(P_K),VStatic(P_K,w_K))` is non-capability fixed data in `beta`. A capability-state comparison does not vary this selected static profile, and no resulting profile-independent admission theorem follows from the comparison. The Gate receiving-frame projection also preserves the same selected-profile identity.
 
 ## 3. Compatible capability-state instantiations
 

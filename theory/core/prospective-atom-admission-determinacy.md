@@ -71,10 +71,6 @@ roles, bound to a same-call Fresh producer output. An authority-bearing or
 structurally constrained prospective slot would need its own determinacy
 argument.
 
-## Research provenance (non-normative)
-
-
-
 ---
 
 **Declared prerequisites**

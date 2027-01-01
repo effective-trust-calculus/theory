@@ -85,19 +85,19 @@ ArtifactViewDiscCompat_P ⊆ DisclosureClass_P × DisclosureClass_P
 
 **No waiver.** A compatible pair or unrestricted component is a necessary compatibility fact, not permission. It discharges no independently owned source, recipient, scope, assurance, provenance, slot, transformation, authority, commitment, Base, carriage, delivery or availability obligation.
 
-**Frame-relative vocabulary pinning (HOLD-1=1A).** At profile selection, every concrete locus named by `DiscInterp_P` must belong to the admission frame's declared `Λ`; slot pairs must designate actual static Gate schema and slot names and never positioned/fresh identities. This is a *frame-selection check*, not a call made by the frame-free `VStatic(P,w)` judgment. It permits concrete loci only in this separately typed disclosure component; §2.2a's label projection still introduces none.
+**Frame-relative vocabulary pinning (profile selection check).** At profile selection, every concrete locus named by `DiscInterp_P` must belong to the admission frame's declared `Λ`; slot pairs must designate actual static Gate schema and slot names and never positioned/fresh identities. This is a *frame-selection check*, not a call made by the frame-free `VStatic(P,w)` judgment. It permits concrete loci only in this separately typed disclosure component; §2.2a's label projection still introduces none.
 
 ### 2.3 Static laws
 
 `VStatic(P,w)` holds exactly when `VisSig(P)` satisfies:
 
 ```text
-S1  ≃_P is an equivalence and every VisSig operation respects it      (AVI §4.1)
-S2  ≼_P is reflexive and transitive modulo ≃_P                        (AVI §4.2)
+S1  ≃_P is an equivalence and every VisSig operation respects it   (Abstract Visibility Interpretation §4.1)
+S2  ≼_P is reflexive and transitive modulo ≃_P   (Abstract Visibility Interpretation §4.2)
 S3  views of unrelated families are incomparable and incompatible
-    except through an explicit typed rule of P                         (AVI §4.3)
+    except through an explicit typed rule of P   (Abstract Visibility Interpretation §4.3)
 S4  step non-amplification: for every authorized step t and every
-    v ∈ dom(t),  t(v) ≼_P v                                            (AVI §6, step level)
+    v ∈ dom(t),  t(v) ≼_P v   (Abstract Visibility Interpretation §6, step level)
 S5  schema formation: every schema of ObservationSchema_P,
     DeliverySchema_P and BaseIntroduction_P is a finite ≃_P-closed set
     of views; Compatible_P is a finite relation over views, schemas and
@@ -138,9 +138,9 @@ ArtifactViewDiscCompat_P are finite tables.
 
 For `P ∈ FinStat`, `VStatic(P,w)` is decidable by exhaustive check of S1–S8 over the tables. No external checker, solver or soundness root is involved, and `w` is the table presentation itself.
 
-**Current-Core restriction.** A Complete Admission Frame of current Core selects `P_K ∈ FinStat`. `FinStat` is an intentionally restricted construction class for current-Core admission, not the extent of ETC visibility semantics. Its views are reusable semantic view descriptions, types that many items may share, not content-dependent or identity-dependent views; identities and declaration contents ride as reference fields of items (§2.2). A profile outside `FinStat`, for example one whose views are indexed by an unbounded family or whose steps are given as programs, is outside current-Core admission. Admitting one would require a declared checker and a declared soundness root for checker acceptance, in the checker-acceptance discipline of the CCC-Q3-F1 Research finding, where acceptance establishes the acceptance fact and not the semantic claim. No such route is provided here. The restriction keeps admission-time typing a finite table computation and excludes a general evaluator inside admission. The general permission of Abstract Visibility Interpretation §11 for profiles without a globally finite view universe is unchanged for visibility semantics; it does not extend to a profile selected for current-Core admission. Whether the implementation reference visibility profile lies in `FinStat` is not checked here.
+**Current-Core restriction.** A Complete Admission Frame of current Core selects `P_K ∈ FinStat`. `FinStat` is an intentionally restricted construction class for current-Core admission, not the extent of ETC visibility semantics. Its views are reusable semantic view descriptions, types that many items may share, not content-dependent or identity-dependent views; identities and declaration contents ride as reference fields of items (§2.2). A profile outside `FinStat`, for example one whose views are indexed by an unbounded family or whose steps are given as programs, is outside current-Core admission. Admitting one would require a declared checker and a declared soundness root for checker acceptance, where acceptance establishes the acceptance fact and not the semantic claim. No such route is provided here. The restriction keeps admission-time typing a finite table computation and excludes a general evaluator inside admission. The general permission of Abstract Visibility Interpretation §11 for profiles without a globally finite view universe is unchanged for visibility semantics; it does not extend to a profile selected for current-Core admission. Whether the implementation reference visibility profile lies in `FinStat` is not checked here.
 
-**Profile selection check (O1-PIN; HOLD-1=1A).** Independently of `VStatic(P,w)`, selecting this fixed profile for a Complete Admission Frame checks concrete locus membership in the frame's declared `Λ` and static Gate slot name validity. Failure rejects profile selection. Neither this operation nor `VStatic` may inspect committed or ambient state.
+**Profile selection check.** Independently of `VStatic(P,w)`, selecting this fixed profile for a Complete Admission Frame checks concrete locus membership in the frame's declared `Λ` and static Gate slot name validity. Failure rejects profile selection. Neither this operation nor `VStatic` may inspect committed or ambient state.
 
 ## 4. Two static reference instances
 
@@ -159,11 +159,11 @@ DiscInterp(c_•) = (Prod=∅, Recv=∅, Slots=∅, Steps=∅, Resid=Unsupported
 ArtifactViewDiscCompat = ∅.
 ```
 
-S1–S8 hold by inspection for this completed **static** point signature. The sole reached disclosure class is `c_•`; its interpretation uses correctly typed empty locus, static-slot and step-sequence sets and the permitted `Unsupported` residual. No disclosure permission is conferred. `SEQ-NA` remains a separate static law, and O1-PIN profile/frame selection is a separate judgment; neither follows just from S1–S8. History-indexed lawfulness still requires an explicitly constructed complete visibility interpretation. An instance whose mandatory source requires a non-bottom disclosure name needs a separately formed and pinned profile, not silent permission from this default-deny variant.
+S1–S8 hold by inspection for this completed **static** point signature. The sole reached disclosure class is `c_•`; its interpretation uses correctly typed empty locus, static-slot and step-sequence sets and the permitted `Unsupported` residual. No disclosure permission is conferred. `SEQ-NA` remains a separate static law, and the profile selection check is a separate judgment; neither follows just from S1–S8. History-indexed lawfulness still requires an explicitly constructed complete visibility interpretation. An instance whose mandatory source requires a non-bottom disclosure name needs a separately formed and pinned profile, not silent permission from this default-deny variant.
 
 **Two-view redaction profile `P_red`.** Views `{Full, Red}` of one family, with `Red ≼ Full`; steps `id` and `redact` (`Full ↦ Red`, `Red ↦ Red`); schemas `S_Full = {Full}` and `S_Red = {Red}`. This is an illustrative **S1–S7 partial static sketch**, not yet a formed S8/`VStatic` instance without disclosure-class interpretation. S1–S7 hold, and the step `unredact` (`Red ↦ Full`) would violate S4. A variant adds one resource view and a `ResView` entry for a declared resource type.
 
-The SQ6-R3 finite witness checks both instances mechanically, including Lemma SEQ-NA on every step sequence of length at most four (S20 SQ6-R3 Research finding).
+A finite computation checked S1–S7 for both instances, and Lemma SEQ-NA on every step sequence of length at most four. S8 is outside that check.
 
 ## 5. Declaration formation and continuity
 
@@ -182,12 +182,11 @@ G2(b,P_K)            Canonical Lifting Fold §7.5.1: Gate delivery source,
 ```
 
 None of them is a recursive appeal to this note. `G1` types the carried
-items, while the S28 Gate-owned Deliver ViewSpec and `G2` explicitly
+items, while the Gate-owned Deliver ViewSpec and `G2` explicitly
 form and check receiving views, transforms and complete record production.
-This paragraph updates the historic SQ6-R3 description
-of the S28 gap. The selected profile is not a Gate authorization grant.
+The selected profile is not a Gate authorization grant.
 
-The Complete Admission Frame selects `VProfileRef(P_K)` and retains `VStatic(P_K,w_K)` before Layer K admits any Atom or Gate. Every Layer R frame realizing that admitted result retains the **same** exact reference: `VProfileRef(P_R) = VProfileRef(P_K)`. Every episode frame of one residual-staging or frozen-episode protocol carries the same binding (Frozen Episode Protocol §2; owner choice OC-3, adopted in the scoped Option A decision). A distinct profile is not a post-admission choice. Transporting an already validated declaration to another profile would require a separate admitted and audited compatibility theorem, which is not provided here.
+The Complete Admission Frame selects `VProfileRef(P_K)` and retains `VStatic(P_K,w_K)` before Layer K admits any Atom or Gate. Every Layer R frame realizing that admitted result retains the **same** exact reference: `VProfileRef(P_R) = VProfileRef(P_K)`. Every episode frame of one residual-staging or frozen-episode protocol carries the same binding (Frozen Episode Protocol §2). A distinct profile is not a post-admission choice. Transporting an already validated declaration to another profile would require a separate admitted and audited compatibility theorem, which is not provided here.
 
 A profile may have an empty optional local-delivery language, and a graph may later carry no items. Neither emptiness erases the selected profile identity nor proves that a visibility snapshot exists.
 
@@ -200,9 +199,8 @@ plan is *exactly* the slot's `destschema_s`, formed statically by the Gate
 not `v_s` or `w_s`. The support-role identity is the distinct structural
 `sup(b,DeliveryDeclarationId(b,s))`. No `ItemView` entry thereby supplies
 source view, effective delivery, or new authority. The source/receiving views
-are fixed by BTE §8.1 and statically checked by CLF §7.5.1. This statement
-supersedes any reading of §2.2 under which a bare undeclared
-`delivery_view_role_b(s)` may be chosen by the lifting procedure.
+are fixed by Boundary Transaction Envelope §8.1 and statically checked by Canonical Lifting Fold §7.5.1. A bare undeclared
+`delivery_view_role_b(s)` may not be chosen by the lifting procedure.
 
 ## 6. Used-view agreement
 
@@ -221,7 +219,7 @@ for every item key k ∈ Keys:          ItemView_Q(k) = ItemView_P(k).
 
 `UVA(P,P;U,Keys)` holds for every well-typed use: every `U ⊆ View_P` and every `Keys` in the domains of the ingress tables of `P`. `UVA(Q,P;∅,∅)` holds for every `Q`. For `FinStat` profiles `UVA` is a finite check.
 
-**`UVA` is a necessary screen, not a bridge.** It compares two profile instances on shared presented identifiers. It does not establish that a view of `P` and the same-named view of `Q` have the same meaning, supplies no coercion from `CarriageItem_P` to `CarriageItem_Q`, and transports none of the history-indexed members. Abstract Visibility Interpretation §4.3 leaves comparison between distinct view universes to an explicit typed bridge, owned by the disclosure comparison frame of Locus-Indexed Disclosure Projection. A future bridge that identifies views across profiles by presented name must at least satisfy `UVA` on the used views and keys; a bridge with an explicit renaming witness must satisfy `UVA` after that renaming is applied. `UVA` alone permits no read of items or committed fields typed under `P_R` by a snapshot under `Q` ([Visibility Snapshot](visibility-snapshot.md) §2; owner choice OC-5, adopted in the scoped Option A decision).
+**`UVA` is a necessary screen, not a bridge.** It compares two profile instances on shared presented identifiers. It does not establish that a view of `P` and the same-named view of `Q` have the same meaning, supplies no coercion from `CarriageItem_P` to `CarriageItem_Q`, and transports none of the history-indexed members. Abstract Visibility Interpretation §4.3 leaves comparison between distinct view universes to an explicit typed bridge, owned by the disclosure comparison frame of Locus-Indexed Disclosure Projection. A future bridge that identifies views across profiles by presented name must at least satisfy `UVA` on the used views and keys; a bridge with an explicit renaming witness must satisfy `UVA` after that renaming is applied. `UVA` alone permits no read of items or committed fields typed under `P_R` by a snapshot under `Q` ([Visibility Snapshot](visibility-snapshot.md) §2).
 
 ---
 

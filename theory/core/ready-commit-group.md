@@ -68,7 +68,7 @@ claims retain their distinct, producer-predecessor-gated validity rule in §4.
 
 If a required E-publication supply is absent from the ledger-to-group mapping,
 its typed role is absent, or two roles try to consume the same supply,
-`EAIn` is invalid under REP §2.4.1; the executor cannot reinterpret that
+`EAIn` is invalid under Realized Execution Problem §2.4.1; the executor cannot reinterpret that
 assembly defect as a scheduler-chosen non-Ready state. If a genuinely
 outstanding claim has been invalidated in a reachable state, the relevant
 execution-preparedness/conflict-completeness law must account for the invalidation;
@@ -77,9 +77,9 @@ predecessor-complete Pending group becomes Ready still belongs to
 [Execution Completeness Conditions](execution-completeness-conditions.md) and [Pipeline Readiness Completeness](pipeline-readiness-completeness.md),
 not this definition.
 
-### 4.2 Publication outstandingness instance (relative)
+### 4.2 First-scope outstandingness instance (relative)
 
-For the one-record, one-Deliver `W1Scope(b)` instance of REP §2.4.3, the
+For the one-record, one-Deliver `W1Scope(b)` instance of Realized Execution Problem §2.4.3, the
 E-publication part of `RV-FRESH` checks exactly the crossing claim, the
 record Observation claim and the Gate DeliveryId claim. All three are
 outstanding and assigned to `q_b` in `Start_E(X)` by the canonical initial

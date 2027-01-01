@@ -73,7 +73,7 @@ The record's concrete observer-facing views may omit fields according to the
 declared record-view schemas. Omission from a view does not erase the semantic
 record's exact source designation.
 
-### 3.1 Crossing-record role and content ownership (O4-A′)
+### 3.1 Crossing-record role and content ownership
 
 `GateCrossingRecord` is the `role_P` of a `BoundaryCrossingRecord(χ)`, a
 crossing-record specialization of `BoundaryRecord` in [Observation Artifact](observation-artifact.md)
@@ -98,7 +98,7 @@ grounding(core(o)) : RecordPublicationRole
 grounding(core(o)) = StructuralRecordRoleKey(b,j).          (GR-ROLE)
 ```
 
-On Atomic Success, the uniquely designated CCES §5.1 record-publication role
+On Atomic Success, the uniquely designated Commit Contract Event Schema §5.1 record-publication role
 publishes `o` with this value. On noncommit no such record is published. The
 value is a **structural role designation**, not the committed event's full
 identity, an `ObservationId`, an assertion of `Publishes(e,o)`, a precommit
@@ -165,7 +165,7 @@ identity, or read of an already committed manifest. When noncommit occurs,
 `σ_b(CRSpec_b(j))` has **no committed-record interpretation**.
 
 **GR-CORE (first-scope publication).** If the complete Atomic group succeeds,
-its CCES §5.1 role commits exactly one `Obs_P(o)` as prescribed by
+its Commit Contract Event Schema §5.1 role commits exactly one `Obs_P(o)` as prescribed by
 `GateRecordObsPlan_b(j)` and with its *entire* eight-coordinate semantic core:
 
 ```text
